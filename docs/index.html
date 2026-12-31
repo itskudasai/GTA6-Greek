@@ -7,8 +7,8 @@
 <title>GTA VI στα ελληνικά • Οδηγός εγκατάστασης 0.8.1</title>
 <meta name="description" content="Οδηγίες για το ελληνικό mod του GTA VI σε Suspect Native και Vodka Continued. Εγκατάσταση, αναβάθμιση και επίλυση προβλημάτων.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
+<link rel="stylesheet" href="style.css?v=preview1">
+<script src="app.js?v=preview1" defer></script>
 </head>
 <body>
 <svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -22,7 +22,7 @@
 <a class="skip" href="#install">Μετάβαση στις οδηγίες</a>
 <header id="top"><div class="wrap bar">
 <a class="brand" href="#top"><img src="icon.svg" alt="" width="35" height="35">GTA VI <span>Greek</span></a>
-<nav aria-label="Πλοήγηση"><a href="#install">Εγκατάσταση</a><a href="#verify">Έλεγχος ZIP</a><a href="#faq">Βοήθεια</a></nav>
+<nav aria-label="Πλοήγηση"><a href="#preview" lang="en">Preview</a><a href="#install">Εγκατάσταση</a><a href="#verify">Έλεγχος ZIP</a><a href="#faq">Βοήθεια</a></nav>
 <a class="ver" href="#release">v0.8.1</a></div></header>
 <main>
 <section class="hero"><div class="wrap">
@@ -33,6 +33,26 @@
 <p class="caption">Ένα ZIP για Suspect Native και Vodka Continued · <a href="#verify">Έλεγχος ZIP</a></p>
 </div></section>
 <div class="wrap">
+<section id="preview" aria-labelledby="preview-title">
+<div class="meta" lang="en">PREVIEW</div>
+<h2 id="preview-title">Εικόνες από το παιχνίδι</h2>
+<div class="shots">
+<a href="preview/dialogue.webp" aria-label="Μεγέθυνση — Υπότιτλοι" data-title="Υπότιτλοι"><img src="preview/dialogue.webp" alt="Δύο γυναίκες συνομιλούν με ελληνικούς υπότιτλους σε δύο γραμμές." width="2048" height="1161" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a>
+<a href="preview/settings.webp" aria-label="Μεγέθυνση — Ρυθμίσεις" data-title="Ρυθμίσεις"><img src="preview/settings.webp" alt="Μενού μάχης με επιλεγμένη την ισχύ υποβοήθησης στόχευσης." width="2047" height="1152" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a>
+<a href="preview/messages.webp" aria-label="Μεγέθυνση — Μηνύματα" data-title="Μηνύματα"><img src="preview/messages.webp" alt="Ομαδική συνομιλία στο κινητό για το γκαράζ στο Ocean Beach." width="2048" height="1154" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a>
+<a href="preview/stefani.webp" aria-label="Μεγέθυνση — Όνομα ομιλητή" data-title="Όνομα ομιλητή"><img src="preview/stefani.webp" alt="Η Στέφανι συστήνεται με το όνομά της σε πράσινο δίπλα στον υπότιτλο." width="2048" height="1147" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a>
+<a href="preview/lucia.webp" aria-label="Μεγέθυνση — Διάλογος" data-title="Διάλογος"><img src="preview/lucia.webp" alt="Η Λουσία ακούει την πρώτη ερώτηση της Στέφανι με ελληνικό υπότιτλο." width="2048" height="1146" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a>
+</div>
+<dialog id="viewer" aria-labelledby="shot-title">
+<div class="viewer-bar">
+<button type="button" aria-label="Προηγούμενη εικόνα" id="prev-shot"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+<button type="button" aria-label="Επόμενη εικόνα" id="next-shot"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+<div id="shot-title" aria-live="polite"></div>
+<button type="button" aria-label="Κλείσιμο" id="close-shot" autofocus><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+</div>
+<a id="original-shot" target="_blank" rel="noopener" aria-label="Άνοιγμα εικόνας σε πλήρη ανάλυση σε νέα καρτέλα"><img alt=""></a>
+</dialog>
+</section>
 <section id="install">
 <div class="meta">ΕΓΚΑΤΑΣΤΑΣΗ</div>
 <h2>Πώς ανοίγεις το παιχνίδι;</h2>

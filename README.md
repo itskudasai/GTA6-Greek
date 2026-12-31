@@ -4,9 +4,17 @@
 
 **[⬇ Download • v0.8.1 • 50,9 MB](https://github.com/zenitsu123/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip)** · [Ιστοσελίδα](https://zenitsu123.github.io/GTA6-Greek/)
 
-**[Οδηγίες εγκατάστασης](INSTRUCTIONS.md)** · [Αντιμετώπιση προβλημάτων](INSTRUCTIONS.md#help) · [Ιστορικό](#versions)
+[Preview](#preview) · **[Οδηγίες εγκατάστασης](INSTRUCTIONS.md)** · [Αντιμετώπιση προβλημάτων](INSTRUCTIONS.md#help) · [Ιστορικό](#versions)
 
-![Παραθαλάσσια πόλη στο ηλιοβασίλεμα](docs/bay.svg)
+## Preview
+
+[Δες τις εικόνες σε μεγέθυνση στην ιστοσελίδα](https://zenitsu123.github.io/GTA6-Greek/#preview)
+
+<a href="docs/preview/dialogue.webp"><img src="docs/preview/dialogue.webp" alt="Δύο γυναίκες συνομιλούν με ελληνικούς υπότιτλους σε δύο γραμμές." width="100%"></a>
+
+<a href="docs/preview/settings.webp"><img src="docs/preview/settings.webp" alt="Μενού μάχης με επιλεγμένη την ισχύ υποβοήθησης στόχευσης." width="49%"></a> <a href="docs/preview/messages.webp"><img src="docs/preview/messages.webp" alt="Ομαδική συνομιλία στο κινητό για το γκαράζ στο Ocean Beach." width="49%"></a>
+
+<a href="docs/preview/stefani.webp"><img src="docs/preview/stefani.webp" alt="Η Στέφανι συστήνεται με το όνομά της σε πράσινο δίπλα στον υπότιτλο." width="49%"></a> <a href="docs/preview/lucia.webp"><img src="docs/preview/lucia.webp" alt="Η Λουσία ακούει την πρώτη ερώτηση της Στέφανι με ελληνικό υπότιτλο." width="49%"></a>
 
 ## Ποιον φάκελο χρειάζομαι;
 
