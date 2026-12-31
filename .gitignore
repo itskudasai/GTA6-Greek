@@ -1,0 +1,14 @@
+*.zip
+*.exe
+*.dll
+*.asi
+*.bin
+*.sqlite*
+*.log
+*.jsonl
+*.env
+*.env.*
+*.key
+__pycache__/
+.DS_Store
+Thumbs.db
