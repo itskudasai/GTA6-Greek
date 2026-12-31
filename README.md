@@ -2,13 +2,13 @@
 
 Ανεπίσημη ελληνική μετάφραση για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.1** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
 
-**[⬇ Download • v0.8.1 • 50,9 MB](https://github.com/zenitsu123/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip)** · [Ιστοσελίδα](https://zenitsu123.github.io/GTA6-Greek/)
+**[⬇ Download • v0.8.1 • 50,9 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
 
 [Preview](#preview) · **[Οδηγίες εγκατάστασης](INSTRUCTIONS.md)** · [Αντιμετώπιση προβλημάτων](INSTRUCTIONS.md#help) · [Ιστορικό](#versions)
 
 ## Preview
 
-[Δες τις εικόνες σε μεγέθυνση στην ιστοσελίδα](https://zenitsu123.github.io/GTA6-Greek/#preview)
+[Δες τις εικόνες σε μεγέθυνση στην ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/#preview)
 
 <a href="docs/preview/dialogue.webp"><img src="docs/preview/dialogue.webp" alt="Δύο γυναίκες συνομιλούν με ελληνικούς υπότιτλους σε δύο γραμμές." width="100%"></a>
 
@@ -30,7 +30,7 @@
 
 ## Το ενιαίο αρχείο
 
-Κατέβασε το [ενιαίο ZIP της μετάφρασης](https://github.com/zenitsu123/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip) από το GitHub Release. Διάλεξε μόνο τον φάκελο του launcher σου. Το Code → Download ZIP περιέχει τα αρχεία της ιστοσελίδας. Για επαλήθευση ακολούθησε τον [τοπικό έλεγχο](INSTRUCTIONS.md#verify).
+Κατέβασε το [ενιαίο ZIP της μετάφρασης](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip) από το GitHub Release. Διάλεξε μόνο τον φάκελο του launcher σου. Το Code → Download ZIP περιέχει τα αρχεία της ιστοσελίδας. Για επαλήθευση ακολούθησε τον [τοπικό έλεγχο](INSTRUCTIONS.md#verify).
 
 - Αρχείο `GTA6_Greek_All_Launchers_0.8.1.zip`
 - Μέγεθος 50.878.653 bytes

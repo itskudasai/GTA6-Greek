@@ -6,7 +6,7 @@
 
 1. Χρησιμοποίησε το δικό σου αντίγραφο του παιχνιδιού σε Windows x64, έκδοση 1.0.2.1, Story Mode.
 2. Κλείσε το παιχνίδι. Αν χρησιμοποιείς Vodka Continued, δες **Settings → Graphics → Renderer**. Επίλεξε μόνο την ενότητα που αντιστοιχεί στον renderer σου.
-3. [Κατέβασε το GTA6_Greek_All_Launchers_0.8.1.zip](https://github.com/zenitsu123/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip) και κάνε εξαγωγή σε προσωρινό φάκελο. Το **Code → Download ZIP** του GitHub περιλαμβάνει μόνο τον οδηγό και την ιστοσελίδα.
+3. [Κατέβασε το GTA6_Greek_All_Launchers_0.8.1.zip](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip) και κάνε εξαγωγή σε προσωρινό φάκελο. Το **Code → Download ZIP** του GitHub περιλαμβάνει μόνο τον οδηγό και την ιστοσελίδα.
 4. Φύλαξε αντίγραφο των αρχείων που θα αντικαταστήσεις, έξω από τον φάκελο του παιχνιδιού. Απενεργοποίησε άλλες μεταφράσεις.
 
 > Αν η προστασία των Windows αποκλείσει αρχείο, σταμάτησε την εγκατάσταση. Διατήρησε την προστασία ενεργή και το αρχείο σε καραντίνα. Το VISE και το VFS είναι ξεχωριστές προϋποθέσεις για Native. Το `vise-vfs.asi` δεν διανέμεται στο ελληνικό ZIP.

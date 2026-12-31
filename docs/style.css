@@ -121,3 +121,9 @@ html:has(#viewer[open]){overflow:hidden}
 #original-shot{flex:1;min-width:0}
 #original-shot img{height:96dvh}
 }
+
+.hero p.caption {max-width:100%}
+.downloads{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;line-height:1.5;font-size:15px;font-variant-numeric:tabular-nums;font-weight:700;color:#ffd1b3}
+.downloads svg{width:17px;height:17px;color:var(--hot)}
+.downloads::after{content:"";height:14px;width:1px;background:#ffffff55;margin:0 10px 0 5px}
+@media(max-width:620px){.downloads{display:flex;margin-bottom:7px}.downloads::after{display:none}}

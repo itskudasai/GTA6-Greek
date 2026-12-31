@@ -100,3 +100,55 @@ if (viewer?.showModal) {
     start = null;
   }, {passive:false});
 }
+
+// Count only the release asset linked by Download. Clicking the link never adds a local hit.
+function trackReleaseDownloads(counter, link) {
+  const [owner, repo, , , tag, filename] = new URL(link.href).pathname.slice(1).split('/');
+  const endpoint = 'https://api.github.com/repos/' + owner + '/' + repo + '/releases/tags/' + tag;
+  const cacheKey = 'downloads:' + link.href;
+  const interval = 5 * 60 * 1000;
+  const format = new Intl.NumberFormat('el-GR');
+  let lastAttempt = 0;
+  let pending = false;
+  const valid = n => Number.isSafeInteger(n) && n >= 0;
+  function render(n) {
+    counter.querySelector('span').textContent = format.format(n) + (n === 1 ? ' λήψη' : ' λήψεις');
+    counter.hidden = false;
+  }
+  async function refresh() {
+    const now = Date.now();
+    if (document.hidden || pending || now - lastAttempt < interval) return;
+    try {
+      const saved = JSON.parse(localStorage.getItem(cacheKey));
+      if (saved && valid(saved.count) && valid(saved.time) && saved.time <= now) {
+        if (now - saved.time < 86400000) render(saved.count);
+        if (now - saved.time < interval) return;
+      }
+    } catch { /* Browsing with storage disabled still works. */ }
+    lastAttempt = now;
+    pending = true;
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 9000);
+    try {
+      const response = await fetch(endpoint, {
+        credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal
+      });
+      if (!response.ok) return;
+      const release = await response.json();
+      const asset = release.assets?.find(a => a.name === decodeURIComponent(filename));
+      if (!valid(asset?.download_count)) return;
+      const count = asset.download_count;
+      render(count);
+      localStorage.setItem(cacheKey, JSON.stringify({count, time: now}));
+    } catch { /* Keep the last known count on transient failures. */ }
+    finally {
+      clearTimeout(timeout);
+      pending = false;
+    }
+  }
+  refresh();
+  document.addEventListener('visibilitychange', refresh);
+  setInterval(refresh, interval);
+}
+const downloadCount = document.querySelector('#download-count');
+if (downloadCount) trackReleaseDownloads(downloadCount, document.querySelector('.button.download'));
