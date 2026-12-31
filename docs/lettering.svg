@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" role="img" aria-label="GTA VI στα ελληνικά">
+<defs>
+<linearGradient id="ink" x1="0" x2=".96" y1=".2" y2=".7"><stop stop-color="#ffad79"/><stop offset=".52" stop-color="#ff7a86"/><stop offset="1" stop-color="#ff4eaa"/></linearGradient>
+<linearGradient id="paper" x2="0%" y2="100%"><stop stop-color="#fffef5"/><stop offset="1" stop-color="#ffebde"/></linearGradient>
+</defs>
+<g fill="url(#paper)" fill-rule="evenodd" transform="translate(15 2) skewX(-5) scale(1.04 1)">
+<path d="M94 54H56V37Q56 28 48 28T40 37V107Q40 116 48 116T56 107V88H47V63H94V143H71L67 133Q58 146 38 146Q2 146 2 109V39Q2 0 48 0Q94 0 94 38Z"/>
+<path d="M98 3H185V35H161V143H122V35H98Z"/>
+<path d="M192 3H251L275 143H235L233 120H208L205 143H167ZM211 92H230L221 29Z"/>
+<path d="M292 3H333L344 104L355 3H395L370 143H318Z"/>
+<path d="M400 3H439V143H400Z"/>
+</g>
+<g transform="translate(15 146) rotate(-5 227 34) skewX(-13)" stroke="url(#ink)" fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+<path d="M55 19Q18 12 13 42C9 63 29 60 38 48C51 30 36 19 28 22Q43 20 60 21
+M65 25Q69 22 102 19M86 15Q74 48 78 53Q81 59 97 48
+M134 23C129 9 105 29 104 49C103 66 128 42 136 21Q126 74 153 43
+M217 24C211 12 184 21 185 32Q185 40 202 37C191 37 178 44 182 53Q189 64 220 44
+M217 57C229 46 240 22 242 -3Q242 -16 236 -9C233 -4 246 64 260 53
+M259 54C273 34 279 15 280 -6Q279 -16 274 -8Q274 11 289 49Q293 58 302 52
+M315 17Q312 37 307 54C319 23 349 2 340 33L328 79
+M357 20Q360 38 357 55C375 45 392 22 384 15
+M403 21Q392 58 402 54L416 44
+M431 17L421 56M458 19L426 37Q436 57 451 53
+M486 25C481 7 457 32 457 49C458 64 482 40 489 20Q482 68 506 42
+M482 5L490 -8"/>
+<path d="M8 46C6 60 29 64 40 45M99 44Q99 68 119 49M186 31Q191 38 203 36M241 11L230 38" stroke-width="1.7" stroke="currentColor" color="#ff8583"/>
+</g>
+<path transform="translate(0 22)" fill="url(#ink)" d="M41 219Q138 185 428 188Q345 190 318 194L390 193Q209 200 47 224L69 218Z"/>
+</svg>

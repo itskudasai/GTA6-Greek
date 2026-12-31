@@ -14,7 +14,7 @@ for (const a of items) a.addEventListener('click', e=>{
   e.preventDefault();
   choose(a);
   history.replaceState(null,'',a.hash);
-  if(innerWidth<=830) document.querySelector(a.hash).scrollIntoView();
+  if(innerWidth<=850) document.querySelector(a.hash).scrollIntoView({block:'nearest'});
 });
 window.addEventListener('hashchange',()=>{
   const a=current();
@@ -100,6 +100,54 @@ if (viewer?.showModal) {
     start = null;
   }, {passive:false});
 }
+
+// Scene lighting is a visitor preference. Nothing is sent to a server.
+const lights = document.querySelector('.switch');
+function lighting(mode) {
+  document.documentElement.dataset.time = mode;
+  lights.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+}
+let mode='sunset';
+try { if (localStorage.getItem('vi-light')==='midnight') mode='midnight'; } catch {}
+lighting(mode);
+lights.hidden=false;
+lights.addEventListener('click',event=>{
+  const btn=event.target.closest('button');
+  if(!btn)return;
+  lighting(btn.dataset.mode);
+  try {localStorage.setItem('vi-light',btn.dataset.mode)} catch {}
+});
+
+const toggle=document.querySelector('#menu');
+const header=document.querySelector('header');
+function navOpen(open) {
+  header.classList.toggle('is-open',open);
+  toggle.setAttribute('aria-expanded',open);
+}
+toggle.onclick=()=>navOpen(!header.classList.contains('is-open'));
+document.addEventListener('click',e=>{if(!toggle.contains(e.target))navOpen(false)});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && header.classList.contains('is-open')){navOpen(false);toggle.focus()}
+});
+header.addEventListener('focusout',e=>{if(e.relatedTarget&&!header.contains(e.relatedTarget))navOpen(false)});
+
+const strip=document.querySelector('.shots');
+const controls=document.querySelector('.arrows');
+const prev=document.querySelector('#back'), next=document.querySelector('#next');
+function edges(){
+  const max=strip.scrollWidth-strip.clientWidth;
+  controls.hidden=max<2;
+  prev.disabled=strip.scrollLeft<=1;
+  next.disabled=strip.scrollLeft>=max-1;
+}
+function slide(direction){
+  strip.scrollBy({left:direction*(strip.children[1].offsetLeft-strip.children[0].offsetLeft),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+}
+prev.onclick=()=>slide(-1);
+next.onclick=()=>slide(1);
+strip.addEventListener('scroll',edges,{passive:true});
+window.addEventListener('resize',edges);
+edges();
 
 // Count only the release asset linked by Download. Clicking the link never adds a local hit.
 function trackReleaseDownloads(counter, link) {

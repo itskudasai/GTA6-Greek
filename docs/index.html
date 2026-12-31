@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#100f1c">
+<meta name="theme-color" content="#0b0914">
 <title>GTA VI στα ελληνικά • Οδηγός εγκατάστασης 0.8.1</title>
 <meta name="description" content="Οδηγίες για το ελληνικό mod του GTA VI σε Suspect Native και Vodka Continued. Εγκατάσταση, αναβάθμιση και επίλυση προβλημάτων.">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=downloads1">
-<script src="app.js?v=downloads1" defer></script>
+<link rel="preload" as="image" href="sunset.webp" fetchpriority="high">
+<link rel="preload" as="font" href="inter-700.woff" type="font/woff" crossorigin>
+<meta property="og:title" content="GTA VI στα ελληνικά">
+<meta property="og:description" content="Κατέβασε το ελληνικό mod για το Story Mode και δες οδηγίες για τον launcher σου.">
+<meta property="og:image" content="https://itskudasai.github.io/GTA6-Greek/sunset.webp">
+<link rel="icon" href="icon.svg?v=coast2" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=coast2">
+<script src="app.js?v=coast2" defer></script>
 </head>
 <body>
 <svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -18,24 +23,40 @@
 <symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
 <symbol id="chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9z"/></symbol>
 <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm9 5-9 5-9-5m9 5v10"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6v14"/></symbol>
+<symbol id="comment" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10l-6 4v-4a2 2 0 0 1-2-2V6q0-2 2-2zM7 9h10M7 13h6"/></symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path d="M3 5l18-3v20L3 19zM3 12h18M11 4v16"/></symbol>
+<symbol id="ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
 </svg>
 <a class="skip" href="#install">Μετάβαση στις οδηγίες</a>
 <header id="top"><div class="wrap bar">
-<a class="brand" href="#top"><img src="icon.svg" alt="" width="35" height="35">GTA VI <span>Greek</span></a>
-<nav aria-label="Πλοήγηση"><a href="#preview" lang="en">Preview</a><a href="#install">Εγκατάσταση</a><a href="#verify">Έλεγχος ZIP</a><a href="#faq">Βοήθεια</a></nav>
-<a class="ver" href="#release">v0.8.1</a></div></header>
+<a class="brand" href="#top"><img src="icon.svg?v=coast2" alt="" width="44" height="44"><span>GTA VI <i>GREEK</i></span></a>
+<nav id="links" aria-label="Πλοήγηση"><a href="#preview">Εικόνες</a><a href="#install">Εγκατάσταση</a><a href="#verify">Έλεγχος ZIP</a><a href="#faq">Βοήθεια</a></nav>
+<a class="repo" href="https://github.com/itskudasai/GTA6-Greek" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 .8a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.25.8-.56v-2.16c-3.24.71-3.92-1.38-3.92-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.21 1.79 1.21 1.04 1.79 2.73 1.28 3.4.98.1-.76.4-1.28.74-1.57-2.59-.3-5.3-1.3-5.3-5.7 0-1.26.44-2.29 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05a4.4 4.4 0 0 1 1.18 3.1c0 4.41-2.72 5.4-5.31 5.69.42.36.79 1.07.79 2.16v3.2c0 .32.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub<svg><use href="#ext"/></svg></a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="links" aria-label="Μενού"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
 <main>
-<section class="hero"><div class="wrap">
-<div class="meta">STORY MODE <i></i> WINDOWS x64</div>
-<h1>Το GTA VI<br><em>στα ελληνικά.</em></h1>
-<p>Ελληνικά μενού, υπότιτλοι και μηνύματα.<br>562.989 καταχωρίσεις με ελληνική γραμματοσειρά.</p>
-<div class="actions"><a class="button download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip" download="GTA6_Greek_All_Launchers_0.8.1.zip"><svg><use href="#down"/></svg>Download <span>50,9 MB</span></a><a class="soft" href="#install">Οδηγίες εγκατάστασης <svg><use href="#arrow"/></svg></a></div>
-<p class="caption"><span class="downloads" id="download-count" role="status" title="Συνολικές λήψεις του ZIP στο GitHub, μαζί με τις επαναλαμβανόμενες" hidden><svg aria-hidden="true"><use href="#down"/></svg><span></span></span>Suspect Native και Vodka Continued · <a href="#verify">Έλεγχος ZIP</a></p>
+<section class="hero" aria-labelledby="title">
+<div class="scene" aria-hidden="true"><div class="night"></div></div>
+<div class="wrap intro">
+<div class="eyebrow"><a class="ver" href="#release">v0.8.1</a><span>STORY MODE</span><i></i><span>WINDOWS x64</span></div>
+<h1 id="title"><img src="lettering.svg" width="520" height="250" alt="GTA VI στα ελληνικά"></h1>
+<p>Ελληνικοί υπότιτλοι, μενού και μηνύματα για το&nbsp;Story Mode του Grand Theft Auto VI.</p>
+<div class="actions"><a class="button download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip" download="GTA6_Greek_All_Launchers_0.8.1.zip"><svg><use href="#down"/></svg>Λήψη mod <span>50,9 MB</span></a><a class="soft" href="#install"><svg><use href="#book"/></svg>Εγκατάσταση</a></div>
+<div class="stats">
+<span id="download-count" role="status" title="Συνολικές λήψεις του ZIP στο GitHub, μαζί με τις επαναλαμβανόμενες" hidden><svg><use href="#down"/></svg><span></span></span>
+<span><svg><use href="#comment"/></svg>562.989 μεταφράσεις</span>
+</div>
+<div class="switch" role="group" aria-label="Φωτισμός σκηνής" hidden>
+<button type="button" data-mode="sunset" aria-pressed="true" aria-label="Ηλιοβασίλεμα" title="Ηλιοβασίλεμα"><svg><use href="#sun"/></svg></button>
+<button type="button" data-mode="midnight" aria-pressed="false" aria-label="Νύχτα" title="Νύχτα"><svg><use href="#moon"/></svg></button></div>
 </div></section>
-<div class="wrap">
+<div class="wrap content">
 <section id="preview" aria-labelledby="preview-title">
-<div class="meta" lang="en">PREVIEW</div>
-<h2 id="preview-title">Εικόνες από το παιχνίδι</h2>
+<div class="gallery-heading"><h2 id="preview-title">Εικόνες από το παιχνίδι</h2>
+<div class="arrows" hidden><button aria-label="Προηγούμενα στιγμιότυπα" type="button" id="back"><svg><use href="#right"/></svg></button><button aria-label="Επόμενα στιγμιότυπα" type="button" id="next"><svg><use href="#right"/></svg></button></div></div>
 <div class="shots">
 <a href="preview/dialogue.webp" aria-label="Μεγέθυνση — Υπότιτλοι" data-title="Υπότιτλοι"><img src="preview/dialogue.webp" alt="Δύο γυναίκες συνομιλούν με ελληνικούς υπότιτλους σε δύο γραμμές." width="2048" height="1161" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a>
 <a href="preview/settings.webp" aria-label="Μεγέθυνση — Ρυθμίσεις" data-title="Ρυθμίσεις"><img src="preview/settings.webp" alt="Μενού μάχης με επιλεγμένη την ισχύ υποβοήθησης στόχευσης." width="2047" height="1152" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a>
@@ -55,14 +76,14 @@
 </section>
 <section id="install">
 <div class="meta">ΕΓΚΑΤΑΣΤΑΣΗ</div>
-<h2>Πώς ανοίγεις το παιχνίδι;</h2>
-<p>Διάλεξε μία από τις τρεις εκδόσεις του mod. Στο Vodka θα βρεις τον renderer στο <b>Settings → Graphics → Renderer</b>.</p>
-<nav class="choices" aria-label="Επιλογή έκδοσης">
+<h2>Διάλεξε launcher</h2>
+<p>Το ZIP περιέχει και τις τρεις εκδόσεις. Στο Vodka έλεγξε το <b>Settings → Graphics → Renderer</b>.</p>
+<div class="guide"><nav class="choices" aria-label="Επιλογή έκδοσης">
 <a href="#suspect"><svg><use href="#layers"/></svg><span>Suspect Native<small>3.2.0 · VISE + VFS</small></span></a>
 <a href="#native"><svg><use href="#chip"/></svg><span>Vodka Native<small>Continued 1.1.5 · VISE + VFS</small></span></a>
 <a href="#legacy"><svg><use href="#cube"/></svg><span>Vodka Legacy<small>Continued 1.1.5 · DLL</small></span></a>
 </nav>
-<section class="panel" id="suspect">
+<div class="instructions"><section class="panel" id="suspect">
 <div class="tag">01 / SUSPECT NATIVE</div><h3>Εγκατάσταση με VISE</h3>
 <p>Χρειάζεσαι λειτουργικό VISE με VFS στο Suspect. Κλείσε το παιχνίδι και τον launcher και κράτησε αντίγραφα όσων θα αντικαταστήσεις.</p>
 <ol><li>Κάνε εξαγωγή του ZIP. Άνοιξε τον φάκελο <b>01 - Suspect Native (VISE)</b> και μετά το <code>INSTALL</code>.</li>
@@ -92,28 +113,28 @@ greek_font.bin</pre></li>
 <li>Άνοιξε τον launcher και ενεργοποίησε το <code>gta6_arabic_fr.dll</code> στο Mods. Τα ονόματα των αρχείων προέρχονται από το αρχικό πρόσθετο. Διατήρησέ τα ως έχουν.</li></ol>
 <details><summary>Έχω ήδη την 0.8 Legacy</summary><p>Με κλειστό παιχνίδι και launcher κράτησε αντίγραφο και αντικατάστησε μόνο το <code>mods/greek_text.bin</code> από το INSTALL του φακέλου 03.</p></details>
 </section>
-<p class="note"><b>Δοκιμή</b> · Άνοιξε το Story Mode με γλώσσα English και ενεργούς υπότιτλους. Έλεγξε το μενού «ΜΕΓΕΘΟΣ ΚΕΙΜΕΝΟΥ ΜΕΝΟΥ» και έναν διάλογο.</p>
+<p class="note"><b>Δοκιμή</b> · Άνοιξε το Story Mode με γλώσσα English και ενεργούς υπότιτλους. Έλεγξε το μενού «ΜΕΓΕΘΟΣ ΚΕΙΜΕΝΟΥ ΜΕΝΟΥ» και έναν διάλογο.</p></div></div>
 </section>
-<section id="verify">
+<section id="verify"><div>
 <div class="meta">ΕΚΔΟΣΗ 0.8.1</div><h2>Έλεγξε το ZIP σου</h2>
 <p>Αν έχεις ήδη το ενιαίο αρχείο, μπορείς να το συγκρίνεις με το πρωτότυπο. Ο έλεγχος γίνεται στη συσκευή σου, χωρίς μεταφόρτωση. Η ταύτιση δεν αποτελεί έλεγχο για κακόβουλο λογισμικό.</p>
-<div class="verify"><b>GTA6_Greek_All_Launchers_0.8.1.zip</b><small>50.878.653 bytes · SHA-256</small>
+</div><div class="verify"><b>GTA6_Greek_All_Launchers_0.8.1.zip</b><small>50.878.653 bytes · SHA-256</small>
 <div class="path"><code id="sum">e9752b1232ccf75658c46191f224eacc9de1fdba6960b3d560c25af7591d69f1</code><button hidden type="button">Αντιγραφή</button></div>
 <label hidden class="button" id="select">Επιλογή ZIP<input type="file" accept=".zip" id="file"></label>
-<output id="result" aria-live="polite"></output></div>
-<p class="small"><a class="download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip" download="GTA6_Greek_All_Launchers_0.8.1.zip">Λήψη του ενιαίου ZIP 0.8.1</a> · <a href="https://github.com/itskudasai/GTA6-Greek/releases/tag/v0.8.1">Σελίδα έκδοσης στο GitHub</a></p>
+<output id="result" aria-live="polite"></output>
+<p class="small"><a class="download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip" download="GTA6_Greek_All_Launchers_0.8.1.zip">Λήψη του ενιαίου ZIP 0.8.1</a> · <a href="https://github.com/itskudasai/GTA6-Greek/releases/tag/v0.8.1">Σελίδα έκδοσης στο GitHub</a></p></div>
 </section>
-<section id="faq"><div class="meta">ΒΟΗΘΕΙΑ</div><h2>Συχνές ερωτήσεις</h2>
+<section id="faq"><div><div class="meta">ΒΟΗΘΕΙΑ</div><h2>Συχνές ερωτήσεις</h2></div><div>
 <details><summary>Γιατί το παιχνίδι εμφανίζεται στα αγγλικά;</summary><p>Στο Vodka έλεγξε πρώτα τον renderer. Το DLL του Legacy δεν ενεργοποίησε τη μετάφραση στο Native στις δοκιμές της κοινότητας. Στο Native αναζήτησε <code>ua-text</code> και <code>562989 strings loaded</code> στο πιο πρόσφατο <code>vise.log</code>. Για Legacy έλεγξε το ενεργό προφίλ, τα τέσσερα αρχεία και το System → Logs.</p></details>
 <details><summary>Βλέπω κουτάκια ή ξένους χαρακτήρες. Τι ελέγχω;</summary><p>Σε Native έλεγξε το VFS και τη διαδρομή <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code>. Σε Legacy έλεγξε το <code>greek_font.bin</code> δίπλα στο DLL. Χρησιμοποίησε γραμματοσειρά και κείμενα της ίδιας έκδοσης.</p></details>
 <details><summary>Τι κάνω αν τα Windows μπλοκάρουν αρχείο;</summary><p>Σταμάτησε την εγκατάσταση. Άφησε την προστασία ενεργή και το αρχείο σε καραντίνα. Το VISE και το VFS δεν περιλαμβάνονται στο ελληνικό ZIP. Αν το VFS δεν είναι διαθέσιμο, το Vodka Legacy λειτουργεί χωρίς αυτό.</p></details>
 <details><summary>Πώς αφαιρώ τη μετάφραση;</summary><p>Κλείσε το παιχνίδι και τον launcher. Σύγκρινε τον φάκελο INSTALL της επιλογής σου με την εγκατάστασή σου, αφαίρεσε μόνο τα αρχεία του mod που πρόσθεσες και επανάφερε τα αντίγραφά σου. Διατήρησε τους υπόλοιπους φακέλους mods και plugins.</p></details>
-<details><summary>Πώς αναφέρω λάθος μετάφραση;</summary><p>Σημείωσε το κείμενο όπως εμφανίζεται, το σημείο του παιχνιδιού, τον launcher και τον renderer. Πρόσθεσε την προτεινόμενη διόρθωση και, αν μπορείς, μια εικόνα χωρίς προσωπικά στοιχεία.</p></details>
-</section>
+<details><summary>Πώς αναφέρω λάθος μετάφραση;</summary><p>Σημείωσε το κείμενο όπως εμφανίζεται, το σημείο του παιχνιδιού, τον launcher και τον renderer. Πρόσθεσε την προτεινόμενη διόρθωση και, αν μπορείς, μια εικόνα χωρίς προσωπικά στοιχεία. <a href="https://github.com/itskudasai/GTA6-Greek/issues">Αναφορά στο GitHub ↗</a></p></details>
+</div></section>
 <section id="release"><div class="meta">ΙΣΤΟΡΙΚΟ</div><h2>Τι άλλαξε στην 0.8.1</h2>
 <p>Ενοποιήσαμε το όνομα «Τζέισον Ντουβάλ» σε 220 σημεία, σε 218 εγγραφές. Διατηρήσαμε τις προηγούμενες διορθώσεις ονομάτων, τους τόνους στα πεζά και το τελικό Σ στα κεφαλαία.</p>
 <p class="small">Παιχνίδι 1.0.2.1 · Windows x64 · Story Mode</p></section>
 </div></main>
 <footer><div class="wrap"><a href="#top">Επιστροφή στην αρχή ↑</a> · <a href="https://github.com/itskudasai/GTA6-Greek">GitHub</a><p>Ανεπίσημη ελληνική μετάφραση της κοινότητας. Δεν συνδέεται με τη Rockstar Games ή την Take-Two Interactive.</p>
-<p>Εργαλεία και γραμματοσειρές · <a href="https://github.com/letilav0/VISE">VISE</a> · <a href="https://github.com/Elinchi/GTA6-Ukrainizer-VISE">Elinchi</a> · <a href="https://github.com/Tetn5/GTA6-Arabic">Tetn_5</a> · Noto Sans</p></div></footer>
+<p>Εργαλεία και γραμματοσειρές · <a href="https://github.com/letilav0/VISE">VISE</a> · <a href="https://github.com/Elinchi/GTA6-Ukrainizer-VISE">Elinchi</a> · <a href="https://github.com/Tetn5/GTA6-Arabic">Tetn_5</a> · Noto Sans · <a href="inter-license.txt">Inter</a></p></div></footer>
 </body></html>
