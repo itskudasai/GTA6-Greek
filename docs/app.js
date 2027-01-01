@@ -45,7 +45,7 @@ if (window.crypto && crypto.subtle) {
     try{
       const bytes=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());
       const hex=Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('');
-      if(hex===document.querySelector('#sum').textContent) result.textContent='Το αρχείο ταυτίζεται με την ανανεωμένη 0.8.1 του Kudasai.';
+      if(hex===document.querySelector('#sum').textContent) result.textContent='Το αρχείο ταυτίζεται με το ανανεωμένο ZIP της έκδοσης 0.8.1.';
       else if(hex==='e9752b1232ccf75658c46191f224eacc9de1fdba6960b3d560c25af7591d69f1') result.textContent='Έχεις την πρώτη 0.8.1. Για την ενημέρωση κατέβασε το νέο ZIP και αντικατάστησε μόνο το αρχείο κειμένου.';
       else result.textContent='Το αρχείο διαφέρει από τα δύο ZIP της 0.8.1. Έλεγξε την προέλευσή του.';
     } catch {result.textContent='Ο έλεγχος δεν ολοκληρώθηκε. Δοκίμασε ξανά.';}

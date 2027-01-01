@@ -1,6 +1,6 @@
 # GTA VI στα ελληνικά
 
-**Ελληνική μετάφραση από Kudasai** για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.1** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
+**Ελληνική μετάφραση** για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.1** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
 
 **[⬇ Download • v0.8.1 • 48,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
 
@@ -51,6 +51,7 @@
 
 ## Συντελεστές και πηγές
 
+- **Kudasai** · Ελληνική μετάφραση
 - [VISE](https://github.com/letilav0/VISE) και [VISE VFS](https://github.com/letilav0/VISE/tree/main/plugins/vise-vfs) για τη φόρτωση στο Native.
 - [Elinchi · GTA6-Ukrainizer-VISE](https://github.com/Elinchi/GTA6-Ukrainizer-VISE/releases/tag/v0.2.0) για το πρόσθετο κειμένου `ua_text.asi`.
 - [Tetn_5 · GTA6-Arabic](https://github.com/Tetn5/GTA6-Arabic) για το αρχικό υπόδειγμα γραμματοσειράς και το DLL του Legacy.
