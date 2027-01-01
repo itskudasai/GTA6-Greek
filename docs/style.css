@@ -120,6 +120,8 @@ kbd{padding:3px 6px;border-radius:4px}
 .verify p{margin:17px 0 0}
 input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}
 output:not(:empty){display:block;font-weight:bold;margin-top:14px}
+#installer{margin-top:22px;border-bottom:1px solid var(--border)}
+.panel pre{white-space:pre-wrap}
 details{border-top:1px solid var(--border)}
 summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;gap:20px;padding:20px 0;list-style:none;font-weight:bold;font-size:17px;line-height:1.5;letter-spacing:-.02em}
 summary::-webkit-details-marker{display:none}
@@ -197,6 +199,7 @@ summary{font-size:15px}.path{flex-direction:column;align-items:start;padding:10p
 .actions{width:100%;gap:8px}.button,.soft{font-size:14px;gap:7px;padding:0 12px;min-height:50px}.actions .button{flex:1}.button.download span{font-size:12px;padding-left:8px}
 .actions svg{width:18px}.stats{flex-wrap:wrap;row-gap:6px}
 }
+@media(max-width:410px){.actions{flex-direction:column;align-items:stretch}.actions .button,.actions .soft{flex:auto}}
 @media(max-width:380px){.actions{flex-wrap:wrap}.actions .button{flex:auto}.actions .soft{flex:auto}.soft svg{display:none}.hero p{font-size:14px}.bar{gap:4px}.gallery-heading h2:before{display:none}.stats{font-size:11px}}
 @media(max-height:450px) and (orientation:landscape){
 #viewer{width:98vw;max-width:98vw;max-height:98dvh}

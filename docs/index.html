@@ -16,8 +16,8 @@
 <meta property="og:image:alt" content="Ηλιοβασίλεμα πίσω από τους ουρανοξύστες του Vice City">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg?v=city1" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=city1">
-<script src="app.js?v=be6563975c" defer></script>
+<link rel="stylesheet" href="style.css?v=17fce0ba9a">
+<script src="app.js?v=3ebad8acd4" defer></script>
 </head>
 <body>
 <svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -46,7 +46,7 @@
 <div class="eyebrow"><a class="ver" href="#release">v0.8.2</a><span>STORY MODE</span><i></i><span>WINDOWS x64</span></div>
 <h1 id="title"><img src="lettering.svg?v=city1" width="520" height="250" alt="GTA VI στα ελληνικά"></h1>
 <p>Υπότιτλοι, μενού και μηνύματα στο Story Mode.<br>Ελληνική μετάφραση από <strong>Kudasai</strong></p>
-<div class="actions"><a class="button download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip" download="GTA6_Greek_All_Launchers_0.8.2.zip"><svg><use href="#down"/></svg>Λήψη mod <span>47,2 MB</span></a><a class="soft" href="#install"><svg><use href="#book"/></svg>Εγκατάσταση</a></div>
+<div class="actions"><a class="button download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip" download="GTA6_Greek_All_Launchers_0.8.2.zip"><svg><use href="#down"/></svg>Λήψη ZIP <span>47,2 MB</span></a><a class="soft" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip" download="GTA6-Greek-AutoSetup-0.8.2.zip" aria-label="Λήψη installer για Windows, Beta, 47,5 MB" title="AutoSetup για Windows · 47,5 MB · Δοκιμαστική έκδοση χωρίς ψηφιακή υπογραφή"><svg><use href="#down"/></svg>Installer (Beta)</a></div>
 <div class="stats">
 <span id="download-count" role="status" title="Λήψεις όλων των εκδόσεων και ενημερώσεων στο GitHub, μαζί με τις επαναλαμβανόμενες" hidden><svg><use href="#down"/></svg><span></span></span>
 <span><svg><use href="#comment"/></svg>562.989 μεταφράσεις</span>
@@ -83,35 +83,51 @@ Vice City<span></span>
 </section>
 <section id="install">
 <div class="meta">ΕΓΚΑΤΑΣΤΑΣΗ</div>
-<h2>Διάλεξε launcher</h2>
-<p>Διάλεξε έναν από τους τρεις φακέλους. Αν έχεις ήδη τη μετάφραση, <a href="#refresh">δες πρώτα πώς την ενημερώνεις</a>. Στο Vodka έλεγξε το <b>Settings → Graphics → Renderer</b>.</p>
+<h2>Πώς το εγκαθιστώ;</h2>
+<p>Αρκεί μία λήψη. Για το <b>ZIP μετάφρασης</b> κάνε «Εξαγωγή όλων» και διάλεξε τον launcher σου παρακάτω. Αν έχεις ήδη τη μετάφραση, <a href="#refresh">δες πώς την ενημερώνεις</a>.</p>
+<details id="installer"><summary>Κατέβασα τον installer (Beta). Τι κάνω;</summary>
+<p>Το AutoSetup περιέχει ολόκληρη τη μετάφραση για Windows 10/11 x64 με .NET Framework 4.8. Είναι δοκιμαστικό, χωρίς ψηφιακή υπογραφή, και δεν έχει δοκιμαστεί σε πραγματικό περιβάλλον Windows. Αν τα Windows αποκλείσουν αρχείο, σταμάτησε την εγκατάσταση και άφησέ το σε καραντίνα.</p>
+<p>Κάνε εξαγωγή και άνοιξε το <code>GTA6-Greek-AutoSetup-0.8.2.exe</code>. Έλεγξε τον φάκελο και τον renderer που βρήκε. Κλείσε το παιχνίδι και τον launcher και πάτησε το κουμπί εγκατάστασης.</p>
+<p>Στο Native, αν λείπει το VISE ή το VFS, ο installer κατεβάζει το πακέτο VISE 1.2.6 (20,9 MB). Στο Legacy χρησιμοποιεί το DLL. Μετά την εγκατάσταση μπες στο Story Mode με γλώσσα English και ενεργούς υπότιτλους. <a href="https://github.com/itskudasai/GTA6-Greek/blob/main/INSTRUCTIONS.md#installer">Αναλυτικές οδηγίες AutoSetup</a></p></details>
 <div class="guide"><nav class="choices" aria-label="Επιλογή έκδοσης">
 <a href="#suspect"><svg><use href="#layers"/></svg><span>Suspect Native<small>3.2.0 · VISE + VFS</small></span></a>
 <a href="#native"><svg><use href="#chip"/></svg><span>Vodka Native<small>Continued 1.1.5 · VISE + VFS</small></span></a>
 <a href="#legacy"><svg><use href="#cube"/></svg><span>Vodka Legacy<small>Continued 1.1.5 · DLL</small></span></a>
 </nav>
 <div class="instructions"><section class="panel" id="suspect">
-<div class="tag">01 / SUSPECT NATIVE</div><h3>Εγκατάσταση με VISE</h3>
-<p>Χρειάζεσαι λειτουργικό VISE με VFS στο Suspect. Κλείσε το παιχνίδι και τον launcher και κράτησε αντίγραφα όσων θα αντικαταστήσεις.</p>
-<ol><li>Κάνε εξαγωγή του ZIP. Άνοιξε τον φάκελο <b>01 - Suspect Native (VISE)</b> και μετά το <code>INSTALL</code>.</li>
-<li>Πάτησε <kbd>Win</kbd> + <kbd>R</kbd> και άνοιξε την παρακάτω διαδρομή. Στην τυπική εγκατάσταση θα βρεις εκεί τα <code>suspect_native.dll</code> και <code>vise_core.dll</code>.<div class="path"><code>%LOCALAPPDATA%\Suspect\native\native</code><button hidden type="button">Αντιγραφή</button></div></li>
-<li>Απενεργοποίησε άλλες μεταφράσεις. Μετακίνησε το παλιό πρόσθετο της μετάφρασης και τα δικά του TSV εκτός του <code>plugins</code>.</li>
-<li>Συγχώνευσε τους φακέλους <code>plugins</code> και <code>mods</code> του INSTALL με τους αντίστοιχους φακέλους του Native. Το πακέτο δεν μπαίνει στο Add mod.</li></ol>
-<details><summary>Έλεγχος αρχείων Native</summary><p>Στο <code>plugins</code> θα βρεις τα <code>greek_text.asi</code>, <code>greekVI.ini</code> και <code>gr.bin</code>. Η γραμματοσειρά βρίσκεται στο <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code>.</p></details>
+<div class="tag">01 / SUSPECT NATIVE</div><h3>Εγκατάσταση με VISE και VFS</h3>
+<h4>1. Βρες τον φάκελο του launcher</h4>
+<p>Στο Suspect επίλεξε <b>Native</b>. Πάτησε <kbd>Win</kbd> + <kbd>R</kbd> και άνοιξε την παρακάτω διαδρομή. Στον φάκελο θα βρεις το <code>suspect_native.dll</code>.</p>
+<div class="path"><code>%LOCALAPPDATA%\Suspect\native\native</code><button hidden type="button">Αντιγραφή</button></div>
+<p>Αν έχεις αλλάξει διαδρομή, διάλεξε τον φάκελο με το ίδιο DLL.</p>
+<h4>2. Έλεγξε το VISE και το VFS</h4>
+<ol><li>Κλείσε το παιχνίδι και τον launcher. Κράτησε αντίγραφα των αρχείων που θα αντικαταστήσεις. Αν υπάρχουν ήδη τα <code>vise_core.dll</code> και <code>plugins/vise-vfs.asi</code>, πήγαινε στο βήμα 3.</li>
+<li>Αν λείπουν, κατέβασε από τα Assets το <a href="https://github.com/letilav0/VISE/releases/latest">VISE for Windows</a> (Windows x64 Runner Bundle). Κάνε εξαγωγή και άνοιξε το <code>Install-VISE.cmd</code>.</li>
+<li>Επίλεξε την καταχώριση του launcher με τη διαδρομή του βήματος 1. Έλεγξε ότι υπάρχουν πλέον και τα δύο αρχεία. Αν τα Windows αποκλείσουν αρχείο, σταμάτησε και άφησέ το σε καραντίνα.</li></ol>
+<h4>3. Εγκατάστησε τη μετάφραση</h4>
+<ol><li>Απενεργοποίησε τυχόν παλιό DLL της μετάφρασης και μετακίνησε τα παλιά TSV της εκτός του <code>plugins</code>.</li>
+<li>Στο ελληνικό ZIP άνοιξε <b>01 - Suspect Native (VISE) → INSTALL</b>. Αντέγραψε τους δύο φακέλους <code>plugins</code> και <code>mods</code> δίπλα στο <code>vise_core.dll</code>. Συγχώνευσέ τους με τους υπάρχοντες. Μην αντιγράψεις τον φάκελο INSTALL και μη χρησιμοποιήσεις το Add mod.</li>
+<li>Άνοιξε τον launcher. Έλεγξε στο VISE ότι είναι ενεργά τα <code>greek_text.asi</code> και <code>vise-vfs.asi</code>. Μπες στο <b>Story Mode</b> με γλώσσα <b>English</b> και ενεργούς υπότιτλους.</li></ol>
+<details><summary>Πού πρέπει να βρίσκονται τα αρχεία;</summary><pre>vise_core.dll
+plugins/vise-vfs.asi
+plugins/greek_text.asi
+plugins/greekVI.ini
+plugins/gr.bin
+mods/stream/GreekFont/gfxfontlib_efigs.gfx</pre><p>Για άλλη διαδρομή εγκατάστασης, έλεγξε ποιο <code>vise.log</code> ενημερώνεται όταν ξεκινά το παιχνίδι.</p></details>
+<p><a href="https://github.com/itskudasai/GTA6-Greek/blob/main/INSTRUCTIONS.md#native">Πλήρης οδηγός Native και VISE</a></p>
 </section>
 <section class="panel" id="native">
-<div class="tag">02 / VODKA CONTINUED NATIVE · ΔΟΚΙΜΑΣΤΙΚΗ</div><h3>Εγκατάσταση με VISE</h3>
-<p>Χρειάζεσαι VISE και VFS για να εμφανίζονται σωστά τα ελληνικά γράμματα. Η 0.8.2 δεν έχει επιβεβαιωθεί μέσα στο παιχνίδι με αυτόν τον renderer.</p>
-<h4>1. Εγκατάσταση VISE (μόνο την πρώτη φορά)</h4>
-<ol><li>Στο Vodka διάλεξε <b>Settings → Graphics → Renderer → Native</b>. Άνοιξε <b>Mods → Folders → Open folder</b> και πήγαινε ένα επίπεδο πάνω, δίπλα στο <code>vodka-continued.exe</code>. Κλείσε παιχνίδι και launcher.</li>
-<li>Αν υπάρχουν ήδη <code>vise_core.dll</code> και <code>plugins/vise-vfs.asi</code>, προχώρησε στο βήμα 2. Αλλιώς, κατέβασε το <a href="https://github.com/letilav0/VISE/releases/latest">VISE for Windows</a> από τα Assets (Windows Runner Bundle, όχι SDK ή Source code).</li>
-<li>Κάνε εξαγωγή του ZIP του VISE και εκτέλεσε το <code>Install-VISE.cmd</code>. Επίλεξε το Vodka Continued που εμφανίζει το <code>vodka-continued.exe</code> στον κεντρικό φάκελο, όχι τυχαία τον ξεχωριστό Native runner.</li>
-<li>Έλεγξε ότι υπάρχουν <code>vise_core.dll</code> και <code>plugins/vise-vfs.asi</code>. Αν το VFS είναι στο <code>plugins/.disabled</code>, ενεργοποίησέ το. Δεν χρειάζεται ξεχωριστός φάκελος με το όνομα VISE.</li></ol>
-<h4>2. Εγκατάσταση ελληνικού mod</h4>
-<ol><li>Απενεργοποίησε άλλες μεταφράσεις και τυχόν DLL του Legacy. Κλείσε τον launcher και κράτησε αντίγραφα των ομώνυμων αρχείων. Φύλαξε παλιά TSV της μετάφρασης εκτός plugins.</li>
-<li>Από το ελληνικό ZIP άνοιξε <b>02 - Vodka Continued Native (VISE) → INSTALL</b>. Αντέγραψε τους φακέλους <code>plugins</code> και <code>mods</code> δίπλα στο <code>vise_core.dll</code>, συγχωνεύοντας τους υπάρχοντες φακέλους.</li>
-<li>Άνοιξε ξανά τον launcher. Στο <b>Mods → VISE</b> ενεργοποίησε το VISE, το <code>greek_text.asi</code> και το <code>vise-vfs.asi</code> στο ενεργό προφίλ.</li>
-<li>Ξεκίνα το Story Mode με γλώσσα English και ενεργούς υπότιτλους.</li></ol>
+<div class="tag">02 / VODKA CONTINUED NATIVE · ΔΟΚΙΜΑΣΤΙΚΗ</div><h3>Εγκατάσταση με VISE και VFS</h3>
+<h4>1. Βρες τον φάκελο του launcher</h4>
+<p>Στο Vodka επίλεξε <b>Settings → Graphics → Renderer → Native</b>. Άνοιξε <b>Mods → Folders → Open folder</b> και πήγαινε ένα επίπεδο πάνω, εκεί που βρίσκεται το <code>vodka-continued.exe</code>. Στο <b>Mods → VISE</b> μπορείς να ελέγξεις τα ενεργά πρόσθετα.</p>
+<h4>2. Έλεγξε το VISE και το VFS</h4>
+<ol><li>Κλείσε το παιχνίδι και τον launcher. Κράτησε αντίγραφα των αρχείων που θα αντικαταστήσεις. Αν υπάρχουν ήδη τα <code>vise_core.dll</code> και <code>plugins/vise-vfs.asi</code>, πήγαινε στο βήμα 3.</li>
+<li>Αν λείπουν, κατέβασε από τα Assets το <a href="https://github.com/letilav0/VISE/releases/latest">VISE for Windows</a> (Windows x64 Runner Bundle). Κάνε εξαγωγή και άνοιξε το <code>Install-VISE.cmd</code>.</li>
+<li>Επίλεξε την καταχώριση του launcher με τη διαδρομή του βήματος 1. Έλεγξε ότι υπάρχουν πλέον και τα δύο αρχεία. Αν τα Windows αποκλείσουν αρχείο, σταμάτησε και άφησέ το σε καραντίνα.</li></ol>
+<h4>3. Εγκατάστησε τη μετάφραση</h4>
+<ol><li>Απενεργοποίησε τυχόν παλιό DLL της μετάφρασης και μετακίνησε τα παλιά TSV της εκτός του <code>plugins</code>.</li>
+<li>Στο ελληνικό ZIP άνοιξε <b>02 - Vodka Continued Native (VISE) → INSTALL</b>. Αντέγραψε τους δύο φακέλους <code>plugins</code> και <code>mods</code> δίπλα στο <code>vise_core.dll</code>. Συγχώνευσέ τους με τους υπάρχοντες. Μην αντιγράψεις τον φάκελο INSTALL και μη χρησιμοποιήσεις το Add mod.</li>
+<li>Άνοιξε τον launcher. Έλεγξε στο VISE ότι είναι ενεργά τα <code>greek_text.asi</code> και <code>vise-vfs.asi</code>. Μπες στο <b>Story Mode</b> με γλώσσα <b>English</b> και ενεργούς υπότιτλους.</li></ol>
 <details><summary>Πού πρέπει να βρίσκονται τα αρχεία;</summary><pre>vise_core.dll
 plugins/vise-vfs.asi
 plugins/greek_text.asi
@@ -135,12 +151,14 @@ greek_font.bin</pre></li>
 </section>
 <section id="verify"><div>
 <div class="meta">ΕΚΔΟΣΗ 0.8.2</div><h2>Έλεγξε το ZIP σου</h2>
-<p>Αν έχεις ήδη το ενιαίο αρχείο, μπορείς να το συγκρίνεις με το πρωτότυπο. Ο έλεγχος γίνεται στη συσκευή σου, χωρίς μεταφόρτωση. Η ταύτιση δεν αποτελεί έλεγχο για κακόβουλο λογισμικό.</p>
+<p>Επίλεξε το ZIP της μετάφρασης ή του installer για να το συγκρίνεις με το αντίστοιχο αρχείο του GitHub. Ο έλεγχος γίνεται στη συσκευή σου, χωρίς μεταφόρτωση. Η ταύτιση δεν αποτελεί έλεγχο για κακόβουλο λογισμικό.</p>
 </div><div class="verify"><b>GTA6_Greek_All_Launchers_0.8.2.zip</b><small>47.187.011 bytes · SHA-256</small>
 <div class="path"><code id="sum">fd769abe2c4d307bb427a06cc60fbe26bf462b121346a8b131605e8b52d1eb6b</code><button hidden type="button">Αντιγραφή</button></div>
+<b>GTA6-Greek-AutoSetup-0.8.2.zip</b><small>47.507.220 bytes · SHA-256</small>
+<div class="path"><code id="setup-sum">6e5df3ef07f90d8fa3c6be79636b00deec7e5b596845204db0e21e5c1a3ea387</code><button hidden type="button">Αντιγραφή</button></div>
 <label hidden class="button" id="select">Επιλογή ZIP<input type="file" accept=".zip" id="file"></label>
 <output id="result" aria-live="polite"></output>
-<p class="small"><a class="download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip" download="GTA6_Greek_All_Launchers_0.8.2.zip">Λήψη του ενιαίου ZIP 0.8.2</a> · <a href="https://github.com/itskudasai/GTA6-Greek/releases/tag/v0.8.2">Σελίδα έκδοσης στο GitHub</a></p></div>
+<p class="small"><a class="download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip" download="GTA6_Greek_All_Launchers_0.8.2.zip">ZIP μετάφρασης</a> · <a href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip">Installer (Beta)</a> · <a href="https://github.com/itskudasai/GTA6-Greek/releases/tag/v0.8.2">Σελίδα έκδοσης στο GitHub</a></p></div>
 </section>
 <section id="faq"><div><div class="meta">ΒΟΗΘΕΙΑ</div><h2>Συχνές ερωτήσεις</h2></div><div>
 <details id="refresh"><summary>Έχω ήδη τη μετάφραση. Πώς την ενημερώνω;</summary><p>Αν έχεις ήδη περάσει την ενημέρωση κειμένων της 0.8.1 με τις 4.344 διορθώσεις, έχεις τα ίδια κείμενα και δεν χρειάζεται να κάνεις κάτι άλλο.</p><p>Αν έχεις την 0.8.1 και λειτουργεί κανονικά, κλείσε το παιχνίδι και τον launcher. Κράτησε αντίγραφο του παλιού αρχείου εκτός παιχνιδιού. Από το INSTALL του launcher σου αντικατάστησε μόνο το ομώνυμο αρχείο κειμένου. Στο Native είναι το <b>plugins/gr.bin</b> και στο Legacy το <b>mods/greek_text.bin</b>.</p><p><b>Αν τα ονόματα διαφέρουν ή λείπουν αρχεία</b>, κάνε πλήρη εγκατάσταση. Απενεργοποίησε το παλιό πρόσθετο και κλείσε παιχνίδι και launcher. Με οδηγό το προηγούμενο ZIP, μετακίνησε μόνο τα αρχεία της παλιάς μετάφρασης σε ασφαλές σημείο εκτός παιχνιδιού. Εγκατάστησε και τα τέσσερα αρχεία από το INSTALL του launcher σου. Κράτησε ενεργή μόνο μία μετάφραση.</p></details>

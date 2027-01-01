@@ -2,21 +2,23 @@
 
 **Ελληνική μετάφραση από Kudasai** για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.2** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
 
-**[⬇ Download • v0.8.2 • 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
+**[⬇ ZIP μετάφρασης • v0.8.2 • 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
+
+[Installer για Windows · Beta · 47,5 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip) · [Οδηγίες AutoSetup](INSTRUCTIONS.md#installer)
+
+Ο installer περιέχει την ίδια μετάφραση. Αρκεί μία από τις δύο λήψεις. Ο installer δεν έχει ψηφιακή υπογραφή και δεν έχει δοκιμαστεί σε πραγματικό περιβάλλον Windows.
 
 **Η 0.8.2 περιλαμβάνει 4.344 διορθώσεις σε μενού, διαλόγους και μηνύματα.** Το ZIP περιέχει ολόκληρο το mod. Αν έχεις ήδη περάσει την ενημέρωση κειμένων της 0.8.1 με τις 4.344 διορθώσεις, έχεις τα ίδια κείμενα και δεν χρειάζεται να κάνεις κάτι άλλο.
 
 [Preview](#preview) · **[Οδηγίες εγκατάστασης](INSTRUCTIONS.md)** · [Αντιμετώπιση προβλημάτων](INSTRUCTIONS.md#help) · [Ιστορικό](#versions)
 
-## Γρήγορη εγκατάσταση
+## Εγκατάσταση από το ZIP
 
 1. [Κατέβασε το ZIP της μετάφρασης](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip) και κάνε εξαγωγή.
 2. Αν έχεις Vodka Continued, έλεγξε το **Settings → Graphics → Renderer**.
-3. Πάτησε την επιλογή που χρησιμοποιείς:
 
-   - [Vodka Legacy — η πιο απλή εγκατάσταση, χωρίς VISE](INSTRUCTIONS.md#legacy)
-   - [Vodka Native — εγκατάσταση VISE και ελληνικού mod βήμα προς βήμα](INSTRUCTIONS.md#native)
-   - [Suspect Native — εγκατάσταση](INSTRUCTIONS.md#suspect)
+- Για [Suspect Native (01) και Vodka Continued Native (02)](INSTRUCTIONS.md#native) ακολούθησε τα ίδια βήματα με VISE και VFS. Ο πίνακας δείχνει τον φάκελο κάθε launcher.
+- Αν χρησιμοποιείς [Vodka Continued Legacy (03)](INSTRUCTIONS.md#legacy), ακολούθησε μόνο τις οδηγίες του DLL. Δεν χρειάζεται VISE.
 
 **Βλέπεις κουτάκια αντί για ελληνικά;** [Δες πώς να διορθώσεις τη γραμματοσειρά](INSTRUCTIONS.md#squares).
 
@@ -42,13 +44,17 @@
 
 Κράτησε ενεργή **μία μόνο μετάφραση** ανά εγκατάσταση. Χρησιμοποίησε το DLL μόνο με Legacy. Η 0.8.2 έχει ελεγχθεί ως προς τα αρχεία και τις αντιστοιχίσεις κειμένων. Η δοκιμή του συγκεκριμένου πακέτου μέσα στο παιχνίδι εκκρεμεί.
 
-## Το ενιαίο αρχείο
+<a id="checksums"></a>
+## Έλεγχος αρχείων
 
 Κατέβασε το [ενιαίο ZIP της μετάφρασης](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip) από το GitHub Release. Διάλεξε μόνο τον φάκελο του launcher σου. Το Code → Download ZIP περιέχει τα αρχεία της ιστοσελίδας. Για επαλήθευση ακολούθησε τον [τοπικό έλεγχο](INSTRUCTIONS.md#verify).
 
 - Αρχείο `GTA6_Greek_All_Launchers_0.8.2.zip`
 - Μέγεθος 47.187.011 bytes
 - SHA-256 `fd769abe2c4d307bb427a06cc60fbe26bf462b121346a8b131605e8b52d1eb6b`
+
+- Installer `GTA6-Greek-AutoSetup-0.8.2.zip` · 47.507.220 bytes
+- SHA-256 `6e5df3ef07f90d8fa3c6be79636b00deec7e5b596845204db0e21e5c1a3ea387`
 
 <a id="versions"></a>
 ## Τι άλλαξε

@@ -1,57 +1,46 @@
 # Οδηγίες εγκατάστασης • GTA VI Greek 0.8.2
 
-[Αρχική](README.md) · [Suspect Native](#suspect) · [Vodka Native](#native) · [Vodka Legacy](#legacy) · [Βοήθεια](#help) · [Αφαίρεση](#remove)
+[Αρχική](README.md) · [Native για Suspect και Vodka](#native) · [Vodka Legacy](#legacy) · [Installer](#installer) · [Ενημέρωση](#refresh) · [Βοήθεια](#help) · [Αφαίρεση](#remove)
 
-## Πριν ξεκινήσεις
+## Ποιο αρχείο να κατεβάσω;
 
-1. [Κατέβασε το ελληνικό mod (ZIP)](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip) και κάνε δεξί κλικ → **Εξαγωγή όλων**. Μην χρησιμοποιήσεις το Code → Download ZIP του GitHub.
-2. Αν έχεις Vodka Continued, άνοιξε **Settings → Graphics → Renderer** για να δεις αν χρησιμοποιείς Native ή Legacy.
-3. Διάλεξε **μόνο έναν** από τους τρεις φακέλους του ZIP:
+Διάλεξε **ένα** από τα δύο. Και τα δύο περιέχουν ολόκληρη τη μετάφραση για το Story Mode της έκδοσης 1.0.2.1 σε Windows x64.
 
-   | Χρησιμοποιώ | Φάκελος |
-   | --- | --- |
-   | Suspect Native | [01 – Suspect Native](#suspect) |
-   | Vodka Continued με Native | [02 – Vodka Native (χρειάζεται VISE + VFS)](#native) |
-   | Vodka Continued με Legacy | [03 – Vodka Legacy (δεν χρειάζεται VISE)](#legacy) |
+1. **[ZIP μετάφρασης · 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)** (προτεινόμενο). Κάνε δεξί κλικ → **Εξαγωγή όλων** και ακολούθησε τον οδηγό για [Native](#native) ή [Legacy](#legacy). Το **Code → Download ZIP** περιέχει τα αρχεία της ιστοσελίδας.
+2. [Installer για Windows · Beta · 47,5 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip). Ακολούθησε μόνο τα [βήματα του installer](#installer). Δεν χρειάζεται να αντιγράψεις αρχεία με το χέρι.
 
-4. Κλείσε το παιχνίδι. Χρησιμοποίησε το δικό σου αντίγραφο του παιχνιδιού σε Windows x64, έκδοση 1.0.2.1, Story Mode. Αν έχεις ήδη τη μετάφραση, δες την [ενημέρωση](#refresh). Κράτησε αντίγραφο ασφαλείας των αρχείων που θα αντικαταστήσεις και απενεργοποίησε τις άλλες μεταφράσεις.
+Αν έχεις ήδη εγκατεστημένη μετάφραση, δες πρώτα την [ενημέρωση](#refresh). Φύλαξε αντίγραφο ασφαλείας των αρχείων που θα αντικαταστήσεις και απενεργοποίησε τις άλλες μεταφράσεις.
 
-**Αν χρησιμοποιείς Legacy, η εγκατάσταση είναι πιο απλή:** χρειάζεσαι μόνο τα τέσσερα αρχεία του φακέλου 03. Αν προτιμάς Native, ακολούθησε όλα τα βήματα του 02.
-
-> Αν η προστασία των Windows αποκλείσει αρχείο, σταμάτησε την εγκατάσταση. Διατήρησε την προστασία ενεργή και το αρχείο σε καραντίνα. Το VISE και το VFS είναι ξεχωριστές προϋποθέσεις για Native. Το `vise-vfs.asi` δεν διανέμεται στο ελληνικό ZIP.
+> Αν τα Windows αποκλείσουν αρχείο, σταμάτησε την εγκατάσταση. Άφησε την προστασία ενεργή και το αρχείο σε καραντίνα.
 
 <a id="suspect"></a>
-## 01 · Suspect Native 3.2.0
-
-Χρειάζεσαι ήδη λειτουργικό VISE και VFS στο Suspect.
-
-1. Κλείσε τον launcher. Πάτησε **Win + R**, επικόλλησε `%LOCALAPPDATA%\Suspect\native\native` και πάτησε Enter. Στην τυπική εγκατάσταση θα δεις το `suspect_native.dll` και το `vise_core.dll`. Αν χρησιμοποιείς άλλη διαδρομή, βρες τον φάκελο που ενημερώνει το `vise.log` του Suspect.
-2. Μετακίνησε το παλιό πρόσθετο της μετάφρασης και τυχόν δικά της αρχεία TSV εκτός του φακέλου plugins. Κράτησε χωριστά προσωπικές αλλαγές.
-3. Από τον φάκελο **01 - Suspect Native (VISE)** άνοιξε το `INSTALL`. Συγχώνευσε τα `plugins` και `mods` με τους αντίστοιχους φακέλους του βήματος 1. Απόφυγε το Add mod για αυτό το πακέτο.
-4. Συνέχισε στον [έλεγχο Native](#files).
-
 <a id="native"></a>
-## 02 · Vodka Continued 1.1.5 Native
+## Suspect Native και Vodka Continued Native
 
-**Χρειάζεσαι VISE και το πρόσθετο VFS για τα ελληνικά γράμματα.** Η έκδοση Native παραμένει δοκιμαστική. Το VISE και το VFS δεν περιλαμβάνονται στο ελληνικό ZIP.
+Και οι δύο χρησιμοποιούν **VISE με VFS**. Το VFS φορτώνει την ελληνική γραμματοσειρά. Τα βήματα είναι κοινά, αλλά κάθε launcher έχει τον δικό του φάκελο.
 
-### Βήμα 1 — Εγκατάσταση VISE (μόνο την πρώτη φορά)
+### 1. Βρες τον φάκελο του launcher
 
-1. Στο Vodka Continued επίλεξε **Settings → Graphics → Renderer → Native**. Στο **Mods → Folders → Open folder**, άνοιξε τον φάκελο mods και πήγαινε ένα επίπεδο πάνω. Αυτός είναι ο κεντρικός φάκελος, όπου βρίσκεται το `vodka-continued.exe`.
-2. Κλείσε το παιχνίδι και τον launcher. Αν βλέπεις ήδη `vise_core.dll` δίπλα στο exe και `plugins/vise-vfs.asi`, πήγαινε στο βήμα 2.
-3. Αν λείπει το VISE ή το VFS, άνοιξε τις [επίσημες εκδόσεις του VISE](https://github.com/letilav0/VISE/releases/latest). Από τα **Assets** κατέβασε **VISE for Windows** (το Windows x64 Runner Bundle, όχι Developer SDK, Manager ή Source code).
-4. Κάνε εξαγωγή του ZIP του VISE και άνοιξε το `Install-VISE.cmd`. Στη λίστα του installer διάλεξε την καταχώριση **Vodka Continued** που εμφανίζει το `vodka-continued.exe` στον κεντρικό φάκελο. Ο αριθμός της επιλογής διαφέρει από υπολογιστή σε υπολογιστή. Μη διαλέξεις τυχαία τον ξεχωριστό runner `native/hustler.exe`.
-5. Μετά την εγκατάσταση, άνοιξε τον κεντρικό φάκελο του Vodka και έλεγξε ότι υπάρχουν το `vise_core.dll` και το `plugins/vise-vfs.asi`. Αν το VFS βρίσκεται στο `plugins/.disabled`, ενεργοποίησέ το από το **Mods → VISE**, ή με κλειστό launcher μετέφερε μόνο το `vise-vfs.asi` στον φάκελο `plugins`.
+| Launcher | Φάκελος στο ZIP | Πού θα εγκαταστήσεις το mod |
+| --- | --- | --- |
+| Suspect 3.2.0 → Native | `01 - Suspect Native (VISE)` | Πάτησε **Win + R**, γράψε `%LOCALAPPDATA%\Suspect\native\native` και πάτησε Enter. Αναζήτησε το `suspect_native.dll`. |
+| Vodka Continued 1.1.5 → Native (δοκιμαστικό) | `02 - Vodka Continued Native (VISE)` | Επίλεξε **Settings → Graphics → Renderer → Native**. Από **Mods → Folders → Open folder** πήγαινε ένα επίπεδο πάνω, εκεί που βρίσκεται το `vodka-continued.exe`. |
 
-> Δεν υπάρχει απαραίτητα ξεχωριστός φάκελος με το όνομα VISE. Συνήθως τα αρχεία του βρίσκονται δίπλα στο `vodka-continued.exe`. Αν έχεις διαφορετικό launcher ή προσαρμοσμένη εγκατάσταση, επιβεβαίωσε τον ενεργό φάκελο ελέγχοντας ποιο `vise.log` ενημερώνεται όταν ξεκινάει το παιχνίδι.
+Κλείσε το παιχνίδι και τον launcher. Αν έχεις προσαρμοσμένη εγκατάσταση με VISE, χρησιμοποίησε τον φάκελο όπου ενημερώνεται το `vise.log` όταν ξεκινά το παιχνίδι.
 
-### Βήμα 2 — Πέρασε την ελληνική μετάφραση
+### 2. Έλεγξε το VISE και το VFS
 
-1. Κλείσε το παιχνίδι και τον launcher. Αν υπάρχει παλιό DLL του Legacy, απενεργοποίησέ το. Μετακίνησε παλιά TSV της ελληνικής μετάφρασης εκτός plugins.
-2. Άνοιξε το αποσυμπιεσμένο ελληνικό ZIP → **02 - Vodka Continued Native (VISE)** → **INSTALL**.
-3. Αντέγραψε και τους δύο φακέλους, `plugins` και `mods`, στον κεντρικό φάκελο του Vodka Continued όπου βρίσκεται το `vise_core.dll`. Συγχώνευσε τους φακέλους με τους υπάρχοντες. Μην τους βάλεις μέσα σε δεύτερο φάκελο mods ή plugins.
-4. Άνοιξε το Vodka Continued → **Mods → VISE**. Βεβαιώσου ότι είναι ενεργά το VISE, το `greek_text.asi` και το `vise-vfs.asi` για το ενεργό προφίλ.
-5. Ξεκίνα το Story Mode με γλώσσα **English** και ενεργούς υπότιτλους. Δεν χρειάζεται να επιλέξεις ελληνικά στο παιχνίδι.
+1. Αναζήτησε το `vise_core.dll` και το `plugins/vise-vfs.asi` στον φάκελο που βρήκες. Αν υπάρχουν και τα δύο, πήγαινε στο βήμα 3. Αν το VFS είναι απενεργοποιημένο, έλεγξε τις ρυθμίσεις του VISE στο ενεργό προφίλ.
+2. Αν λείπουν, κατέβασε το **VISE for Windows** (Windows x64 Runner Bundle) από τα **Assets** της [επίσημης έκδοσης του VISE](https://github.com/letilav0/VISE/releases/latest). Το ZIP της μετάφρασης δεν περιλαμβάνει το VISE ή το VFS.
+3. Κάνε εξαγωγή του πακέτου VISE και άνοιξε το `Install-VISE.cmd`. Επίλεξε την καταχώριση που αντιστοιχεί στον launcher και στη διαδρομή του βήματος 1. Στο Vodka χρησιμοποίησε την καταχώριση του `vodka-continued.exe`. Αν δεν αναγνωρίζεις τη διαδρομή, σταμάτησε πριν επιλέξεις.
+4. Επιβεβαίωσε ότι υπάρχουν πλέον και τα δύο αρχεία. Δεν χρειάζεται ξεχωριστός φάκελος με όνομα VISE.
+
+### 3. Εγκατάστησε τη μετάφραση
+
+1. Με κλειστό παιχνίδι και launcher, απενεργοποίησε τυχόν παλιό DLL της μετάφρασης Legacy και μετακίνησε τα παλιά TSV της μετάφρασης εκτός `plugins`.
+2. Άνοιξε το `INSTALL` του φακέλου **01** ή **02** από τον πίνακα. Αντέγραψε **και τους δύο φακέλους** `plugins` και `mods` δίπλα στο `vise_core.dll`. Συγχώνευσέ τους με τους υπάρχοντες φακέλους. Μην αντιγράψεις το ίδιο το `INSTALL` και μη χρησιμοποιήσεις το **Add mod**.
+3. Έλεγξε την [τελική διάταξη](#files). Άνοιξε τον launcher και βεβαιώσου ότι το VISE και τα `greek_text.asi` και `vise-vfs.asi` είναι ενεργά στο προφίλ σου. Στο Vodka θα τα βρεις στο **Mods → VISE**.
+4. Μπες στο **Story Mode** με γλώσσα **English** και ενεργούς υπότιτλους. Αν δεις κουτάκια, δες τον [έλεγχο γραμματοσειράς](#squares).
 
 <a id="files"></a>
 ### Έλεγχος αρχείων Native
@@ -90,6 +79,18 @@ mods/greek_font.bin
 4. Άνοιξε τον launcher, κάνε ανανέωση της λίστας Mods αν χρειάζεται και ενεργοποίησε το `gta6_greek_mod.dll` στο ενεργό προφίλ.
 5. Ξεκίνα το Story Mode με γλώσσα **English** και ενεργούς υπότιτλους.
 
+<a id="installer"></a>
+## Εναλλακτικά, εγκατάσταση με AutoSetup (Beta)
+
+Ο installer προορίζεται για **Windows 10/11 x64 με .NET Framework 4.8**. Δεν έχει ψηφιακή υπογραφή και δεν έχει δοκιμαστεί σε πραγματικό περιβάλλον Windows.
+
+1. Κάνε **Εξαγωγή όλων** στο [ZIP του installer](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip) και άνοιξε το `GTA6-Greek-AutoSetup-0.8.2.exe`.
+2. Έλεγξε ποιον launcher, φάκελο και renderer βρήκε. Αν έχεις πολλές εγκαταστάσεις, επίλεξε αυτή που χρησιμοποιείς. Αν δεν βρει το Suspect, διάλεξε τον φάκελο με το `suspect_native.dll`. Για Vodka σύρε το `vodka-continued.exe` στο παράθυρο και έλεγξε την επιλογή στο **Settings → Graphics → Renderer**.
+3. Κλείσε το παιχνίδι και τον launcher. Πάτησε το κουμπί εγκατάστασης. Σε Native, αν λείπει το VISE ή το VFS, θα δεις **Εγκατάσταση μετάφρασης και VISE / VFS**. Σε αυτή την περίπτωση θα κατέβει το Windows Runner Bundle 1.2.6 από το GitHub (20,9 MB).
+4. Μετά την εγκατάσταση, έλεγξε στο Native ότι είναι ενεργά τα `greek_text.asi` και `vise-vfs.asi` ή στο Legacy το `gta6_greek_mod.dll`. Παίξε σε **Story Mode → English** με ενεργούς υπότιτλους.
+
+Ο installer διατηρεί το υπάρχον VISE όταν βρίσκει και τα δύο αρχεία. Δεν ενεργοποιεί απενεργοποιημένο VFS. Αν υπάρχει ασύμβατη έκδοση, σχετική ανίχνευση του Defender ή αδυναμία ελέγχου του ιστορικού του, η αυτόματη εγκατάσταση VISE σταματά. Διατήρησε την προστασία ενεργή.
+
 <a id="help"></a>
 ## Πρώτη εκκίνηση και βοήθεια
 
@@ -110,7 +111,7 @@ mods/greek_font.bin
 
 **Native (Vodka ή Suspect):**
 
-1. Κλείσε το παιχνίδι και έλεγξε ότι υπάρχει και είναι ενεργό το `plugins/vise-vfs.asi`. Αν λείπει, εγκατέστησε το [VISE για Windows](https://github.com/letilav0/VISE/releases/latest) στον σωστό runner. Στο Vodka δες το [βήμα 1](#native).
+1. Κλείσε το παιχνίδι και έλεγξε ότι υπάρχει και είναι ενεργό το `plugins/vise-vfs.asi`. Αν λείπει, εγκατέστησε το [VISE για Windows](https://github.com/letilav0/VISE/releases/latest) στον σωστό runner. Δες τον [κοινό οδηγό Native](#native).
 2. Βεβαιώσου ότι το `mods/stream/GreekFont/gfxfontlib_efigs.gfx` βρίσκεται στον ίδιο ενεργό φάκελο VISE. Έλεγξε για κατά λάθος διπλούς φακέλους `mods/mods` ή `INSTALL/mods`.
 3. Το `vise-vfs.ini` **δεν είναι υποχρεωτικό**. Αν υπάρχει, έλεγξε τις παρακάτω τιμές στην ενότητα `[vfs]`. Αν θέλεις, μπορείς να το δημιουργήσεις στον φάκελο του runner ή στο `plugins` με αυτές τις ρυθμίσεις:
 
@@ -144,13 +145,14 @@ stream_dir = mods/stream
 <a id="verify"></a>
 ## Τοπικός έλεγχος ZIP
 
-Άνοιξε PowerShell στον φάκελο του αρχικού ZIP και εκτέλεσε την παρακάτω εντολή.
+Άνοιξε PowerShell στον φάκελο λήψεων και εκτέλεσε μόνο την εντολή για το αρχείο που κατέβασες.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\GTA6_Greek_All_Launchers_0.8.2.zip"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\GTA6-Greek-AutoSetup-0.8.2.zip"
 ```
 
-Σύγκρινε το αποτέλεσμα με την τιμή στο [README](README.md). Η σύγκριση αφορά μόνο το ενιαίο ZIP και επιβεβαιώνει ταύτιση αρχείων. Δεν αποτελεί έλεγχο για κακόβουλο λογισμικό.
+Σύγκρινε το αποτέλεσμα με την τιμή του αντίστοιχου ZIP στο [README](README.md#checksums). Ο έλεγχος επιβεβαιώνει την ταύτιση αρχείων. Δεν αποτελεί έλεγχο για κακόβουλο λογισμικό.
 
 <a id="remove"></a>
 ## Αφαίρεση
