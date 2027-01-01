@@ -103,22 +103,21 @@ if (viewer?.showModal) {
   }, {passive:false});
 }
 
-// Scene lighting is a visitor preference. Nothing is sent to a server.
-const lights = document.querySelector('.switch');
-function lighting(mode) {
-  document.documentElement.dataset.time = mode;
-  lights.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+// Keep a direct link to the unaltered skyline if dialogs aren't supported.
+const panorama = document.querySelector('#panorama');
+if (panorama?.showModal) {
+  const link = document.querySelector('.location');
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    panorama.showModal();
+  });
+  panorama.querySelector('button').onclick = () => panorama.close();
+  panorama.addEventListener('click', e => {
+    if (e.target === panorama) panorama.close();
+  });
 }
-let mode='sunset';
-try { if (localStorage.getItem('vi-light')==='midnight') mode='midnight'; } catch {}
-lighting(mode);
-lights.hidden=false;
-lights.addEventListener('click',event=>{
-  const btn=event.target.closest('button');
-  if(!btn)return;
-  lighting(btn.dataset.mode);
-  try {localStorage.setItem('vi-light',btn.dataset.mode)} catch {}
-});
 
 const toggle=document.querySelector('#menu');
 const header=document.querySelector('header');

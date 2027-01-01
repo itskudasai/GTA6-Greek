@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" role="img" aria-label="GTA VI στα ελληνικά">
 <defs>
-<linearGradient id="ink" x1="0" x2=".96" y1=".2" y2=".7"><stop stop-color="#ffad79"/><stop offset=".52" stop-color="#ff7a86"/><stop offset="1" stop-color="#ff4eaa"/></linearGradient>
-<linearGradient id="paper" x2="0%" y2="100%"><stop stop-color="#fffef5"/><stop offset="1" stop-color="#ffebde"/></linearGradient>
+<linearGradient id="ink" x1="0" x2=".96" y1=".2" y2=".7"><stop stop-color="#ffdf91"/><stop offset=".52" stop-color="#ffac55"/><stop offset="1" stop-color="#ff754d"/></linearGradient>
+<linearGradient id="paper" x2="0%" y2="100%"><stop stop-color="#fffef5"/><stop offset="1" stop-color="#fff1dc"/></linearGradient>
 </defs>
 <g fill="url(#paper)" fill-rule="evenodd" transform="translate(15 2) skewX(-5) scale(1.04 1)">
 <path d="M94 54H56V37Q56 28 48 28T40 37V107Q40 116 48 116T56 107V88H47V63H94V143H71L67 133Q58 146 38 146Q2 146 2 109V39Q2 0 48 0Q94 0 94 38Z"/>

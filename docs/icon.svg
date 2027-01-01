@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<defs><linearGradient id="sun" x2="0%" y2="100%"><stop stop-color="#ffdd80"/><stop offset=".45" stop-color="#ff8a67"/><stop offset="1" stop-color="#ff3994"/></linearGradient>
+<defs><linearGradient id="sun" x2="0%" y2="100%"><stop stop-color="#ffe39b"/><stop offset=".45" stop-color="#ffad58"/><stop offset="1" stop-color="#fa7044"/></linearGradient>
 <clipPath id="c"><circle cx="32" cy="32" r="30"/></clipPath></defs>
 <g clip-path="url(#c)"><path fill="url(#sun)" d="M0 0h64v35H0zM0 37h64v5H0zM0 45h64v5H0zM0 53h64v4H0zM0 60h64v3H0z"/>
-<path fill="#0b0915" d="M32 64Q24 47 26 24Q30 49 41 64M26 25Q12 26 10 38Q6 26 20 23Q13 19 5 22Q14 14 23 20Q18 10 10 9Q21 7 26 18Q27 8 39 5Q30 12 30 19Q46 10 53 22Q41 17 32 23Q48 23 47 38Q41 29 30 27Q35 34 31 40L26 26Q20 33 20 42Q14 31 26 25"/></g></svg>
+<path fill="#110f0d" d="M32 64Q24 47 26 24Q30 49 41 64M26 25Q12 26 10 38Q6 26 20 23Q13 19 5 22Q14 14 23 20Q18 10 10 9Q21 7 26 18Q27 8 39 5Q30 12 30 19Q46 10 53 22Q41 17 32 23Q48 23 47 38Q41 29 30 27Q35 34 31 40L26 26Q20 33 20 42Q14 31 26 25"/></g></svg>

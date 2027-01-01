@@ -3,17 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b0914">
+<meta name="theme-color" content="#0c0b0b">
 <title>GTA VI στα ελληνικά • Οδηγός εγκατάστασης 0.8.1</title>
 <meta name="description" content="Οδηγίες για την ελληνική μετάφραση του GTA VI από τον Kudasai σε Suspect Native και Vodka Continued. Εγκατάσταση, αναβάθμιση και επίλυση προβλημάτων.">
-<link rel="preload" as="image" href="sunset.webp" fetchpriority="high">
+<link rel="preload" as="image" href="vice-city.webp" fetchpriority="high">
 <link rel="preload" as="font" href="inter-700.woff" type="font/woff" crossorigin>
 <meta property="og:title" content="GTA VI στα ελληνικά">
 <meta property="og:description" content="Κατέβασε την ελληνική μετάφραση του Kudasai για το Story Mode και δες οδηγίες για τον launcher σου.">
-<meta property="og:image" content="https://itskudasai.github.io/GTA6-Greek/sunset.webp">
-<link rel="icon" href="icon.svg?v=coast2" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=coast2">
-<script src="app.js?v=827dbeb8" defer></script>
+<meta property="og:image" content="https://itskudasai.github.io/GTA6-Greek/vice-city.webp">
+<meta property="og:image:width" content="2048">
+<meta property="og:image:height" content="1152">
+<meta property="og:image:alt" content="Ηλιοβασίλεμα πίσω από τους ουρανοξύστες του Vice City">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg?v=city1" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=city1">
+<script src="app.js?v=city1" defer></script>
 </head>
 <body>
 <svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -23,8 +27,6 @@
 <symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
 <symbol id="chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9z"/></symbol>
 <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm9 5-9 5-9-5m9 5v10"/></symbol>
-<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
-<symbol id="moon" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></symbol>
 <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6v14"/></symbol>
 <symbol id="comment" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10l-6 4v-4a2 2 0 0 1-2-2V6q0-2 2-2zM7 9h10M7 13h6"/></symbol>
 <symbol id="windows" viewBox="0 0 24 24"><path d="M3 5l18-3v20L3 19zM3 12h18M11 4v16"/></symbol>
@@ -33,26 +35,31 @@
 </svg>
 <a class="skip" href="#install">Μετάβαση στις οδηγίες</a>
 <header id="top"><div class="wrap bar">
-<a class="brand" href="#top"><img src="icon.svg?v=coast2" alt="" width="44" height="44"><span>GTA VI <i>GREEK</i></span></a>
+<a class="brand" href="#top"><img src="icon.svg?v=city1" alt="" width="44" height="44"><span>GTA VI <i>GREEK</i></span></a>
 <nav id="links" aria-label="Πλοήγηση"><a href="#preview">Εικόνες</a><a href="#install">Εγκατάσταση</a><a href="#verify">Έλεγχος ZIP</a><a href="#faq">Βοήθεια</a></nav>
 <a class="repo" href="https://github.com/itskudasai/GTA6-Greek" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 .8a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.25.8-.56v-2.16c-3.24.71-3.92-1.38-3.92-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.21 1.79 1.21 1.04 1.79 2.73 1.28 3.4.98.1-.76.4-1.28.74-1.57-2.59-.3-5.3-1.3-5.3-5.7 0-1.26.44-2.29 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05a4.4 4.4 0 0 1 1.18 3.1c0 4.41-2.72 5.4-5.31 5.69.42.36.79 1.07.79 2.16v3.2c0 .32.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub<svg><use href="#ext"/></svg></a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="links" aria-label="Μενού"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
 <main>
 <section class="hero" aria-labelledby="title">
-<div class="scene" aria-hidden="true"><div class="night"></div></div>
+<img class="scene" src="vice-city.webp" width="2048" height="1152" fetchpriority="high" alt="">
 <div class="wrap intro">
 <div class="eyebrow"><a class="ver" href="#release">v0.8.1</a><span>STORY MODE</span><i></i><span>WINDOWS x64</span></div>
-<h1 id="title"><img src="lettering.svg" width="520" height="250" alt="GTA VI στα ελληνικά"></h1>
-<p>Ελληνική μετάφραση από <strong>Kudasai</strong><br>Υπότιτλοι, μενού και μηνύματα στο Story Mode.</p>
+<h1 id="title"><img src="lettering.svg?v=city1" width="520" height="250" alt="GTA VI στα ελληνικά"></h1>
+<p>Υπότιτλοι, μενού και μηνύματα στο Story Mode.<br>Ελληνική μετάφραση από <strong>Kudasai</strong></p>
 <div class="actions"><a class="button download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip" download="GTA6_Greek_All_Launchers_0.8.1.zip"><svg><use href="#down"/></svg>Λήψη mod <span>48,2 MB</span></a><a class="soft" href="#install"><svg><use href="#book"/></svg>Εγκατάσταση</a></div>
 <div class="stats">
 <span id="download-count" role="status" title="Συνολικές λήψεις του ZIP στο GitHub, μαζί με τις επαναλαμβανόμενες" hidden><svg><use href="#down"/></svg><span></span></span>
 <span><svg><use href="#comment"/></svg>562.989 μεταφράσεις</span>
 </div>
-<div class="switch" role="group" aria-label="Φωτισμός σκηνής" hidden>
-<button type="button" data-mode="sunset" aria-pressed="true" aria-label="Ηλιοβασίλεμα" title="Ηλιοβασίλεμα"><svg><use href="#sun"/></svg></button>
-<button type="button" data-mode="midnight" aria-pressed="false" aria-label="Νύχτα" title="Νύχτα"><svg><use href="#moon"/></svg></button></div>
+<a class="location" href="vice-city.webp" aria-label="Προβολή πανοράματος του Vice City" title="Προβολή φωτογραφίας">
+<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+Vice City<span></span>
+<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></a>
 </div></section>
+<dialog id="panorama" aria-label="Ηλιοβασίλεμα στο Vice City">
+<img src="vice-city.webp" width="2048" height="1152" alt="Ο ήλιος δύει πίσω από τα κτίρια του Vice City. Ένα ελικόπτερο και ένα αεροπλάνο πετούν πάνω από την πόλη.">
+<button type="button" aria-label="Κλείσιμο φωτογραφίας" autofocus><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+</dialog>
 <div class="wrap content">
 <section id="preview" aria-labelledby="preview-title">
 <div class="gallery-heading"><h2 id="preview-title">Εικόνες από το παιχνίδι</h2>
