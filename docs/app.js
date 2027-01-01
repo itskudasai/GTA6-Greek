@@ -158,48 +158,71 @@ if(updateInstructions){
   window.addEventListener('hashchange',showUpdate);
   showUpdate();
 }
-// Count only the release asset linked by Download. Clicking the link never adds a local hit.
-function trackReleaseDownloads(counter, link) {
-  const [owner, repo, , , tag, filename] = new URL(link.href).pathname.slice(1).split('/');
-  const endpoint = 'https://api.github.com/repos/' + owner + '/' + repo + '/releases/tags/' + tag;
-  const cacheKey = 'downloads:fd769abe:' + link.href;
+// Count uploaded ZIPs from every public release, independent of the current download link.
+function trackReleaseDownloads(counter) {
+  const repo = 'itskudasai/GTA6-Greek';
+  const endpoint = 'https://api.github.com/repos/' + repo + '/releases';
+  const cacheKey = 'downloads:all-zips:' + repo;
+  // Before v0.8.2, replaced v0.8.1 ZIPs accounted for 7 downloads no longer in the API.
+  const archived = 7;
   const interval = 5 * 60 * 1000;
   const format = new Intl.NumberFormat('el-GR');
   let lastAttempt = 0;
   let pending = false;
   const valid = n => Number.isSafeInteger(n) && n >= 0;
-  function render(n) {
-    counter.querySelector('span').textContent = format.format(n) + (n === 1 ? ' λήψη' : ' λήψεις');
+  const counts = new Map();
+  function render() {
+    if (!counts.size) return;
+    let total = archived;
+    for (const n of counts.values()) total += n;
+    counter.querySelector('span').textContent = format.format(total) + ' συνολικές λήψεις';
     counter.hidden = false;
+  }
+  // A replaced file gets a new asset ID. Keep the last known total for each old ID.
+  function merge(entries) {
+    for (const [id, n] of entries) {
+      if (valid(id) && valid(n)) counts.set(id, Math.max(counts.get(id) || 0, n));
+    }
   }
   async function refresh() {
     const now = Date.now();
     if (document.hidden || pending || now - lastAttempt < interval) return;
     try {
       const saved = JSON.parse(localStorage.getItem(cacheKey));
-      if (saved && valid(saved.count) && valid(saved.time) && saved.time <= now) {
-        if (now - saved.time < 86400000) render(saved.count);
-        if (now - saved.time < interval) return;
+      if (Array.isArray(saved?.entries) && valid(saved.time) && saved.time <= now) {
+        merge(saved.entries);
+        render();
+        if (counts.size && now - saved.time < interval) return;
       }
-    } catch { /* Browsing with storage disabled still works. */ }
+    } catch { /* Storage may be unavailable. */ }
     lastAttempt = now;
     pending = true;
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 9000);
+    const timeout = setTimeout(() => controller.abort(), 15000);
     try {
-      const response = await fetch(endpoint, {
-        credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal
-      });
-      if (!response.ok) return;
-      const release = await response.json();
-      const asset = release.assets?.find(a => a.name === decodeURIComponent(filename));
-      if (!valid(asset?.download_count)) return;
-      // GitHub starts the count at zero when a release asset is replaced.
-      const carried = tag === 'v0.8.1' ? ({48180619:6,48180938:7}[asset.size] ?? 0) : 0;
-      const count = asset.download_count + carried;
-      render(count);
-      localStorage.setItem(cacheKey, JSON.stringify({count, time: now}));
-    } catch { /* Keep the last known count on transient failures. */ }
+      const live = new Map();
+      for (let page = 1; ; page++) {
+        const response = await fetch(endpoint + '?per_page=100&page=' + page, {
+          credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal
+        });
+        if (!response.ok) return;
+        const releases = await response.json();
+        if (!Array.isArray(releases)) return;
+        for (const release of releases) {
+          if (release.draft) continue;
+          for (const asset of release.assets) {
+            if (asset.state !== 'uploaded' || !/\.zip$/i.test(asset.name)) continue;
+            if (!valid(asset.id) || !valid(asset.download_count)) return;
+            live.set(asset.id, asset.download_count);
+          }
+        }
+        if (releases.length < 100) break;
+      }
+      if (!live.size) return;
+      merge(live);
+      render();
+      localStorage.setItem(cacheKey, JSON.stringify({entries: [...counts], time: now}));
+    } catch { /* Leave the last complete result visible on transient failures. */ }
     finally {
       clearTimeout(timeout);
       pending = false;
@@ -210,4 +233,4 @@ function trackReleaseDownloads(counter, link) {
   setInterval(refresh, interval);
 }
 const downloadCount = document.querySelector('#download-count');
-if (downloadCount) trackReleaseDownloads(downloadCount, document.querySelector('.button.download'));
+if (downloadCount) trackReleaseDownloads(downloadCount);
