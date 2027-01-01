@@ -2,7 +2,7 @@
 
 **Ελληνική μετάφραση από Kudasai** για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.2** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
 
-**[⬇ ZIP μετάφρασης • v0.8.2 • 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
+**[⬇ ZIP μετάφρασης • v0.8.2 • 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/) · **[Discord · Kudasai Subs](https://discord.gg/dMYDppXhms)**
 
 [Installer για Windows · Beta · 47,5 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip) · [Οδηγίες AutoSetup](INSTRUCTIONS.md#installer)
 
@@ -68,7 +68,7 @@
 
 ## Βρήκες λάθος;
 
-Αν είναι ενεργή η καρτέλα Issues, άνοιξε νέα αναφορά. Γράψε την ακριβή φράση, την προτεινόμενη διόρθωση, το σημείο όπου εμφανίζεται, τον launcher και τον renderer. Για τεχνικό πρόβλημα σημείωσε τα βήματα αναπαραγωγής. Κρύψε προσωπικά στοιχεία από εικόνες και αποσπάσματα καταγραφής.
+Στείλε μας μήνυμα στο [Kudasai Subs στο Discord](https://discord.gg/dMYDppXhms) ή άνοιξε μια αναφορά στο [GitHub Issues](https://github.com/itskudasai/GTA6-Greek/issues). Γράψε την ακριβή φράση, την προτεινόμενη διόρθωση, το σημείο όπου εμφανίζεται, τον launcher και τον renderer. Για τεχνικό πρόβλημα σημείωσε τα βήματα αναπαραγωγής. Κρύψε προσωπικά στοιχεία από εικόνες και αποσπάσματα καταγραφής.
 
 ## Συντελεστές και πηγές
 

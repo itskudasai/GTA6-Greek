@@ -1,6 +1,6 @@
 # Οδηγίες εγκατάστασης • GTA VI Greek 0.8.2
 
-[Αρχική](README.md) · [Native για Suspect και Vodka](#native) · [Vodka Legacy](#legacy) · [Installer](#installer) · [Ενημέρωση](#refresh) · [Βοήθεια](#help) · [Αφαίρεση](#remove)
+[Αρχική](README.md) · [Native για Suspect και Vodka](#native) · [Vodka Legacy](#legacy) · [Installer](#installer) · [Ενημέρωση](#refresh) · [Βοήθεια](#help) · [Αφαίρεση](#remove) · [Discord](https://discord.gg/dMYDppXhms)
 
 ## Ποιο αρχείο να κατεβάσω;
 
@@ -103,6 +103,8 @@ mods/greek_font.bin
 | Κουτάκια ή ξένοι χαρακτήρες | Η γραμματοσειρά πιθανότατα δεν φορτώθηκε. Δες την [αναλυτική λύση για κουτάκια](#squares). |
 | Παλιά ονόματα | Έλεγξε αν φορτώνεται παλιό αρχείο διορθώσεων TSV της μετάφρασης από το plugins. |
 | Το παιχνίδι κλείνει | Απενεργοποίησε τη μετάφραση και επανάφερε τα αντίγραφα πριν δοκιμάσεις άλλη έκδοση. |
+
+**Χρειάζεσαι βοήθεια;** [Μπες στο Kudasai Subs στο Discord](https://discord.gg/dMYDppXhms). Γράψε ποιον launcher χρησιμοποιείς, αν έχεις Native ή Legacy και σε ποιο βήμα κόλλησες. Αν στείλεις εικόνα, κρύψε πρώτα τα προσωπικά σου στοιχεία.
 
 <a id="squares"></a>
 ### Βλέπω κουτάκια (□□□□) αντί για ελληνικά

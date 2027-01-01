@@ -132,6 +132,10 @@ details p{margin:0 0 20px}
 .panel details p{margin:12px 0 0}
 summary:hover,.content p a,footer a{color:var(--hot)}
 .content p a:hover,footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.discord-link{display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:12px 17px;border:1px solid #a4abff75;border-radius:12px;background:#5865f229;color:#eceeff;font-size:15px;font-weight:700;transition:background-color .2s,border-color .2s}
+.discord-link:hover,.discord-link:focus-visible{background:#5865f24d;border-color:#b5baff}
+.discord-link svg:first-child{width:24px;color:#aeb5ff;fill:currentColor;stroke:none}
+.discord-link svg:last-child{width:15px}
 #release{padding:44px 0}
 #release h2{font-size:28px}
 footer{padding:32px 0 44px;font-size:14px;background:linear-gradient(transparent,var(--soft))}
