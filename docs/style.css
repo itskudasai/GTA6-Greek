@@ -54,7 +54,7 @@ p{color:var(--muted);margin:12px 0;max-width:770px}
 .button,.repo,.soft,.arrows button,.ver,.choices a{transition:transform .22s,border-color .2s,background-color .2s,filter .2s}
 .button:hover,.soft:hover,.repo:hover,.ver:hover{transform:translateY(-2px);filter:brightness(1.09)}
 .soft:hover,.repo:hover,.ver:hover{border-color:var(--hot);background-color:#302119d9}
-.actions .discord{color:#fff;border:1px solid #94caff;background:linear-gradient(115deg,#1864dfcc,#4149dbcc);box-shadow:inset 0 1px 0 #ffffff45,0 0 9px #328bffad,0 0 27px #2369ff91;transition:transform .22s,box-shadow .25s,border-color .25s}
+.actions .discord{color:#fff;border:1px solid #94caff;background:linear-gradient(115deg,#1864df99,#4149db99);box-shadow:inset 0 1px 0 #ffffff45,0 0 9px #328bffad,0 0 27px #2369ff91;transition:transform .22s,box-shadow .25s,border-color .25s}
 .actions .discord svg:first-child{fill:currentColor;stroke:none;width:24px;height:24px}
 .actions .discord svg:last-child{width:16px}
 .actions .discord:is(:hover,:focus-visible){filter:none;transform:translateY(-2px);border-color:#d2eaff;box-shadow:inset 0 1px 0 #ffffff59,0 0 13px #54b0ffdf,0 0 36px #246bffc9}
