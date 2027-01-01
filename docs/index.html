@@ -101,16 +101,28 @@ Vice City<span></span>
 </section>
 <section class="panel" id="native">
 <div class="tag">02 / VODKA CONTINUED NATIVE · ΔΟΚΙΜΑΣΤΙΚΗ</div><h3>Εγκατάσταση με VISE</h3>
-<p>Η έκδοση Native χρειάζεται λειτουργικό VISE με VFS στο ίδιο το Vodka. Η 0.8.2 δεν έχει επιβεβαιωθεί μέσα στο παιχνίδι με αυτόν τον renderer.</p>
-<ol><li>Με κλειστό παιχνίδι διάλεξε <b>Renderer → Native</b>. Στο Mods απενεργοποίησε τυχόν DLL του Legacy και κάθε άλλη μετάφραση. Έλεγξε το <b>Mods → VISE</b>.</li>
-<li>Βρες τον ενεργό φάκελο VISE με το <code>vise_core.dll</code> και το <code>vise.log</code> του Vodka. Κλείσε τον launcher. Κράτησε αντίγραφα των ομώνυμων αρχείων. Φύλαξε τα παλιά TSV της μετάφρασης εκτός plugins.</li>
-<li>Από το αποσυμπιεσμένο ZIP άνοιξε <b>02 - Vodka Continued Native (VISE)</b> και μετά το <code>INSTALL</code>. Αντέγραψε τους φακέλους <code>mods</code> και <code>plugins</code> στον φάκελο του βήματος 2.</li>
-<li>Άνοιξε τον launcher. Έλεγξε στο <b>Mods → VISE</b> ότι το <code>greek_text.asi</code> είναι ενεργό στο προφίλ σου.</li></ol>
-<details><summary>Έλεγχος αρχείων Native</summary><p>Στο <code>plugins</code> θα βρεις τα <code>greek_text.asi</code>, <code>greekVI.ini</code> και <code>gr.bin</code>. Η γραμματοσειρά βρίσκεται στο <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code>.</p></details>
+<p>Χρειάζεσαι VISE και VFS για να εμφανίζονται σωστά τα ελληνικά γράμματα. Η 0.8.2 δεν έχει επιβεβαιωθεί μέσα στο παιχνίδι με αυτόν τον renderer.</p>
+<h4>1. Εγκατάσταση VISE (μόνο την πρώτη φορά)</h4>
+<ol><li>Στο Vodka διάλεξε <b>Settings → Graphics → Renderer → Native</b>. Άνοιξε <b>Mods → Folders → Open folder</b> και πήγαινε ένα επίπεδο πάνω, δίπλα στο <code>vodka-continued.exe</code>. Κλείσε παιχνίδι και launcher.</li>
+<li>Αν υπάρχουν ήδη <code>vise_core.dll</code> και <code>plugins/vise-vfs.asi</code>, προχώρησε στο βήμα 2. Αλλιώς, κατέβασε το <a href="https://github.com/letilav0/VISE/releases/latest">VISE for Windows</a> από τα Assets (Windows Runner Bundle, όχι SDK ή Source code).</li>
+<li>Κάνε εξαγωγή του ZIP του VISE και εκτέλεσε το <code>Install-VISE.cmd</code>. Επίλεξε το Vodka Continued που εμφανίζει το <code>vodka-continued.exe</code> στον κεντρικό φάκελο, όχι τυχαία τον ξεχωριστό Native runner.</li>
+<li>Έλεγξε ότι υπάρχουν <code>vise_core.dll</code> και <code>plugins/vise-vfs.asi</code>. Αν το VFS είναι στο <code>plugins/.disabled</code>, ενεργοποίησέ το. Δεν χρειάζεται ξεχωριστός φάκελος με το όνομα VISE.</li></ol>
+<h4>2. Εγκατάσταση ελληνικού mod</h4>
+<ol><li>Απενεργοποίησε άλλες μεταφράσεις και τυχόν DLL του Legacy. Κλείσε τον launcher και κράτησε αντίγραφα των ομώνυμων αρχείων. Φύλαξε παλιά TSV της μετάφρασης εκτός plugins.</li>
+<li>Από το ελληνικό ZIP άνοιξε <b>02 - Vodka Continued Native (VISE) → INSTALL</b>. Αντέγραψε τους φακέλους <code>plugins</code> και <code>mods</code> δίπλα στο <code>vise_core.dll</code>, συγχωνεύοντας τους υπάρχοντες φακέλους.</li>
+<li>Άνοιξε ξανά τον launcher. Στο <b>Mods → VISE</b> ενεργοποίησε το VISE, το <code>greek_text.asi</code> και το <code>vise-vfs.asi</code> στο ενεργό προφίλ.</li>
+<li>Ξεκίνα το Story Mode με γλώσσα English και ενεργούς υπότιτλους.</li></ol>
+<details><summary>Πού πρέπει να βρίσκονται τα αρχεία;</summary><pre>vise_core.dll
+plugins/vise-vfs.asi
+plugins/greek_text.asi
+plugins/greekVI.ini
+plugins/gr.bin
+mods/stream/GreekFont/gfxfontlib_efigs.gfx</pre><p>Για άλλη διαδρομή εγκατάστασης, έλεγξε ποιο <code>vise.log</code> ενημερώνεται όταν ξεκινά το παιχνίδι.</p></details>
+<p><a href="https://github.com/itskudasai/GTA6-Greek/blob/main/INSTRUCTIONS.md#native">Πλήρης οδηγός Native και VISE</a></p>
 </section>
 <section class="panel" id="legacy">
 <div class="tag">03 / VODKA CONTINUED LEGACY</div><h3>Εγκατάσταση με DLL</h3>
-<p>Αυτή η επιλογή δεν χρειάζεται VISE. Κλείσε το παιχνίδι και κράτησε αντίγραφα των αρχείων που θα αλλάξεις.</p>
+<p>Η πιο απλή μέθοδος για όσους χρησιμοποιούν Legacy. Δεν χρειάζεται VISE ή VFS. Κλείσε το παιχνίδι και κράτησε αντίγραφα των αρχείων που θα αλλάξεις.</p>
 <ol><li>Στο Vodka διάλεξε <b>Renderer → Legacy</b>. Αν έρχεσαι από Native, απενεργοποίησε το <code>greek_text.asi</code> και μετακίνησε εκτός mods/stream τη γραμματοσειρά GreekFont της προηγούμενης μετάφρασης.</li>
 <li>Άνοιξε <b>Mods → Folders → Open folder</b>. Εντόπισε το <code>mods</code> δίπλα στο <code>vodka-continued.exe</code> και κλείσε τον launcher.</li>
 <li>Στο αποσυμπιεσμένο ZIP άνοιξε <b>03 - Vodka Continued Legacy (DLL)</b> και μετά <code>INSTALL/mods</code>. Αντέγραψε απευθείας στο mods τα τέσσερα αρχεία. Απόφυγε τον διπλό φάκελο mods/mods.<pre>gta6_greek_mod.dll
@@ -133,7 +145,7 @@ greek_font.bin</pre></li>
 <section id="faq"><div><div class="meta">ΒΟΗΘΕΙΑ</div><h2>Συχνές ερωτήσεις</h2></div><div>
 <details id="refresh"><summary>Έχω ήδη τη μετάφραση. Πώς την ενημερώνω;</summary><p>Αν έχεις ήδη περάσει την ενημέρωση κειμένων της 0.8.1 με τις 4.344 διορθώσεις, έχεις τα ίδια κείμενα και δεν χρειάζεται να κάνεις κάτι άλλο.</p><p>Αν έχεις την 0.8.1 και λειτουργεί κανονικά, κλείσε το παιχνίδι και τον launcher. Κράτησε αντίγραφο του παλιού αρχείου εκτός παιχνιδιού. Από το INSTALL του launcher σου αντικατάστησε μόνο το ομώνυμο αρχείο κειμένου. Στο Native είναι το <b>plugins/gr.bin</b> και στο Legacy το <b>mods/greek_text.bin</b>.</p><p><b>Αν τα ονόματα διαφέρουν ή λείπουν αρχεία</b>, κάνε πλήρη εγκατάσταση. Απενεργοποίησε το παλιό πρόσθετο και κλείσε παιχνίδι και launcher. Με οδηγό το προηγούμενο ZIP, μετακίνησε μόνο τα αρχεία της παλιάς μετάφρασης σε ασφαλές σημείο εκτός παιχνιδιού. Εγκατάστησε και τα τέσσερα αρχεία από το INSTALL του launcher σου. Κράτησε ενεργή μόνο μία μετάφραση.</p></details>
 <details><summary>Γιατί το παιχνίδι εμφανίζεται στα αγγλικά;</summary><p>Στο Vodka έλεγξε πρώτα τον renderer. Το DLL προορίζεται για Legacy. Στο Native αναζήτησε <code>GreekVI</code> και <code>562989 strings loaded</code> στο πιο πρόσφατο <code>vise.log</code>. Για Legacy έλεγξε το ενεργό προφίλ, τα τέσσερα αρχεία και το System → Logs.</p></details>
-<details><summary>Βλέπω κουτάκια ή ξένους χαρακτήρες. Τι ελέγχω;</summary><p>Σε Native έλεγξε το VFS και τη διαδρομή <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code>. Σε Legacy έλεγξε το <code>greek_font.bin</code> δίπλα στο DLL. Χρησιμοποίησε γραμματοσειρά και κείμενα της ίδιας έκδοσης.</p></details>
+<details><summary>Βλέπω κουτάκια ή ξένους χαρακτήρες. Τι ελέγχω;</summary><p>Αυτό συνήθως σημαίνει ότι φορτώθηκαν τα ελληνικά κείμενα αλλά όχι η γραμματοσειρά.</p><p><b>Native:</b> Έλεγξε ότι το <code>plugins/vise-vfs.asi</code> υπάρχει και είναι ενεργό, και ότι υπάρχει το <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code> στον ενεργό φάκελο του VISE. Αν λείπει το VFS, εγκατέστησε το <a href="https://github.com/letilav0/VISE/releases/latest">VISE for Windows</a>. Το <code>vise-vfs.ini</code> είναι προαιρετικό.</p><p><b>Legacy:</b> Έλεγξε το <code>greek_font.bin</code> δίπλα στο DLL. Χρησιμοποίησε γραμματοσειρά και κείμενα της ίδιας έκδοσης.</p><p><a href="https://github.com/itskudasai/GTA6-Greek/blob/main/INSTRUCTIONS.md#squares">Αναλυτική λύση για τα κουτάκια</a></p></details>
 <details><summary>Τι κάνω αν τα Windows μπλοκάρουν αρχείο;</summary><p>Σταμάτησε την εγκατάσταση. Άφησε την προστασία ενεργή και το αρχείο σε καραντίνα. Το VISE και το VFS δεν περιλαμβάνονται στο ελληνικό ZIP. Αν το VFS δεν είναι διαθέσιμο, το Vodka Legacy λειτουργεί χωρίς αυτό.</p></details>
 <details><summary>Πώς αφαιρώ τη μετάφραση;</summary><p>Κλείσε το παιχνίδι και τον launcher. Σύγκρινε τον φάκελο INSTALL της επιλογής σου με την εγκατάστασή σου, αφαίρεσε μόνο τα αρχεία του mod που πρόσθεσες και επανάφερε τα αντίγραφά σου. Διατήρησε τους υπόλοιπους φακέλους mods και plugins.</p></details>
 <details><summary>Πώς αναφέρω λάθος μετάφραση;</summary><p>Σημείωσε το κείμενο όπως εμφανίζεται, το σημείο του παιχνιδιού, τον launcher και τον renderer. Πρόσθεσε την προτεινόμενη διόρθωση και, αν μπορείς, μια εικόνα χωρίς προσωπικά στοιχεία. <a href="https://github.com/itskudasai/GTA6-Greek/issues">Αναφορά στο GitHub ↗</a></p></details>
