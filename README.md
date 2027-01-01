@@ -8,6 +8,18 @@
 
 [Preview](#preview) · **[Οδηγίες εγκατάστασης](INSTRUCTIONS.md)** · [Αντιμετώπιση προβλημάτων](INSTRUCTIONS.md#help) · [Ιστορικό](#versions)
 
+## Γρήγορη εγκατάσταση
+
+1. [Κατέβασε το ZIP της μετάφρασης](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip) και κάνε εξαγωγή.
+2. Αν έχεις Vodka Continued, έλεγξε το **Settings → Graphics → Renderer**.
+3. Πάτησε την επιλογή που χρησιμοποιείς:
+
+   - [Vodka Legacy — η πιο απλή εγκατάσταση, χωρίς VISE](INSTRUCTIONS.md#legacy)
+   - [Vodka Native — εγκατάσταση VISE και ελληνικού mod βήμα προς βήμα](INSTRUCTIONS.md#native)
+   - [Suspect Native — εγκατάσταση](INSTRUCTIONS.md#suspect)
+
+**Βλέπεις κουτάκια αντί για ελληνικά;** [Δες πώς να διορθώσεις τη γραμματοσειρά](INSTRUCTIONS.md#squares).
+
 ## Preview
 
 [Δες τις εικόνες σε μεγέθυνση στην ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/#preview)
