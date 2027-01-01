@@ -26,20 +26,20 @@
 | [Vodka Continued 1.1.5 Native](INSTRUCTIONS.md#native) | 02 | VISE με VFS στο Vodka · δοκιμαστική έκδοση |
 | [Vodka Continued 1.1.5 Legacy](INSTRUCTIONS.md#legacy) | 03 | Το DLL του φακέλου 03 |
 
-Κράτησε ενεργή **μία μόνο μετάφραση** ανά εγκατάσταση. Το DLL του Legacy έχει λειτουργήσει στο Legacy. Με τον Native renderer το ίδιο DLL άφησε το παιχνίδι στα αγγλικά. Η 0.8.1 έχει ελεγχθεί ως προς τα αρχεία και τις αντιστοιχίσεις κειμένων. Η λειτουργία της σε όλες τις διαμορφώσεις μέσα στο παιχνίδι παραμένει ανεπιβεβαίωτη.
+Κράτησε ενεργή **μία μόνο μετάφραση** ανά εγκατάσταση. Χρησιμοποίησε το DLL μόνο με Legacy. Η 0.8.1 έχει ελεγχθεί ως προς τα αρχεία και τις αντιστοιχίσεις κειμένων. Η δοκιμή του συγκεκριμένου πακέτου μέσα στο παιχνίδι εκκρεμεί.
 
 ## Το ενιαίο αρχείο
 
 Κατέβασε το [ενιαίο ZIP της μετάφρασης](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip) από το GitHub Release. Διάλεξε μόνο τον φάκελο του launcher σου. Το Code → Download ZIP περιέχει τα αρχεία της ιστοσελίδας. Για επαλήθευση ακολούθησε τον [τοπικό έλεγχο](INSTRUCTIONS.md#verify).
 
 - Αρχείο `GTA6_Greek_All_Launchers_0.8.1.zip`
-- Μέγεθος 48.180.619 bytes
-- SHA-256 `827dbeb8f760fc4465b1e15f31b54eec2f1e00a5bcfa8688be209b49a4aac7f6`
+- Μέγεθος 48.180.938 bytes
+- SHA-256 `a1eafa0b57a200cbc25c72d67f31dfa96dfc3393ffe85d0f68b00594f89a6a70`
 
 <a id="versions"></a>
 ## Τι άλλαξε
 
-Στην ανανεωμένη 0.8.1 βελτιώσαμε τις περιγραφές στο μενού. Αν έχεις ήδη την πρώτη 0.8.1, ακολούθησε την [ενημέρωση των κειμένων](INSTRUCTIONS.md#refresh).
+Στην ανανεωμένη 0.8.1 βελτιώσαμε τις περιγραφές στο μενού. Αν έχεις ήδη εγκατεστημένη μετάφραση, δες τις [οδηγίες ενημέρωσης](INSTRUCTIONS.md#refresh).
 
 - **0.8.1** — Το «Τζέισον Ντουβάλ» γράφεται με ενιαίο τρόπο σε 220 σημεία από 218 εγγραφές. Η ξεχωριστή αναφορά στον Τζακ και οι ονομασίες αντικειμένων εξετάστηκαν χωριστά.
 - **0.8** — Διαφορετικά πακέτα για Native και Legacy στο Vodka Continued. Ενσωμάτωση των διορθώσεων ονομάτων και μικρού χάρτη στη βάση κειμένου.
@@ -53,7 +53,7 @@
 
 - **Kudasai** · Ελληνική μετάφραση
 - [VISE](https://github.com/letilav0/VISE) και [VISE VFS](https://github.com/letilav0/VISE/tree/main/plugins/vise-vfs) για τη φόρτωση στο Native.
-- [Elinchi · GTA6-Ukrainizer-VISE](https://github.com/Elinchi/GTA6-Ukrainizer-VISE/releases/tag/v0.2.0) για το πρόσθετο κειμένου `ua_text.asi`.
+- [Elinchi · GTA6-Ukrainizer-VISE](https://github.com/Elinchi/GTA6-Ukrainizer-VISE/releases/tag/v0.2.0) για το αρχικό πρόσθετο κειμένου στο οποίο βασίζεται το `greek_text.asi`.
 - [Tetn_5 · GTA6-Arabic](https://github.com/Tetn5/GTA6-Arabic) για το αρχικό υπόδειγμα γραμματοσειράς και το DLL του Legacy.
 - Ελληνικοί χαρακτήρες βασισμένοι στις Noto Sans Regular και Bold. Δες τον φάκελο Credits της έκδοσής σου για τις αντίστοιχες άδειες.
 

@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg?v=city1" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=city1">
-<script src="app.js?v=city2" defer></script>
+<script src="app.js?v=a1eafa0b" defer></script>
 </head>
 <body>
 <svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -84,7 +84,7 @@ Vice City<span></span>
 <section id="install">
 <div class="meta">ΕΓΚΑΤΑΣΤΑΣΗ</div>
 <h2>Διάλεξε launcher</h2>
-<p>Το ZIP περιέχει και τις τρεις εκδόσεις. Στο Vodka έλεγξε το <b>Settings → Graphics → Renderer</b>.</p>
+<p>Διάλεξε έναν από τους τρεις φακέλους. Αν έχεις ήδη τη μετάφραση, <a href="#refresh">δες πρώτα πώς την ενημερώνεις</a>. Στο Vodka έλεγξε το <b>Settings → Graphics → Renderer</b>.</p>
 <div class="guide"><nav class="choices" aria-label="Επιλογή έκδοσης">
 <a href="#suspect"><svg><use href="#layers"/></svg><span>Suspect Native<small>3.2.0 · VISE + VFS</small></span></a>
 <a href="#native"><svg><use href="#chip"/></svg><span>Vodka Native<small>Continued 1.1.5 · VISE + VFS</small></span></a>
@@ -95,45 +95,44 @@ Vice City<span></span>
 <p>Χρειάζεσαι λειτουργικό VISE με VFS στο Suspect. Κλείσε το παιχνίδι και τον launcher και κράτησε αντίγραφα όσων θα αντικαταστήσεις.</p>
 <ol><li>Κάνε εξαγωγή του ZIP. Άνοιξε τον φάκελο <b>01 - Suspect Native (VISE)</b> και μετά το <code>INSTALL</code>.</li>
 <li>Πάτησε <kbd>Win</kbd> + <kbd>R</kbd> και άνοιξε την παρακάτω διαδρομή. Στην τυπική εγκατάσταση θα βρεις εκεί τα <code>suspect_native.dll</code> και <code>vise_core.dll</code>.<div class="path"><code>%LOCALAPPDATA%\Suspect\native\native</code><button hidden type="button">Αντιγραφή</button></div></li>
-<li>Απενεργοποίησε άλλες μεταφράσεις. Μετακίνησε τυχόν παλιά <code>GreekNative.asi</code>, <code>uk-extra.tsv</code> και <code>uk-fixes.tsv</code> εκτός του <code>plugins</code>.</li>
+<li>Απενεργοποίησε άλλες μεταφράσεις. Μετακίνησε το παλιό πρόσθετο της μετάφρασης και τα δικά του TSV εκτός του <code>plugins</code>.</li>
 <li>Συγχώνευσε τους φακέλους <code>plugins</code> και <code>mods</code> του INSTALL με τους αντίστοιχους φακέλους του Native. Το πακέτο δεν μπαίνει στο Add mod.</li></ol>
-<details><summary>Έχω ήδη την 0.7</summary><p>Κράτησε αντίγραφο του <code>plugins/uk.bin</code>. Φύλαξε τα δύο παλιά TSV εκτός του plugins και αντικατάστησε μόνο το uk.bin από το INSTALL/plugins της 0.8.1.</p></details>
+<details><summary>Έλεγχος αρχείων Native</summary><p>Στο <code>plugins</code> θα βρεις τα <code>greek_text.asi</code>, <code>greekVI.ini</code> και <code>gr.bin</code>. Η γραμματοσειρά βρίσκεται στο <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code>.</p></details>
 </section>
 <section class="panel" id="native">
 <div class="tag">02 / VODKA CONTINUED NATIVE · ΔΟΚΙΜΑΣΤΙΚΗ</div><h3>Εγκατάσταση με VISE</h3>
 <p>Η έκδοση Native χρειάζεται λειτουργικό VISE με VFS στο ίδιο το Vodka. Η 0.8.1 δεν έχει επιβεβαιωθεί μέσα στο παιχνίδι με αυτόν τον renderer.</p>
-<ol><li>Με κλειστό παιχνίδι διάλεξε <b>Renderer → Native</b>. Στο Mods απενεργοποίησε το <code>gta6_arabic_fr.dll</code> και κάθε άλλη μετάφραση. Έλεγξε το <b>Mods → VISE</b>.</li>
-<li>Βρες τον ενεργό φάκελο VISE με το <code>vise_core.dll</code> και το <code>vise.log</code> του Vodka. Κλείσε τον launcher. Κράτησε αντίγραφα των ομώνυμων αρχείων. Φύλαξε τα παλιά uk-extra.tsv και uk-fixes.tsv εκτός plugins.</li>
+<ol><li>Με κλειστό παιχνίδι διάλεξε <b>Renderer → Native</b>. Στο Mods απενεργοποίησε τυχόν DLL του Legacy και κάθε άλλη μετάφραση. Έλεγξε το <b>Mods → VISE</b>.</li>
+<li>Βρες τον ενεργό φάκελο VISE με το <code>vise_core.dll</code> και το <code>vise.log</code> του Vodka. Κλείσε τον launcher. Κράτησε αντίγραφα των ομώνυμων αρχείων. Φύλαξε τα παλιά TSV της μετάφρασης εκτός plugins.</li>
 <li>Από το αποσυμπιεσμένο ZIP άνοιξε <b>02 - Vodka Continued Native (VISE)</b> και μετά το <code>INSTALL</code>. Αντέγραψε τους φακέλους <code>mods</code> και <code>plugins</code> στον φάκελο του βήματος 2.</li>
-<li>Άνοιξε τον launcher. Έλεγξε στο <b>Mods → VISE</b> ότι το <code>ua_text.asi</code> είναι ενεργό στο προφίλ σου.</li></ol>
-<details><summary>Έχω ήδη την 0.8 Native</summary><p>Με κλειστό παιχνίδι και launcher κράτησε αντίγραφο και αντικατάστησε μόνο το <code>plugins/uk.bin</code> από το INSTALL του φακέλου 02.</p></details>
+<li>Άνοιξε τον launcher. Έλεγξε στο <b>Mods → VISE</b> ότι το <code>greek_text.asi</code> είναι ενεργό στο προφίλ σου.</li></ol>
+<details><summary>Έλεγχος αρχείων Native</summary><p>Στο <code>plugins</code> θα βρεις τα <code>greek_text.asi</code>, <code>greekVI.ini</code> και <code>gr.bin</code>. Η γραμματοσειρά βρίσκεται στο <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code>.</p></details>
 </section>
 <section class="panel" id="legacy">
 <div class="tag">03 / VODKA CONTINUED LEGACY</div><h3>Εγκατάσταση με DLL</h3>
 <p>Αυτή η επιλογή δεν χρειάζεται VISE. Κλείσε το παιχνίδι και κράτησε αντίγραφα των αρχείων που θα αλλάξεις.</p>
-<ol><li>Στο Vodka διάλεξε <b>Renderer → Legacy</b>. Αν έρχεσαι από Native, απενεργοποίησε το <code>ua_text.asi</code> και μετακίνησε εκτός mods/stream τη γραμματοσειρά GreekFont της προηγούμενης μετάφρασης.</li>
+<ol><li>Στο Vodka διάλεξε <b>Renderer → Legacy</b>. Αν έρχεσαι από Native, απενεργοποίησε το <code>greek_text.asi</code> και μετακίνησε εκτός mods/stream τη γραμματοσειρά GreekFont της προηγούμενης μετάφρασης.</li>
 <li>Άνοιξε <b>Mods → Folders → Open folder</b>. Εντόπισε το <code>mods</code> δίπλα στο <code>vodka-continued.exe</code> και κλείσε τον launcher.</li>
-<li>Στο αποσυμπιεσμένο ZIP άνοιξε <b>03 - Vodka Continued Legacy (DLL)</b> και μετά <code>INSTALL/mods</code>. Αντέγραψε απευθείας στο mods τα τέσσερα αρχεία. Απόφυγε τον διπλό φάκελο mods/mods.<pre>gta6_arabic_fr.dll
-gta6_arabic_fr.ini
+<li>Στο αποσυμπιεσμένο ZIP άνοιξε <b>03 - Vodka Continued Legacy (DLL)</b> και μετά <code>INSTALL/mods</code>. Αντέγραψε απευθείας στο mods τα τέσσερα αρχεία. Απόφυγε τον διπλό φάκελο mods/mods.<pre>gta6_greek_mod.dll
+gta6_greek_mod.ini
 greek_text.bin
 greek_font.bin</pre></li>
-<li>Άνοιξε τον launcher και ενεργοποίησε το <code>gta6_arabic_fr.dll</code> στο Mods. Τα ονόματα των αρχείων προέρχονται από το αρχικό πρόσθετο. Διατήρησέ τα ως έχουν.</li></ol>
-<details><summary>Έχω ήδη την 0.8 Legacy</summary><p>Με κλειστό παιχνίδι και launcher κράτησε αντίγραφο και αντικατάστησε μόνο το <code>mods/greek_text.bin</code> από το INSTALL του φακέλου 03.</p></details>
+<li>Άνοιξε τον launcher και ενεργοποίησε το <code>gta6_greek_mod.dll</code> στο Mods.</li></ol>
 </section>
 <p class="note"><b>Δοκιμή</b> · Άνοιξε το Story Mode με γλώσσα English και ενεργούς υπότιτλους. Έλεγξε το μενού «ΜΕΓΕΘΟΣ ΚΕΙΜΕΝΟΥ ΜΕΝΟΥ» και έναν διάλογο.</p></div></div>
 </section>
 <section id="verify"><div>
 <div class="meta">ΕΚΔΟΣΗ 0.8.1</div><h2>Έλεγξε το ZIP σου</h2>
 <p>Αν έχεις ήδη το ενιαίο αρχείο, μπορείς να το συγκρίνεις με το πρωτότυπο. Ο έλεγχος γίνεται στη συσκευή σου, χωρίς μεταφόρτωση. Η ταύτιση δεν αποτελεί έλεγχο για κακόβουλο λογισμικό.</p>
-</div><div class="verify"><b>GTA6_Greek_All_Launchers_0.8.1.zip</b><small>48.180.619 bytes · SHA-256</small>
-<div class="path"><code id="sum">827dbeb8f760fc4465b1e15f31b54eec2f1e00a5bcfa8688be209b49a4aac7f6</code><button hidden type="button">Αντιγραφή</button></div>
+</div><div class="verify"><b>GTA6_Greek_All_Launchers_0.8.1.zip</b><small>48.180.938 bytes · SHA-256</small>
+<div class="path"><code id="sum">a1eafa0b57a200cbc25c72d67f31dfa96dfc3393ffe85d0f68b00594f89a6a70</code><button hidden type="button">Αντιγραφή</button></div>
 <label hidden class="button" id="select">Επιλογή ZIP<input type="file" accept=".zip" id="file"></label>
 <output id="result" aria-live="polite"></output>
 <p class="small"><a class="download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip" download="GTA6_Greek_All_Launchers_0.8.1.zip">Λήψη του ενιαίου ZIP 0.8.1</a> · <a href="https://github.com/itskudasai/GTA6-Greek/releases/tag/v0.8.1">Σελίδα έκδοσης στο GitHub</a></p></div>
 </section>
 <section id="faq"><div><div class="meta">ΒΟΗΘΕΙΑ</div><h2>Συχνές ερωτήσεις</h2></div><div>
-<details><summary>Έχω ήδη την πρώτη 0.8.1. Τι αλλάζω;</summary><p>Κλείσε το παιχνίδι και τον launcher. Κράτησε αντίγραφο του παλιού αρχείου εκτός του παιχνιδιού. Από τον φάκελο του launcher σου στο νέο ZIP αντικατάστησε μόνο το <code>plugins/uk.bin</code> για Native ή το <code>mods/greek_text.bin</code> για Legacy. Τα πρόσθετα και οι γραμματοσειρές παραμένουν ίδια.</p></details>
-<details><summary>Γιατί το παιχνίδι εμφανίζεται στα αγγλικά;</summary><p>Στο Vodka έλεγξε πρώτα τον renderer. Το DLL του Legacy δεν ενεργοποίησε τη μετάφραση στο Native στις δοκιμές της κοινότητας. Στο Native αναζήτησε <code>ua-text</code> και <code>562989 strings loaded</code> στο πιο πρόσφατο <code>vise.log</code>. Για Legacy έλεγξε το ενεργό προφίλ, τα τέσσερα αρχεία και το System → Logs.</p></details>
+<details id="refresh"><summary>Έχω ήδη τη μετάφραση. Πώς την ενημερώνω;</summary><p>Απενεργοποίησε το παλιό πρόσθετο και κλείσε παιχνίδι και launcher. Με οδηγό το προηγούμενο ZIP, μετακίνησε μόνο τα αρχεία της παλιάς μετάφρασης σε ασφαλές σημείο εκτός παιχνιδιού. Εγκατάστησε και τα τέσσερα αρχεία από το INSTALL του launcher σου. Κράτησε ενεργή μόνο μία μετάφραση.</p></details>
+<details><summary>Γιατί το παιχνίδι εμφανίζεται στα αγγλικά;</summary><p>Στο Vodka έλεγξε πρώτα τον renderer. Το DLL προορίζεται για Legacy. Στο Native αναζήτησε <code>GreekVI</code> και <code>562989 strings loaded</code> στο πιο πρόσφατο <code>vise.log</code>. Για Legacy έλεγξε το ενεργό προφίλ, τα τέσσερα αρχεία και το System → Logs.</p></details>
 <details><summary>Βλέπω κουτάκια ή ξένους χαρακτήρες. Τι ελέγχω;</summary><p>Σε Native έλεγξε το VFS και τη διαδρομή <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code>. Σε Legacy έλεγξε το <code>greek_font.bin</code> δίπλα στο DLL. Χρησιμοποίησε γραμματοσειρά και κείμενα της ίδιας έκδοσης.</p></details>
 <details><summary>Τι κάνω αν τα Windows μπλοκάρουν αρχείο;</summary><p>Σταμάτησε την εγκατάσταση. Άφησε την προστασία ενεργή και το αρχείο σε καραντίνα. Το VISE και το VFS δεν περιλαμβάνονται στο ελληνικό ZIP. Αν το VFS δεν είναι διαθέσιμο, το Vodka Legacy λειτουργεί χωρίς αυτό.</p></details>
 <details><summary>Πώς αφαιρώ τη μετάφραση;</summary><p>Κλείσε το παιχνίδι και τον launcher. Σύγκρινε τον φάκελο INSTALL της επιλογής σου με την εγκατάστασή σου, αφαίρεσε μόνο τα αρχεία του mod που πρόσθεσες και επανάφερε τα αντίγραφά σου. Διατήρησε τους υπόλοιπους φακέλους mods και plugins.</p></details>
@@ -142,7 +141,7 @@ greek_font.bin</pre></li>
 <section id="release"><div class="meta">ΙΣΤΟΡΙΚΟ</div><h2>Τι άλλαξε στην 0.8.1</h2>
 <p>Στην ανανεωμένη 0.8.1 βελτιώσαμε τις περιγραφές στο μενού.</p>
 <p>Ενοποιήσαμε το όνομα «Τζέισον Ντουβάλ» σε 220 σημεία, σε 218 εγγραφές. Διατηρήσαμε τις προηγούμενες διορθώσεις ονομάτων, τους τόνους στα πεζά και το τελικό Σ στα κεφαλαία.</p>
-<p class="small">Παιχνίδι 1.0.2.1 · Windows x64 · Story Mode</p></section>
+<p class="small">Παιχνίδι 1.0.2.1 · Windows x64 · Story Mode · Εκκρεμεί δοκιμή του πακέτου μέσα στο παιχνίδι.</p></section>
 </div></main>
 <footer><div class="wrap"><a href="#top">Επιστροφή στην αρχή ↑</a> · <a href="https://github.com/itskudasai/GTA6-Greek">GitHub</a><p>Ελληνική μετάφραση · <strong>Kudasai</strong></p><p>Το έργο είναι ανεξάρτητο από τη Rockstar Games και την Take-Two Interactive.</p>
 <p>Εργαλεία και γραμματοσειρές · <a href="https://github.com/letilav0/VISE">VISE</a> · <a href="https://github.com/Elinchi/GTA6-Ukrainizer-VISE">Elinchi</a> · <a href="https://github.com/Tetn5/GTA6-Arabic">Tetn_5</a> · Noto Sans · <a href="inter-license.txt">Inter</a></p></div></footer>

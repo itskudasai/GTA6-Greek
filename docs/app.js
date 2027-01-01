@@ -40,14 +40,14 @@ if (window.crypto && crypto.subtle) {
   document.querySelector('#select').hidden=false;
   input.onchange=async()=>{
     const f=input.files[0];if(!f)return;
-    if(f.size!==48180619 && f.size!==50878653){result.textContent='Διαφορετικό μέγεθος. Επίλεξε το αρχικό ενιαίο ZIP 0.8.1.';return;}
+    if(![48180938,48180619,50878653].includes(f.size)){result.textContent='Διαφορετικό μέγεθος. Επίλεξε το αρχικό ενιαίο ZIP 0.8.1.';return;}
     result.textContent='Γίνεται σύγκριση…';input.disabled=true;
     try{
       const bytes=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());
       const hex=Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('');
       if(hex===document.querySelector('#sum').textContent) result.textContent='Το αρχείο ταυτίζεται με το ανανεωμένο ZIP της έκδοσης 0.8.1.';
-      else if(hex==='e9752b1232ccf75658c46191f224eacc9de1fdba6960b3d560c25af7591d69f1') result.textContent='Έχεις την πρώτη 0.8.1. Για την ενημέρωση κατέβασε το νέο ZIP και αντικατάστησε μόνο το αρχείο κειμένου.';
-      else result.textContent='Το αρχείο διαφέρει από τα δύο ZIP της 0.8.1. Έλεγξε την προέλευσή του.';
+      else if(hex==='827dbeb8f760fc4465b1e15f31b54eec2f1e00a5bcfa8688be209b49a4aac7f6' || hex==='e9752b1232ccf75658c46191f224eacc9de1fdba6960b3d560c25af7591d69f1') result.textContent='Έχεις παλαιότερο πακέτο της 0.8.1. Για εγκατάσταση του τρέχοντος ZIP, ακολούθησε τις οδηγίες ενημέρωσης παρακάτω.';
+      else result.textContent='Το αρχείο διαφέρει από τα γνωστά ZIP της 0.8.1. Έλεγξε την προέλευσή του.';
     } catch {result.textContent='Ο έλεγχος δεν ολοκληρώθηκε. Δοκίμασε ξανά.';}
     finally{input.disabled=false;}
   };
@@ -150,11 +150,18 @@ strip.addEventListener('scroll',edges,{passive:true});
 window.addEventListener('resize',edges);
 edges();
 
+
+const updateInstructions=document.querySelector('#refresh');
+if(updateInstructions){
+  const showUpdate=()=>{ if(location.hash==='#refresh')updateInstructions.open=true; };
+  window.addEventListener('hashchange',showUpdate);
+  showUpdate();
+}
 // Count only the release asset linked by Download. Clicking the link never adds a local hit.
 function trackReleaseDownloads(counter, link) {
   const [owner, repo, , , tag, filename] = new URL(link.href).pathname.slice(1).split('/');
   const endpoint = 'https://api.github.com/repos/' + owner + '/' + repo + '/releases/tags/' + tag;
-  const cacheKey = 'downloads:827dbeb8:' + link.href;
+  const cacheKey = 'downloads:a1eafa0b:' + link.href;
   const interval = 5 * 60 * 1000;
   const format = new Intl.NumberFormat('el-GR');
   let lastAttempt = 0;
@@ -187,7 +194,7 @@ function trackReleaseDownloads(counter, link) {
       const asset = release.assets?.find(a => a.name === decodeURIComponent(filename));
       if (!valid(asset?.download_count)) return;
       // GitHub starts the count at zero when a release asset is replaced.
-      const carried = tag === 'v0.8.1' && asset.size === 48180619 ? 6 : 0;
+      const carried = tag === 'v0.8.1' ? ({48180619:6,48180938:7}[asset.size] ?? 0) : 0;
       const count = asset.download_count + carried;
       render(count);
       localStorage.setItem(cacheKey, JSON.stringify({count, time: now}));
