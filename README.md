@@ -1,6 +1,6 @@
 # GTA VI στα ελληνικά
 
-**Ελληνική μετάφραση** για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.1** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
+**Ελληνική μετάφραση από Kudasai** για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.1** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
 
 **[⬇ Download • v0.8.1 • 48,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
 
