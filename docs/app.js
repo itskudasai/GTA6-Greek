@@ -40,12 +40,14 @@ if (window.crypto && crypto.subtle) {
   document.querySelector('#select').hidden=false;
   input.onchange=async()=>{
     const f=input.files[0];if(!f)return;
-    if(f.size!==50878653){result.textContent='Διαφορετικό μέγεθος. Επίλεξε το αρχικό ενιαίο ZIP 0.8.1.';return;}
+    if(f.size!==48180619 && f.size!==50878653){result.textContent='Διαφορετικό μέγεθος. Επίλεξε το αρχικό ενιαίο ZIP 0.8.1.';return;}
     result.textContent='Γίνεται σύγκριση…';input.disabled=true;
     try{
       const bytes=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());
       const hex=Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('');
-      result.textContent=hex===document.querySelector('#sum').textContent?'Το αρχείο ταυτίζεται με την έκδοση 0.8.1.':'Το αρχείο διαφέρει από το αρχικό ZIP 0.8.1. Έλεγξε την προέλευσή του.';
+      if(hex===document.querySelector('#sum').textContent) result.textContent='Το αρχείο ταυτίζεται με την ανανεωμένη 0.8.1 του Kudasai.';
+      else if(hex==='e9752b1232ccf75658c46191f224eacc9de1fdba6960b3d560c25af7591d69f1') result.textContent='Έχεις την πρώτη 0.8.1. Για την ενημέρωση κατέβασε το νέο ZIP και αντικατάστησε μόνο το αρχείο κειμένου.';
+      else result.textContent='Το αρχείο διαφέρει από τα δύο ZIP της 0.8.1. Έλεγξε την προέλευσή του.';
     } catch {result.textContent='Ο έλεγχος δεν ολοκληρώθηκε. Δοκίμασε ξανά.';}
     finally{input.disabled=false;}
   };
@@ -153,7 +155,7 @@ edges();
 function trackReleaseDownloads(counter, link) {
   const [owner, repo, , , tag, filename] = new URL(link.href).pathname.slice(1).split('/');
   const endpoint = 'https://api.github.com/repos/' + owner + '/' + repo + '/releases/tags/' + tag;
-  const cacheKey = 'downloads:' + link.href;
+  const cacheKey = 'downloads:827dbeb8:' + link.href;
   const interval = 5 * 60 * 1000;
   const format = new Intl.NumberFormat('el-GR');
   let lastAttempt = 0;
@@ -185,7 +187,9 @@ function trackReleaseDownloads(counter, link) {
       const release = await response.json();
       const asset = release.assets?.find(a => a.name === decodeURIComponent(filename));
       if (!valid(asset?.download_count)) return;
-      const count = asset.download_count;
+      // GitHub starts the count at zero when a release asset is replaced.
+      const carried = tag === 'v0.8.1' && asset.size === 48180619 ? 6 : 0;
+      const count = asset.download_count + carried;
       render(count);
       localStorage.setItem(cacheKey, JSON.stringify({count, time: now}));
     } catch { /* Keep the last known count on transient failures. */ }

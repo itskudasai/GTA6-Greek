@@ -1,8 +1,8 @@
 # GTA VI στα ελληνικά
 
-Ανεπίσημη ελληνική μετάφραση για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.1** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
+**Ελληνική μετάφραση από Kudasai** για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.1** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
 
-**[⬇ Download • v0.8.1 • 50,9 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
+**[⬇ Download • v0.8.1 • 48,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
 
 [Preview](#preview) · **[Οδηγίες εγκατάστασης](INSTRUCTIONS.md)** · [Αντιμετώπιση προβλημάτων](INSTRUCTIONS.md#help) · [Ιστορικό](#versions)
 
@@ -33,11 +33,13 @@
 Κατέβασε το [ενιαίο ZIP της μετάφρασης](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip) από το GitHub Release. Διάλεξε μόνο τον φάκελο του launcher σου. Το Code → Download ZIP περιέχει τα αρχεία της ιστοσελίδας. Για επαλήθευση ακολούθησε τον [τοπικό έλεγχο](INSTRUCTIONS.md#verify).
 
 - Αρχείο `GTA6_Greek_All_Launchers_0.8.1.zip`
-- Μέγεθος 50.878.653 bytes
-- SHA-256 `e9752b1232ccf75658c46191f224eacc9de1fdba6960b3d560c25af7591d69f1`
+- Μέγεθος 48.180.619 bytes
+- SHA-256 `827dbeb8f760fc4465b1e15f31b54eec2f1e00a5bcfa8688be209b49a4aac7f6`
 
 <a id="versions"></a>
 ## Τι άλλαξε
+
+Στην ανανεωμένη 0.8.1 βελτιώσαμε τις περιγραφές στο μενού. Αν έχεις ήδη την πρώτη 0.8.1, ακολούθησε την [ενημέρωση των κειμένων](INSTRUCTIONS.md#refresh).
 
 - **0.8.1** — Το «Τζέισον Ντουβάλ» γράφεται με ενιαίο τρόπο σε 220 σημεία από 218 εγγραφές. Η ξεχωριστή αναφορά στον Τζακ και οι ονομασίες αντικειμένων εξετάστηκαν χωριστά.
 - **0.8** — Διαφορετικά πακέτα για Native και Legacy στο Vodka Continued. Ενσωμάτωση των διορθώσεων ονομάτων και μικρού χάρτη στη βάση κειμένου.
