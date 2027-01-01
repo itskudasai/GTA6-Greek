@@ -2,7 +2,9 @@
 
 **Ελληνική μετάφραση από Kudasai** για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.1** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
 
-**[⬇ Download • v0.8.1 • 48,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
+**[Πλήρες πακέτο • 48,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip)** · **[Ενημέρωση κειμένων • 46,1 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6-Greek-0.8.1-Text-Update.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
+
+**Έχεις ήδη την 0.8.1 με `gr.bin` ή `greek_text.bin`;** Κατέβασε μόνο την [ενημέρωση κειμένων](INSTRUCTIONS.md#refresh) για τις 4.344 διορθώσεις. Αν είναι η πρώτη σου εγκατάσταση, βάλε πρώτα το πλήρες πακέτο και μετά την ενημέρωση.
 
 [Preview](#preview) · **[Οδηγίες εγκατάστασης](INSTRUCTIONS.md)** · [Αντιμετώπιση προβλημάτων](INSTRUCTIONS.md#help) · [Ιστορικό](#versions)
 
@@ -28,7 +30,7 @@
 
 Κράτησε ενεργή **μία μόνο μετάφραση** ανά εγκατάσταση. Χρησιμοποίησε το DLL μόνο με Legacy. Η 0.8.1 έχει ελεγχθεί ως προς τα αρχεία και τις αντιστοιχίσεις κειμένων. Η δοκιμή του συγκεκριμένου πακέτου μέσα στο παιχνίδι εκκρεμεί.
 
-## Το ενιαίο αρχείο
+## Αρχεία της 0.8.1
 
 Κατέβασε το [ενιαίο ZIP της μετάφρασης](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6_Greek_All_Launchers_0.8.1.zip) από το GitHub Release. Διάλεξε μόνο τον φάκελο του launcher σου. Το Code → Download ZIP περιέχει τα αρχεία της ιστοσελίδας. Για επαλήθευση ακολούθησε τον [τοπικό έλεγχο](INSTRUCTIONS.md#verify).
 
@@ -36,10 +38,16 @@
 - Μέγεθος 48.180.938 bytes
 - SHA-256 `a1eafa0b57a200cbc25c72d67f31dfa96dfc3393ffe85d0f68b00594f89a6a70`
 
+### Ενημέρωση κειμένων
+
+- Αρχείο [`GTA6-Greek-0.8.1-Text-Update.zip`](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.1/GTA6-Greek-0.8.1-Text-Update.zip)
+- Μέγεθος 46.123.523 bytes
+- SHA-256 `17c02602f01b5c3a05156acd2ecc62130ffb90a42eabba1f07be1a94c3193685`
+
 <a id="versions"></a>
 ## Τι άλλαξε
 
-Στην ανανεωμένη 0.8.1 βελτιώσαμε τις περιγραφές στο μενού. Αν έχεις ήδη εγκατεστημένη μετάφραση, δες τις [οδηγίες ενημέρωσης](INSTRUCTIONS.md#refresh).
+Στην ενημέρωση κειμένων της 0.8.1 διορθώσαμε 4.344 εγγραφές σε μενού, διαλόγους και άλλα κείμενα. Αν έχεις ήδη εγκατεστημένη μετάφραση, δες τις [οδηγίες ενημέρωσης](INSTRUCTIONS.md#refresh).
 
 - **0.8.1** — Το «Τζέισον Ντουβάλ» γράφεται με ενιαίο τρόπο σε 220 σημεία από 218 εγγραφές. Η ξεχωριστή αναφορά στον Τζακ και οι ονομασίες αντικειμένων εξετάστηκαν χωριστά.
 - **0.8** — Διαφορετικά πακέτα για Native και Legacy στο Vodka Continued. Ενσωμάτωση των διορθώσεων ονομάτων και μικρού χάρτη στη βάση κειμένου.

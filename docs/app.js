@@ -40,12 +40,13 @@ if (window.crypto && crypto.subtle) {
   document.querySelector('#select').hidden=false;
   input.onchange=async()=>{
     const f=input.files[0];if(!f)return;
-    if(![48180938,48180619,50878653].includes(f.size)){result.textContent='Διαφορετικό μέγεθος. Επίλεξε το αρχικό ενιαίο ZIP 0.8.1.';return;}
+    if(![48180938,48180619,50878653,46123523].includes(f.size)){result.textContent='Διαφορετικό μέγεθος. Επίλεξε το πλήρες ZIP ή την ενημέρωση κειμένων της 0.8.1.';return;}
     result.textContent='Γίνεται σύγκριση…';input.disabled=true;
     try{
       const bytes=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());
       const hex=Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('');
       if(hex===document.querySelector('#sum').textContent) result.textContent='Το αρχείο ταυτίζεται με το ZIP της ελληνικής μετάφρασης του Kudasai (0.8.1).';
+      else if(hex===document.querySelector('#update-sum')?.textContent) result.textContent='Το αρχείο ταυτίζεται με την ενημέρωση κειμένων της 0.8.1 (4.344 διορθώσεις).';
       else if(hex==='827dbeb8f760fc4465b1e15f31b54eec2f1e00a5bcfa8688be209b49a4aac7f6' || hex==='e9752b1232ccf75658c46191f224eacc9de1fdba6960b3d560c25af7591d69f1') result.textContent='Έχεις παλαιότερο πακέτο της 0.8.1. Για εγκατάσταση του τρέχοντος ZIP, ακολούθησε τις οδηγίες ενημέρωσης παρακάτω.';
       else result.textContent='Το αρχείο διαφέρει από τα γνωστά ZIP της 0.8.1. Έλεγξε την προέλευσή του.';
     } catch {result.textContent='Ο έλεγχος δεν ολοκληρώθηκε. Δοκίμασε ξανά.';}
