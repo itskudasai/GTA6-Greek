@@ -8,7 +8,7 @@
 
 Το ZIP περιέχει ολόκληρο το mod για Suspect Native και Vodka Continued (Native και Legacy). **Αρκεί μία λήψη.** Το πράσινο κουμπί **Code → Download ZIP** κατεβάζει τον κώδικα της ιστοσελίδας.
 
-[Οδηγίες εγκατάστασης](INSTRUCTIONS.md) · [Ενημέρωση από παλιότερη έκδοση](INSTRUCTIONS.md#refresh) · [Discord](https://discord.gg/dMYDppXhms) · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
+[Οδηγίες εγκατάστασης](INSTRUCTIONS.md) · [Ενημέρωση από παλιότερη έκδοση](INSTRUCTIONS.md#refresh) · [Discord](https://discord.gg/dMYDppXhms) · **[☕ Στήριξέ με στο Ko-fi](https://ko-fi.com/kudasai)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
 
 ## Μόλις κατέβασες το ZIP;
 
