@@ -6,7 +6,7 @@
 
 ## [⬇ Κατέβασε το ZIP της μετάφρασης · 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)
 
-Το ZIP περιέχει ολόκληρο το mod για Suspect Native και Vodka Continued (Native και Legacy). **Αρκεί μία λήψη.** Το πράσινο κουμπί **Code → Download ZIP** κατεβάζει τον κώδικα της ιστοσελίδας.
+Το ZIP περιέχει ολόκληρο το mod για Suspect Native, Tequila Native και Vodka Continued (Native και Legacy). **Αρκεί μία λήψη.** Το πράσινο κουμπί **Code → Download ZIP** κατεβάζει τον κώδικα της ιστοσελίδας.
 
 [Οδηγίες εγκατάστασης](INSTRUCTIONS.md) · [Ενημέρωση από παλιότερη έκδοση](INSTRUCTIONS.md#refresh) · [Discord](https://discord.gg/dMYDppXhms) · **[☕ Στήριξέ με στο Ko-fi](https://ko-fi.com/kudasai)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
 
@@ -18,13 +18,15 @@
 
 | Πώς ανοίγεις το παιχνίδι; | Φάκελος | Οδηγίες |
 | --- | --- | --- |
-| Suspect → Native | **01** | [Suspect Native](INSTRUCTIONS.md#suspect) |
-| Vodka Continued → Native | **02** | [Vodka Native](INSTRUCTIONS.md#native) |
+| Suspect ή Tequila → Native | **01** (Suspect) | [Κοινός οδηγός Native](INSTRUCTIONS.md#native) |
+| Vodka Continued → Native | **02** | [Κοινός οδηγός Native](INSTRUCTIONS.md#native) |
 | Vodka Continued → Legacy | **03** | [Vodka Legacy](INSTRUCTIONS.md#legacy) |
 
 Στο **Native** χρειάζεσαι VISE και VFS. Θα αντιγράψεις τους φακέλους `plugins` και `mods`. Στο **Legacy** αρκούν τα τέσσερα αρχεία του φακέλου 03. Μετά την εγκατάσταση άφησε τη γλώσσα στο **English** και ενεργοποίησε τους υπότιτλους.
 
-### Προτιμάς αυτόματη εγκατάσταση;
+### Αυτόματη εγκατάσταση για Suspect και Vodka Continued
+
+Για **Tequila Native** χρησιμοποίησε το ZIP και τον [φάκελο 01](INSTRUCTIONS.md#native).
 
 [Κατέβασε τον installer για Windows · Beta · 47,5 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip) και ακολούθησε [μόνο τα βήματα του AutoSetup](INSTRUCTIONS.md#installer). Περιλαμβάνει την ίδια μετάφραση. Ο installer δεν έχει ψηφιακή υπογραφή και δεν έχει δοκιμαστεί σε πραγματικό περιβάλλον Windows.
 

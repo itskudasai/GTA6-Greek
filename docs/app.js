@@ -7,7 +7,7 @@ function choose(active) {
     document.querySelector(a.hash).hidden=a!==active;
   }
 }
-const current=()=>items.find(a=>a.hash===location.hash);
+const current=()=>items.find(a=>a.hash===(location.hash==='#suspect'?'#native':location.hash));
 choose(current() || items[0]);
 for (const a of items) a.addEventListener('click', e=>{
   if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey) return;

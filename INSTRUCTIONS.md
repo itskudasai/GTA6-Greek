@@ -14,7 +14,7 @@
 
 | Αν χρησιμοποιείς | Άνοιξε τον φάκελο | Συνέχισε εδώ |
 | --- | --- | --- |
-| Suspect Native | **01** | [Οδηγίες Native](#suspect) |
+| Suspect Native ή Tequila Native | **01** (Suspect) | [Οδηγίες Native](#native) |
 | Vodka Continued Native | **02** | [Οδηγίες Native](#native) |
 | Vodka Continued Legacy | **03** | [Οδηγίες Legacy](#legacy) |
 
@@ -25,18 +25,20 @@
 <a id="suspect"></a>
 <a id="native"></a>
 
-## Native · Suspect (01) και Vodka Continued (02)
+## Native · Suspect, Tequila και Vodka Continued
 
 Θα χρειαστείς δύο παράθυρα στην Εξερεύνηση αρχείων. Στο πρώτο θα βρεις τη μετάφραση. Στο δεύτερο θα την εγκαταστήσεις.
 
 ### 1. Άνοιξε τον φάκελο της μετάφρασης
 
-- **Suspect Native 3.2.0** → `01 - Suspect Native (VISE)` → `INSTALL`
+- **Suspect Native ή Tequila Native** → `01 - Suspect Native (VISE)` → `INSTALL`
 - **Vodka Continued Native 1.1.5** (δοκιμαστικό) → `02 - Vodka Continued Native (VISE)` → `INSTALL`
 
 Μέσα στο `INSTALL` θα δεις **`plugins` και `mods`**. Άφησε αυτό το παράθυρο ανοιχτό.
 
 ### 2. Βρες πού θα βάλεις τα αρχεία
+
+**Tequila Native** — Άνοιξε τον φάκελο του Tequila και μετά τον `native`. Αν το Tequila είναι στην επιφάνεια εργασίας, η διαδρομή είναι `Desktop\Tequila\native`. Εδώ θα μπουν δίπλα δίπλα οι φάκελοι `plugins` και `mods`. Αν βρίσκεσαι ήδη σε έναν από τους δύο, πάτησε **Alt + ↑** μία φορά.
 
 **Suspect** — Πάτησε **Win + R**, επικόλλησε την παρακάτω διαδρομή και πάτησε **Enter**. Θα πρέπει να βλέπεις το `suspect_native.dll`.
 
@@ -140,6 +142,8 @@ greek_font.bin
 <a id="installer"></a>
 
 ## Αυτόματη εγκατάσταση · AutoSetup (Beta)
+
+Για **Tequila** χρησιμοποίησε το [ZIP και τον κοινό οδηγό Native](#native). Το AutoSetup αφορά Suspect και Vodka Continued.
 
 **[⬇ Κατέβασε τον installer · 47,5 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip)**. Περιέχει ολόκληρο το mod. Δεν χρειάζεται να κατεβάσεις και το ZIP της χειροκίνητης εγκατάστασης.
 
