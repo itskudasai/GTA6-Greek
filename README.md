@@ -1,26 +1,36 @@
 # GTA VI στα ελληνικά
 
-**Ελληνική μετάφραση από Kudasai** για το Story Mode του Grand Theft Auto VI. Η έκδοση **0.8.2** περιλαμβάνει ελληνικά μενού, υπότιτλους, μηνύματα και γραμματοσειρά για 562.989 εγγραφές κειμένου.
+**Ελληνική μετάφραση από Kudasai** · Έκδοση **0.8.2** · Windows x64 · Story Mode 1.0.2.1
 
-**[⬇ ZIP μετάφρασης • v0.8.2 • 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/) · **[Discord · Kudasai Subs](https://discord.gg/dMYDppXhms)**
+Παίξε με ελληνικούς υπότιτλους, μενού και μηνύματα.
 
-[Installer για Windows · Beta · 47,5 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip) · [Οδηγίες AutoSetup](INSTRUCTIONS.md#installer)
+## [⬇ Κατέβασε το ZIP της μετάφρασης · 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)
 
-Ο installer περιέχει την ίδια μετάφραση. Αρκεί μία από τις δύο λήψεις. Ο installer δεν έχει ψηφιακή υπογραφή και δεν έχει δοκιμαστεί σε πραγματικό περιβάλλον Windows.
+Το ZIP περιέχει ολόκληρο το mod για Suspect Native και Vodka Continued (Native και Legacy). **Αρκεί μία λήψη.** Το πράσινο κουμπί **Code → Download ZIP** κατεβάζει τον κώδικα της ιστοσελίδας.
 
-**Η 0.8.2 περιλαμβάνει 4.344 διορθώσεις σε μενού, διαλόγους και μηνύματα.** Το ZIP περιέχει ολόκληρο το mod. Αν έχεις ήδη περάσει την ενημέρωση κειμένων της 0.8.1 με τις 4.344 διορθώσεις, έχεις τα ίδια κείμενα και δεν χρειάζεται να κάνεις κάτι άλλο.
+[Οδηγίες εγκατάστασης](INSTRUCTIONS.md) · [Ενημέρωση από παλιότερη έκδοση](INSTRUCTIONS.md#refresh) · [Discord](https://discord.gg/dMYDppXhms) · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
 
-[Preview](#preview) · **[Οδηγίες εγκατάστασης](INSTRUCTIONS.md)** · [Αντιμετώπιση προβλημάτων](INSTRUCTIONS.md#help) · [Ιστορικό](#versions)
+## Μόλις κατέβασες το ZIP;
 
-## Εγκατάσταση από το ZIP
+1. Άνοιξε τις **Λήψεις**. Κάνε δεξί κλικ στο `GTA6_Greek_All_Launchers_0.8.2.zip` → **Εξαγωγή όλων** → **Εξαγωγή**.
+2. Αν παίζεις με Vodka Continued, δες τι γράφει στο **Settings → Graphics → Renderer**. Κράτησε την επιλογή που ήδη χρησιμοποιείς.
+3. Άνοιξε **μόνο έναν φάκελο** από τον παρακάτω πίνακα. Πάτησε τον αντίστοιχο σύνδεσμο για να δεις πού θα βάλεις τα αρχεία.
 
-1. [Κατέβασε το ZIP της μετάφρασης](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip) και κάνε εξαγωγή.
-2. Αν έχεις Vodka Continued, έλεγξε το **Settings → Graphics → Renderer**.
+| Πώς ανοίγεις το παιχνίδι; | Φάκελος | Οδηγίες |
+| --- | --- | --- |
+| Suspect → Native | **01** | [Suspect Native](INSTRUCTIONS.md#suspect) |
+| Vodka Continued → Native | **02** | [Vodka Native](INSTRUCTIONS.md#native) |
+| Vodka Continued → Legacy | **03** | [Vodka Legacy](INSTRUCTIONS.md#legacy) |
 
-- Για [Suspect Native (01) και Vodka Continued Native (02)](INSTRUCTIONS.md#native) ακολούθησε τα ίδια βήματα με VISE και VFS. Ο πίνακας δείχνει τον φάκελο κάθε launcher.
-- Αν χρησιμοποιείς [Vodka Continued Legacy (03)](INSTRUCTIONS.md#legacy), ακολούθησε μόνο τις οδηγίες του DLL. Δεν χρειάζεται VISE.
+Στο **Native** χρειάζεσαι VISE και VFS. Θα αντιγράψεις τους φακέλους `plugins` και `mods`. Στο **Legacy** αρκούν τα τέσσερα αρχεία του φακέλου 03. Μετά την εγκατάσταση άφησε τη γλώσσα στο **English** και ενεργοποίησε τους υπότιτλους.
 
-**Βλέπεις κουτάκια αντί για ελληνικά;** [Δες πώς να διορθώσεις τη γραμματοσειρά](INSTRUCTIONS.md#squares).
+### Προτιμάς αυτόματη εγκατάσταση;
+
+[Κατέβασε τον installer για Windows · Beta · 47,5 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip) και ακολούθησε [μόνο τα βήματα του AutoSetup](INSTRUCTIONS.md#installer). Περιλαμβάνει την ίδια μετάφραση. Ο installer δεν έχει ψηφιακή υπογραφή και δεν έχει δοκιμαστεί σε πραγματικό περιβάλλον Windows.
+
+> Αν τα Windows αποκλείσουν αρχείο, σταμάτησε την εγκατάσταση και άφησέ το σε καραντίνα.
+
+**Κόλλησες;** [Βλέπω αγγλικά](INSTRUCTIONS.md#help) · [Βλέπω κουτάκια](INSTRUCTIONS.md#squares) · [Ζητάω βοήθεια στο Discord](https://discord.gg/dMYDppXhms)
 
 ## Preview
 
@@ -32,22 +42,16 @@
 
 <a href="docs/preview/stefani.webp"><img src="docs/preview/stefani.webp" alt="Η Στέφανι συστήνεται με το όνομά της σε πράσινο δίπλα στον υπότιτλο." width="49%"></a> <a href="docs/preview/lucia.webp"><img src="docs/preview/lucia.webp" alt="Η Λουσία ακούει την πρώτη ερώτηση της Στέφανι με ελληνικό υπότιτλο." width="49%"></a>
 
-## Ποιον φάκελο χρειάζομαι;
-
-Το πακέτο αφορά Windows x64 και την έκδοση παιχνιδιού 1.0.2.1. Στο Vodka Continued έλεγξε το **Settings → Graphics → Renderer** πριν επιλέξεις φάκελο.
-
-| Launcher | Φάκελος στο ZIP | Τι χρειάζεται |
-| --- | --- | --- |
-| [Suspect Native 3.2.0](INSTRUCTIONS.md#suspect) | 01 | VISE με VFS στο Suspect |
-| [Vodka Continued 1.1.5 Native](INSTRUCTIONS.md#native) | 02 | VISE με VFS στο Vodka · δοκιμαστική έκδοση |
-| [Vodka Continued 1.1.5 Legacy](INSTRUCTIONS.md#legacy) | 03 | Το DLL του φακέλου 03 |
-
-Κράτησε ενεργή **μία μόνο μετάφραση** ανά εγκατάσταση. Χρησιμοποίησε το DLL μόνο με Legacy. Η 0.8.2 έχει ελεγχθεί ως προς τα αρχεία και τις αντιστοιχίσεις κειμένων. Η δοκιμή του συγκεκριμένου πακέτου μέσα στο παιχνίδι εκκρεμεί.
+Έχουν ελεγχθεί τα αρχεία και η αντιστοίχιση των 562.989 εγγραφών κειμένου. Η δοκιμή της έκδοσης μέσα στο παιχνίδι εκκρεμεί. Το Vodka Continued Native παραμένει δοκιμαστικό.
 
 <a id="checksums"></a>
-## Έλεγχος αρχείων
 
-Κατέβασε το [ενιαίο ZIP της μετάφρασης](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip) από το GitHub Release. Διάλεξε μόνο τον φάκελο του launcher σου. Το Code → Download ZIP περιέχει τα αρχεία της ιστοσελίδας. Για επαλήθευση ακολούθησε τον [τοπικό έλεγχο](INSTRUCTIONS.md#verify).
+## Έλεγχος λήψης
+
+[Έλεγξε το ZIP στην ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/#verify) ή δες τις [οδηγίες για PowerShell](INSTRUCTIONS.md#verify). Ο έλεγχος γίνεται στον υπολογιστή σου.
+
+<details>
+<summary>Μεγέθη αρχείων και τιμές SHA-256</summary>
 
 - Αρχείο `GTA6_Greek_All_Launchers_0.8.2.zip`
 - Μέγεθος 47.187.011 bytes
@@ -56,7 +60,10 @@
 - Installer `GTA6-Greek-AutoSetup-0.8.2.zip` · 47.507.220 bytes
 - SHA-256 `6e5df3ef07f90d8fa3c6be79636b00deec7e5b596845204db0e21e5c1a3ea387`
 
+</details>
+
 <a id="versions"></a>
+
 ## Τι άλλαξε
 
 Αν έχεις ήδη εγκατεστημένη μετάφραση, δες τις [οδηγίες ενημέρωσης](INSTRUCTIONS.md#refresh).
