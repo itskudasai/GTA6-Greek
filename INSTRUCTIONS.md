@@ -66,7 +66,9 @@
 
 Το VISE και το VFS εγκαθίστανται χωριστά για κάθε launcher.
 
-1. Στις [εκδόσεις του VISE](https://github.com/letilav0/VISE/releases/latest) άνοιξε **Assets → VISE for Windows** (Windows x64 Runner Bundle).
+[![Κατέβασε το VISE](docs/vise-download.svg)](https://github.com/letilav0/VISE/releases/latest)
+
+1. Στα **Assets** επίλεξε **VISE for Windows** (Windows x64 Runner Bundle).
 2. Κάνε **Εξαγωγή όλων** στο ZIP του VISE και άνοιξε το `Install-VISE.cmd`.
 3. Διάλεξε τον launcher με τη διαδρομή του βήματος 2. Στο Vodka αναζήτησε το `vodka-continued.exe`. Αν δεν αναγνωρίζεις τη διαδρομή, [ζήτησε βοήθεια](#support).
 4. Έλεγξε ξανά τα δύο αρχεία. Αν τα Windows απέκλεισαν κάποιο, σταμάτησε και άφησέ το σε καραντίνα.

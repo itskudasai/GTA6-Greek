@@ -239,3 +239,8 @@ summary{font-size:15px}.path{flex-direction:column;align-items:start;padding:10p
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
 @media (min-width:741px) and (max-width:850px){.guide .choices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+#native a.vise-download{display:flex;align-items:center;justify-content:center;gap:10px;width:fit-content;max-width:100%;margin:14px 0 18px;padding:13px 19px;border-radius:14px;background:linear-gradient(110deg,#ffd994,#ff9e77);color:#27160e;font-size:16px;font-weight:700;line-height:1.4;text-decoration:none;box-shadow:0 5px 22px #ff99552b}
+#native a.vise-download:hover{filter:brightness(1.08);box-shadow:0 5px 24px #ff99554d}
+#native a.vise-download:focus-visible{outline:3px solid white;outline-offset:4px}
+#native .vise-download svg{flex:none}
