@@ -1,16 +1,28 @@
 # GTA VI στα ελληνικά
 
-**Ελληνική μετάφραση από Kudasai** · Έκδοση **0.8.2** · Windows x64 · Story Mode 1.0.2.1
+**Ελληνική μετάφραση από Kudasai** · Έκδοση **0.8.2** · Windows x64 / Linux x86-64 · Story Mode 1.0.2.1
 
 Παίξε με ελληνικούς υπότιτλους, μενού και μηνύματα.
 
 ## [⬇ Κατέβασε το ZIP της μετάφρασης · 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)
 
-Το ZIP περιέχει ολόκληρο το mod για Suspect Native, Tequila Native και Vodka Continued (Native και Legacy). **Αρκεί μία λήψη.** Το πράσινο κουμπί **Code → Download ZIP** κατεβάζει τον κώδικα της ιστοσελίδας.
+Το βασικό ZIP περιέχει ολόκληρο το mod για Suspect Native, Tequila Native και Vodka Continued (Native και Legacy). **Αρκεί μία λήψη.** Το πράσινο κουμπί **Code → Download ZIP** κατεβάζει τον κώδικα της ιστοσελίδας.
 
 [Οδηγίες εγκατάστασης](INSTRUCTIONS.md) · [Ενημέρωση από παλιότερη έκδοση](INSTRUCTIONS.md#refresh) · [Discord](https://discord.gg/dMYDppXhms) · **[☕ Στήριξέ με στο Ko-fi](https://ko-fi.com/kudasai)** · [Ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/)
 
-## Μόλις κατέβασες το ZIP;
+## Coroq και Linux — ξεχωριστές λήψεις
+
+**Διάλεξε μόνο ένα ZIP** ανάλογα με το πώς ανοίγεις το παιχνίδι. Κάθε πακέτο περιέχει και τις **562.989 μεταφράσεις** της 0.8.2.
+
+| Launcher / σύστημα | Λήψη | Οδηγίες |
+| --- | --- | --- |
+| Coroq (Windows) · Beta, δοκιμάστηκε επιτυχώς από τον δημιουργό | [ZIP Coroq](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-Coroq-0.8.2-Beta.zip) | [Εγκατάσταση Coroq](INSTRUCTIONS.md#coroq) |
+| PengVIn Native Linux · Πειραματικό | [ZIP Native Linux](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-PengVIn-Native-Linux-0.8.2-Full.zip) | [Εγκατάσταση PengVIn Native](INSTRUCTIONS.md#linux-native) |
+| PengVIn μέσω Proton / Wine · Πειραματικό | [ZIP Proton / Wine](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-PengVIn-Proton-0.8.2.zip) | [Εγκατάσταση Proton / Wine](INSTRUCTIONS.md#linux-proton) |
+
+Στο Coroq απαιτείται **VISE-Kelvaroq 1.3.0**. Στο Linux διάλεξε Native μόνο αν τρέχεις απευθείας το Linux executable. Οι παραλλαγές Linux χρειάζονται δοκιμή στο πραγματικό παιχνίδι, ιδιαίτερα για τη γραμματοσειρά στο Native.
+
+## Μόλις κατέβασες το βασικό ZIP για Windows;
 
 1. Άνοιξε τις **Λήψεις**. Κάνε δεξί κλικ στο `GTA6_Greek_All_Launchers_0.8.2.zip` → **Εξαγωγή όλων** → **Εξαγωγή**.
 2. Αν παίζεις με Vodka Continued, δες τι γράφει στο **Settings → Graphics → Renderer**. Κράτησε την επιλογή που ήδη χρησιμοποιείς.
@@ -44,7 +56,7 @@
 
 <a href="docs/preview/stefani.webp"><img src="docs/preview/stefani.webp" alt="Η Στέφανι συστήνεται με το όνομά της σε πράσινο δίπλα στον υπότιτλο." width="49%"></a> <a href="docs/preview/lucia.webp"><img src="docs/preview/lucia.webp" alt="Η Λουσία ακούει την πρώτη ερώτηση της Στέφανι με ελληνικό υπότιτλο." width="49%"></a>
 
-Έχουν ελεγχθεί τα αρχεία και η αντιστοίχιση των 562.989 εγγραφών κειμένου. Η δοκιμή της έκδοσης μέσα στο παιχνίδι εκκρεμεί. Το Vodka Continued Native παραμένει δοκιμαστικό.
+Έχουν ελεγχθεί τα αρχεία και η αντιστοίχιση των 562.989 εγγραφών κειμένου. Το Coroq δοκιμάστηκε με επιτυχία από τον δημιουργό. Το Linux (Native και Proton/Wine), καθώς και το Vodka Continued Native, παραμένουν δοκιμαστικά.
 
 <a id="checksums"></a>
 
@@ -62,6 +74,15 @@
 - Installer `GTA6-Greek-AutoSetup-0.8.2.zip` · 47.507.220 bytes
 - SHA-256 `6e5df3ef07f90d8fa3c6be79636b00deec7e5b596845204db0e21e5c1a3ea387`
 
+- `GTA6-Greek-Coroq-0.8.2-Beta.zip` · 15.551.002 bytes
+- SHA-256 `85d55f7e01813d3e9e3329797777233d0e185421cc64143cdcf7444836627a84`
+
+- `GTA6-Greek-PengVIn-Native-Linux-0.8.2-Full.zip` · 15.553.701 bytes
+- SHA-256 `380f3a95373b16b73517bb0ef27fe07e87ca2a1373cb849379e50ee0772ca37b`
+
+- `GTA6-Greek-PengVIn-Proton-0.8.2.zip` · 16.519.491 bytes
+- SHA-256 `8821a43c8fa2ffb456f667041c59ac49addaef06d2bef8ccd0fd10f93fc42831`
+
 </details>
 
 <a id="versions"></a>
@@ -70,6 +91,7 @@
 
 Αν έχεις ήδη εγκατεστημένη μετάφραση, δες τις [οδηγίες ενημέρωσης](INSTRUCTIONS.md#refresh).
 
+- **0.8.2 · Νέα πακέτα συμβατότητας** — Coroq και PengVIn για Linux (Native / Proton / Wine), χωρίς αλλαγή στις μεταφράσεις.
 - **0.8.2** — Διορθώσαμε 4.344 εγγραφές, μεταξύ άλλων την ορθογραφία, τα ονόματα χαρακτήρων και τη διατύπωση διαλόγων. Οι διορθώσεις περιλαμβάνονται και στους τρεις φακέλους.
 - **[0.8.1](https://github.com/itskudasai/GTA6-Greek/releases/tag/v0.8.1)** — Το «Τζέισον Ντουβάλ» γράφεται με ενιαίο τρόπο σε 220 σημεία από 218 εγγραφές. Η ξεχωριστή αναφορά στον Τζακ και οι ονομασίες αντικειμένων εξετάστηκαν χωριστά.
 - **0.8** — Διαφορετικά πακέτα για Native και Legacy στο Vodka Continued. Ενσωμάτωση των διορθώσεων ονομάτων και μικρού χάρτη στη βάση κειμένου.

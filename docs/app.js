@@ -40,13 +40,16 @@ if (window.crypto && crypto.subtle) {
   document.querySelector('#select').hidden=false;
   input.onchange=async()=>{
     const f=input.files[0];if(!f)return;
-    if(![47187011,47507220,48180938,48180619,50878653,46123523].includes(f.size)){result.textContent='Διαφορετικό μέγεθος. Επίλεξε το αρχικό ZIP της μετάφρασης ή του installer 0.8.2.';return;}
+    if(![47187011,47507220,15551002,15553701,16519491,48180938,48180619,50878653,46123523].includes(f.size)){result.textContent='Διαφορετικό μέγεθος. Επίλεξε ένα από τα επίσημα ZIP της 0.8.2.';return;}
     result.textContent='Γίνεται σύγκριση…';input.disabled=true;
     try{
       const bytes=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());
       const hex=Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('');
       if(hex===document.querySelector('#sum').textContent) result.textContent='Το αρχείο ταυτίζεται με το ZIP της ελληνικής μετάφρασης του Kudasai (0.8.2).';
       else if(hex===document.querySelector('#setup-sum')?.textContent) result.textContent='Το αρχείο ταυτίζεται με το ZIP του installer 0.8.2.';
+      else if(hex===document.querySelector('#coroq-sum')?.textContent) result.textContent='Το αρχείο ταυτίζεται με το ZIP Coroq 0.8.2.';
+      else if(hex===document.querySelector('#linux-native-sum')?.textContent) result.textContent='Το αρχείο ταυτίζεται με το ZIP Linux Native 0.8.2.';
+      else if(hex===document.querySelector('#linux-proton-sum')?.textContent) result.textContent='Το αρχείο ταυτίζεται με το ZIP Linux Proton/Wine 0.8.2.';
       else if(hex==='17c02602f01b5c3a05156acd2ecc62130ffb90a42eabba1f07be1a94c3193685') result.textContent='Έχεις την ενημέρωση κειμένων της 0.8.1. Περιέχει τα ίδια κείμενα με την 0.8.2. Για νέα εγκατάσταση κατέβασε το πλήρες ZIP της 0.8.2.';
       else if(hex==='a1eafa0b57a200cbc25c72d67f31dfa96dfc3393ffe85d0f68b00594f89a6a70' || hex==='827dbeb8f760fc4465b1e15f31b54eec2f1e00a5bcfa8688be209b49a4aac7f6' || hex==='e9752b1232ccf75658c46191f224eacc9de1fdba6960b3d560c25af7591d69f1') result.textContent='Έχεις παλαιότερο πακέτο της 0.8.1. Για εγκατάσταση του τρέχοντος ZIP, ακολούθησε τις οδηγίες ενημέρωσης παρακάτω.';
       else result.textContent='Το αρχείο διαφέρει από τα γνωστά ZIP της μετάφρασης. Έλεγξε την προέλευσή του.';

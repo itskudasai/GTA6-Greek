@@ -1,10 +1,23 @@
 # Πώς εγκαθιστώ το GTA VI Greek 0.8.2;
 
-**Ελληνική μετάφραση από Kudasai** · Windows x64 · Story Mode 1.0.2.1
+**Ελληνική μετάφραση από Kudasai** · Windows x64 / Linux x86-64 · Story Mode 1.0.2.1
 
 [Έχω ήδη τη μετάφραση](#refresh) · [Κατέβασα τον installer](#installer) · [Χρειάζομαι βοήθεια](#help) · [Αφαίρεση](#remove)
 
-## Κατέβασε τη μετάφραση
+## Διάλεξε τον launcher σου
+
+| Πώς παίζεις; | Λήψη και οδηγίες |
+| --- | --- |
+| Suspect, Tequila ή Vodka Continued στα Windows | [Βασικό ZIP και οδηγίες](#windows) |
+| Coroq στα Windows | [Ξεχωριστό ZIP Coroq και οδηγίες](#coroq) |
+| PengVIn Native Linux (ELF) | [ZIP Native και οδηγίες](#linux-native) |
+| PengVIn μέσω Proton ή Wine (.exe) | [ZIP Proton/Wine και οδηγίες](#linux-proton) |
+
+Κάθε ZIP περιέχει την πλήρη μετάφραση της 0.8.2 — δεν χρειάζεται να κατεβάσεις και το βασικό ZIP. Το AutoSetup προορίζεται μόνο για Suspect και Vodka Continued στα Windows.
+
+<a id="windows"></a>
+
+## Κατέβασε τη μετάφραση για Suspect, Tequila ή Vodka
 
 1. Πάτησε **[⬇ Λήψη ZIP μετάφρασης · 47,2 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip)**. Το **Code → Download ZIP** περιέχει τα αρχεία του site.
 2. Στις **Λήψεις**, κάνε δεξί κλικ στο `GTA6_Greek_All_Launchers_0.8.2.zip` → **Εξαγωγή όλων** → **Εξαγωγή**.
@@ -141,11 +154,96 @@ greek_font.bin
 
 ---
 
+<a id="coroq"></a>
+
+## Coroq · Windows (Beta)
+
+**[⬇ Κατέβασε το ZIP για Coroq](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-Coroq-0.8.2-Beta.zip)** · 15,6 MB
+
+Δοκιμάστηκε επιτυχώς από τον δημιουργό με **VISE-Kelvaroq 1.3.0**. Περιέχει και τις 562.989 μεταφράσεις και τον ειδικό loader γραμματοσειράς. Δεν τροποποιεί τα αρχικά RPF και δεν απαιτεί overlay.
+
+1. Κατέβασε το [VISE-Kelvaroq 1.3.0 Windows x64](https://github.com/letilav0/VISE/releases/tag/v1.3.0) (Assets → `VISE-Kelvaroq-1.3.0-windows-x64.zip`). Κάνε εξαγωγή σε ξεχωριστό φάκελο. Αν το έχεις ήδη, χρησιμοποίησε τον υπάρχοντα φάκελο.
+2. Κλείσε το παιχνίδι και το Coroq. Άνοιξε τον φάκελο του VISE, εκεί όπου βρίσκεται το **`vise_kelvaroq_hook.dll`**. Αυτός είναι ο σωστός προορισμός, όχι ο γενικός φάκελος του παιχνιδιού ή του Coroq.
+3. Κάνε εξαγωγή του ελληνικού ZIP και άνοιξε `INSTALL/plugins`. Αντέγραψε τα τέσσερα αρχεία **μέσα στον υπάρχοντα φάκελο `plugins` του VISE** (κράτησε αντίγραφα των παλιών).
+4. Αν είχες δοκιμάσει άλλη ελληνική γραμματοσειρά, μετακίνησε μόνο τα προηγούμενα ελληνικά αρχεία `gfxfontlib_efigs.gfx` από `mods/stream/GreekFont`, `mods/g` ή παλιό ελληνικό πακέτο εκτός VISE. Μην πειράξεις άλλα mods ή τα RPF.
+5. Στο `vise.ini` του VISE έλεγξε ότι υπάρχει `enable_plugin_watch = false`. Μην χρησιμοποιείς άλλα mods που αλλάζουν DirectStorage/VFS στην πρώτη δοκιμή ή το Legacy DLL.
+6. Άνοιξε το Coroq → **Mods → Add a script hook** και επίλεξε το `vise_kelvaroq_hook.dll` από τον φάκελο του VISE. Αν είναι ήδη καταχωρισμένο, δεν χρειάζεται δεύτερη καταχώριση.
+7. Μπες στο Story Mode με γλώσσα **English** και ενεργούς υπότιτλους.
+
+**Τελική θέση των αρχείων:**
+
+```text
+VISE-Kelvaroq/
+  vise_kelvaroq_hook.dll
+  vise.ini
+  plugins/
+    greek_font.asi
+    greek_text.asi
+    greekVI.ini
+    gr.bin
+```
+
+Αν βλέπεις αγγλικά ή κουτάκια, στείλε το πρόσφατο `vise.log` από τον φάκελο του VISE στο [Discord](#support). Αναζήτησε `562989 strings loaded` και `GreekVI Font: all 15/15 distinct font chunks served`. Αν η προστασία των Windows αποκλείσει αρχείο, σταμάτησε χωρίς να την απενεργοποιήσεις.
+
+---
+
+<a id="linux"></a>
+<a id="linux-native"></a>
+
+## PengVIn · Native Linux (πειραματικό)
+
+**[⬇ Κατέβασε το ZIP για Native Linux](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-PengVIn-Native-Linux-0.8.2-Full.zip)** · 15,6 MB
+
+Για Linux x86-64, PengVIn native ELF, mod ABI 1.6 ή νεότερο και build παιχνιδιού 1.0.2.1. Περιλαμβάνει το native `libgreek.so`, τη βάση με όλες τις 562.989 εγγραφές και τη γραμματοσειρά. **Δεν έχει επιβεβαιωθεί μέσα στο πραγματικό παιχνίδι**, ούτε η ακριβής διαδρομή VFS ή η εμφάνιση της γραμματοσειράς. Μην χρησιμοποιήσεις αυτό το πακέτο σε Windows/Proton.
+
+1. Κλείσε το παιχνίδι. Κράτησε αντίγραφα των ρυθμίσεων και saves. Στο PengVIn → **Mods → Browse → pengvin-community-mods** εγκατέστησε ή ενεργοποίησε το συμβατό port **VISE/VFS για PengVIn**.
+2. Κάνε εξαγωγή του ελληνικού ZIP. Από το PengVIn → Mods εντόπισε τον ενεργό φάκελο mods. Αντέγραψε εκεί **ολόκληρο τον φάκελο `greek-language`** (όχι τους φακέλους source ή font-install). Παράδειγμα: `~/.local/share/PengVIn/mods/greek-language/`.
+3. Για τη γραμματοσειρά, ο φάκελος `font-install/mods/stream/GreekFont` του ZIP πρέπει να αντιγραφεί στο **`mods/stream/GreekFont` του ενεργού VISE VFS**. Η ακριβής ρίζα του VFS διαφέρει ανά εγκατάσταση και δεν έχει επαληθευτεί. Εντόπισε τη διαδρομή από τις ρυθμίσεις ή το log του VFS. Αν δεν τη βρίσκεις, μην μαντέψεις ούτε τροποποιήσεις RPF: στείλε εικόνα από τους φακέλους στο [Discord](#support).
+4. Ενεργοποίησε **Greek Language** και VISE στο Mods. Το `settings.txt` περιέχει ήδη `mode=full`. Μπες στο Story Mode με γλώσσα English και ενεργούς υπότιτλους.
+
+```text
+<ενεργός φάκελος mods PengVIn>/greek-language/
+  mod.toml
+  libgreek.so
+  gr.bin
+  settings.txt
+  credits/
+<ενεργή ρίζα VFS>/mods/stream/GreekFont/gfxfontlib_efigs.gfx
+```
+
+Αν εμφανίζονται αγγλικά ή κουτάκια, στείλε το `.pengvin/logs/greek-language.log` (συνήθως στον ενεργό φάκελο mods) και το log VFS. Μην φορτώνεις παράλληλα το Windows `.asi` ή δεύτερη μετάφραση. Για διάγνωση υπάρχει και `mode=menu` για 44 κλειδιά, αλλά το ZIP έχει προεπιλογή πλήρους μετάφρασης.
+
+---
+
+<a id="linux-proton"></a>
+
+## PengVIn · Linux μέσω Proton / Wine (πειραματικό)
+
+**[⬇ Κατέβασε το ZIP για Proton/Wine](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-PengVIn-Proton-0.8.2.zip)** · 16,5 MB
+
+Αφορά **Windows runner (.exe)** που τρέχει μέσω Proton ή Wine, όχι το native Linux ELF. Αν το `run.sh` εκκινεί π.χ. `victory.exe` ή `pengvin.exe`, συνέχισε εδώ. Αν εκκινεί απευθείας Linux executable, πήγαινε στον [οδηγό Native Linux](#linux-native).
+
+1. Κλείσε το παιχνίδι. Στον φάκελο του ενεργού `.exe` χρειάζεσαι `vise_core.dll` και `plugins/vise-vfs.asi`. Αν λείπουν, κατέβασε το [VISE Windows Runner Bundle](https://github.com/letilav0/VISE/releases/latest) και ακολούθησε το [Option A: PengVIn via Proton / Wine](https://github.com/letilav0/VISE/blob/main/docs/linux-runner-guide.md) για το `Install-VISE.sh` και την εκκίνηση με VISE.
+2. Κάνε εξαγωγή του ελληνικού ZIP. **Χειροκίνητα:** αντέγραψε τους δύο φακέλους `plugins` και `mods` μέσα από το `INSTALL` δίπλα στο ενεργό `.exe`, με συγχώνευση των υπαρχόντων φακέλων. Κράτησε αντίγραφα.
+3. **Εναλλακτικά:** αν έχεις Python 3.8+, άνοιξε τερματικό στον αποσυμπιεσμένο φάκελο και εκτέλεσε `bash Install.sh`. Δώσε τη διαδρομή του PengVIn/runner και έλεγξε τον προορισμό πριν επιβεβαιώσεις. Δεν χρειάζεται sudo.
+4. Άνοιξε το παιχνίδι από τον ίδιο runner με ενεργό VISE. Επίλεξε English και υπότιτλους.
+
+```text
+plugins/greek_text.asi
+plugins/greekVI.ini
+plugins/gr.bin
+mods/stream/GreekFont/gfxfontlib_efigs.gfx
+```
+
+Αν κάτι δεν λειτουργεί, στείλε το πιο πρόσφατο `vise.log` στο [Discord](#support). Αν βλέπεις κουτάκια, έλεγξε το VFS και την τελευταία διαδρομή. Η έκδοση μέσω Proton/Wine δεν έχει δοκιμαστεί μέσα στο παιχνίδι.
+
+---
+
 <a id="installer"></a>
 
 ## Αυτόματη εγκατάσταση · AutoSetup (Beta)
 
-Για **Tequila** χρησιμοποίησε το [ZIP και τον κοινό οδηγό Native](#native). Το AutoSetup αφορά Suspect και Vodka Continued.
+Για Coroq και Linux χρησιμοποίησε τα αντίστοιχα ξεχωριστά ZIP. Για **Tequila** χρησιμοποίησε το [ZIP και τον κοινό οδηγό Native](#native). Το AutoSetup αφορά Suspect και Vodka Continued.
 
 **[⬇ Κατέβασε τον installer · 47,5 MB](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip)**. Περιέχει ολόκληρο το mod. Δεν χρειάζεται να κατεβάσεις και το ZIP της χειροκίνητης εγκατάστασης.
 
@@ -185,7 +283,9 @@ greek_font.bin
 <details>
 <summary>Εξακολουθώ να βλέπω αγγλικά. Πού θα βρω τις καταγραφές;</summary>
 
-- **Native** — Άνοιξε το παιχνίδι από τον launcher σου. Στον φάκελο εγκατάστασης δες αν ενημερώθηκε το `vise.log`. Αναζήτησε `GreekVI` και `562989 strings loaded`.
+- **Coroq** — Δες το `vise.log` στον φάκελο VISE-Kelvaroq και τον [ειδικό οδηγό](#coroq).
+- **Linux** — Δες το log του [Native PengVIn](#linux-native) ή του [Proton/Wine](#linux-proton).
+- **Native Windows** — Άνοιξε το παιχνίδι από τον launcher σου. Στον φάκελο εγκατάστασης δες αν ενημερώθηκε το `vise.log`. Αναζήτησε `GreekVI` και `562989 strings loaded`.
 - **Legacy** — Έλεγξε το **System → Logs** και το `gta6_greek_mod.log` στον φάκελο `mods`, αν υπάρχει.
 
 </details>
@@ -200,7 +300,9 @@ greek_font.bin
 
 Αν βλέπεις κουτάκια, συνήθως έχει φορτώσει η μετάφραση αλλά λείπει η γραμματοσειρά.
 
-- **Native** — Έλεγξε ότι το `plugins\vise-vfs.asi` είναι ενεργό και ότι υπάρχει το `mods\stream\GreekFont\gfxfontlib_efigs.gfx` στον ίδιο φάκελο εγκατάστασης. Αν λείπει το πρόσθετο, δες το [βήμα για VISE και VFS](#vise).
+- **Coroq** — Χρειάζεται το `greek_font.asi` στο VISE-Kelvaroq και το μήνυμα 15/15 στο log. Δες τον [ειδικό οδηγό](#coroq).
+- **Linux** — Ακολούθησε το βήμα της γραμματοσειράς για [Native PengVIn](#linux-native) ή [Proton/Wine](#linux-proton).
+- **Native Windows** — Έλεγξε ότι το `plugins\vise-vfs.asi` είναι ενεργό και ότι υπάρχει το `mods\stream\GreekFont\gfxfontlib_efigs.gfx` στον ίδιο φάκελο εγκατάστασης. Αν λείπει το πρόσθετο, δες το [βήμα για VISE και VFS](#vise).
 - **Legacy** — Έλεγξε ότι το `greek_font.bin` είναι δίπλα στο `gta6_greek_mod.dll`. Και τα τέσσερα αρχεία πρέπει να είναι της ίδιας έκδοσης.
 
 <details>
@@ -224,6 +326,8 @@ stream_dir = mods/stream
 
 ## Ενημέρωση από προηγούμενη έκδοση
 
+Αν μεταβαίνεις σε Coroq ή Linux, ακολούθησε τον αντίστοιχο ξεχωριστό οδηγό: [Coroq](#coroq) · [Native Linux](#linux-native) · [Proton/Wine](#linux-proton).
+
 **Έχεις ήδη περάσει τις 4.344 διορθώσεις της 0.8.1;** Έχεις τα ίδια κείμενα με την 0.8.2. Δεν χρειάζεται άλλη εγκατάσταση.
 
 **Έχεις την αρχική 0.8.1 και λειτουργεί;** [Κατέβασε το ZIP της 0.8.2](https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip) και κάνε **Εξαγωγή όλων**. Κλείσε το παιχνίδι και τον launcher. Φύλαξε αντίγραφο του παλιού αρχείου εκτός παιχνιδιού και αντικατάστησε μόνο το ομώνυμο αρχείο.
@@ -245,13 +349,17 @@ stream_dir = mods/stream
 
 ## Πώς αφαιρώ τη μετάφραση;
 
-Απενεργοποίησε το πρόσθετο μετάφρασης και κλείσε το παιχνίδι και τον launcher. Αφαίρεσε μόνο τα τέσσερα αρχεία που αντιστοιχούν στο `INSTALL` της έκδοσής σου και επανάφερε τα αντίγραφα που κράτησες. Άφησε στη θέση τους τους φακέλους `mods` και `plugins`, το VISE και τα υπόλοιπα mods.
+Για Coroq, κλείσε το παιχνίδι και μετακίνησε μόνο τα τέσσερα ελληνικά αρχεία από το `plugins` του VISE-Kelvaroq. Για PengVIn Native, απενεργοποίησε το Greek Language, μετακίνησε τον φάκελο `greek-language` και μόνο το δικό του GreekFont από το VFS. Για Proton/Wine, αφαίρεσε μόνο τα τέσσερα αρχεία του INSTALL και επανάφερε τα αντίγραφα.
+
+Για τις υπόλοιπες εκδόσεις: Απενεργοποίησε το πρόσθετο μετάφρασης και κλείσε το παιχνίδι και τον launcher. Αφαίρεσε μόνο τα τέσσερα αρχεία που αντιστοιχούν στο `INSTALL` της έκδοσής σου και επανάφερε τα αντίγραφα που κράτησες. Άφησε στη θέση τους τους φακέλους `mods` και `plugins`, το VISE και τα υπόλοιπα mods.
 
 <a id="verify"></a>
 
 ## Προαιρετικός έλεγχος του ZIP
 
 Άνοιξε τον [έλεγχο αρχείων στην ιστοσελίδα](https://itskudasai.github.io/GTA6-Greek/#verify), πάτησε **Επιλογή ZIP** και διάλεξε το αρχείο που κατέβασες, πριν την εξαγωγή. Ο έλεγχος γίνεται στον υπολογιστή σου. Επιβεβαιώνει ότι το αρχείο είναι ίδιο με το δημοσιευμένο ZIP. Δεν ελέγχει για κακόβουλο λογισμικό.
+
+Σε Linux μπορείς και από το τερματικό με `sha256sum "όνομα-του-αρχείου.zip"`. Σύγκρινε με τις [τιμές SHA-256](README.md#checksums) του αντίστοιχου ZIP.
 
 <details>
 <summary>Προτιμώ να χρησιμοποιήσω PowerShell</summary>

@@ -244,3 +244,18 @@ summary{font-size:15px}.path{flex-direction:column;align-items:start;padding:10p
 #native a.vise-download:hover{filter:brightness(1.08);box-shadow:0 5px 24px #ff99554d}
 #native a.vise-download:focus-visible{outline:3px solid white;outline-offset:4px}
 #native .vise-download svg{flex:none}
+
+
+.platform-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;color:#f6e7d2;font-size:14px;margin:14px 0 0}
+.platform-links>span{color:#eee0cf99}
+.platform-links a{font-weight:700;color:#fff1db;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffc88688}
+.platform-links a:hover{text-decoration-color:#ffcf8b}
+.panel a.vise-download{display:flex;align-items:center;justify-content:center;gap:10px;width:fit-content;max-width:100%;margin:14px 0 18px;padding:13px 19px;border-radius:14px;background:linear-gradient(110deg,#ffd994,#ff9e77);color:#27160e;font-size:16px;font-weight:700;line-height:1.4;text-decoration:none;box-shadow:0 5px 22px #ff99552b}
+.panel a.vise-download:hover{filter:brightness(1.08);box-shadow:0 5px 24px #ff99554d}
+.panel a.vise-download:focus-visible{outline:3px solid white;outline-offset:4px}
+.panel a.vise-download svg{flex:none}
+.panel .compat-status{font-size:13px;font-weight:700;padding:8px 13px;border-radius:10px;width:fit-content;max-width:100%;line-height:1.5}
+.panel .tested{background:#53cf9e14;color:#9ae6c6;border:1px solid #53cf9e55}
+.panel .experimental{background:#ffce7514;color:#f9cf92;border:1px solid #ffce7544}
+.verify>b{overflow-wrap:anywhere}
+@media(max-width:740px){.platform-links{font-size:13px;gap:7px 10px}.panel a.vise-download{padding:12px 14px;font-size:14px}}

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0c0b0b">
 <title>GTA VI στα ελληνικά • Οδηγός εγκατάστασης 0.8.2</title>
-<meta name="description" content="Οδηγίες για την ελληνική μετάφραση του GTA VI από τον Kudasai σε Suspect Native, Tequila Native και Vodka Continued. Εγκατάσταση, αναβάθμιση και επίλυση προβλημάτων.">
+<meta name="description" content="Οδηγίες για την ελληνική μετάφραση του GTA VI από τον Kudasai σε Suspect Native, Tequila Native, Vodka Continued, Coroq και PengVIn για Linux. Εγκατάσταση, αναβάθμιση και επίλυση προβλημάτων.">
 <link rel="preload" as="image" href="vice-city.webp?v=4k1" fetchpriority="high">
 <link rel="preload" as="font" href="inter-700.woff" type="font/woff" crossorigin>
 <meta property="og:title" content="GTA VI στα ελληνικά">
@@ -16,8 +16,8 @@
 <meta property="og:image:alt" content="Ηλιοβασίλεμα πίσω από τους ουρανοξύστες του Vice City">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg?v=city1" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=coffee-native-02">
-<script src="app.js?v=native-01" defer></script>
+<link rel="stylesheet" href="style.css?v=coroq-linux-01">
+<script src="app.js?v=coroq-linux-01" defer></script>
 </head>
 <body>
 <svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -44,10 +44,11 @@
 <section class="hero" aria-labelledby="title">
 <img class="scene" src="vice-city.webp?v=4k1" width="4096" height="2304" fetchpriority="high" alt="">
 <div class="wrap intro">
-<div class="eyebrow"><a class="ver" href="#release">v0.8.2</a><span>STORY MODE</span><i></i><span>WINDOWS x64</span></div>
+<div class="eyebrow"><a class="ver" href="#release">v0.8.2</a><span>STORY MODE</span><i></i><span>WINDOWS / LINUX</span></div>
 <h1 id="title"><img src="lettering.svg?v=city1" width="520" height="250" alt="GTA VI στα ελληνικά"></h1>
 <p>Υπότιτλοι, μενού και μηνύματα στο Story Mode.<br>Ελληνική μετάφραση από <strong>Kudasai</strong></p>
 <div class="actions"><a class="button download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip" download="GTA6_Greek_All_Launchers_0.8.2.zip"><svg><use href="#down"/></svg>Λήψη ZIP <span>47,2 MB</span></a><a class="soft" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip" download="GTA6-Greek-AutoSetup-0.8.2.zip" aria-label="Λήψη installer για Windows, Beta, 47,5 MB" title="AutoSetup για Windows · 47,5 MB · Δοκιμαστική έκδοση χωρίς ψηφιακή υπογραφή"><svg><use href="#down"/></svg>Installer (Beta)</a><a class="button discord" aria-label="Discord – Kudasai Subs" href="https://discord.gg/dMYDppXhms" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#discord"/></svg>Discord<svg aria-hidden="true"><use href="#ext"/></svg></a></div>
+<div class="platform-links" aria-label="Άλλα πακέτα μετάφρασης"><span>Άλλος launcher;</span> <a href="#coroq">Coroq</a> <a href="#linux-native">Linux Native</a> <a href="#linux-proton">Proton / Wine</a></div>
 <div class="stats">
 <span id="download-count" role="status" title="Λήψεις όλων των εκδόσεων και ενημερώσεων στο GitHub, μαζί με τις επαναλαμβανόμενες" hidden><svg><use href="#down"/></svg><span></span></span>
 <span><svg><use href="#comment"/></svg>562.989 μεταφράσεις</span>
@@ -87,7 +88,7 @@ Vice City<span></span>
 <section id="install">
 <div class="meta">ΕΓΚΑΤΑΣΤΑΣΗ</div>
 <h2>Πώς το εγκαθιστώ;</h2>
-<p>Αρκεί μία λήψη. Για το <b>ZIP μετάφρασης</b> κάνε «Εξαγωγή όλων» και διάλεξε Native ή Legacy παρακάτω. Για <b>Tequila Native</b> χρησιμοποίησε τον φάκελο <b>01</b> του ZIP. Αν έχεις ήδη τη μετάφραση, <a href="#refresh">δες πώς την ενημερώνεις</a>.</p>
+<p>Διάλεξε τον launcher σου παρακάτω. Για Suspect, Vodka και Tequila χρησιμοποίησε το βασικό ZIP. Για <b>Coroq και Linux</b> κατέβασε το ξεχωριστό ZIP του αντίστοιχου οδηγού. Κάθε πακέτο περιέχει την πλήρη μετάφραση. Αν έχεις ήδη τη μετάφραση, <a href="#refresh">δες πώς την ενημερώνεις</a>.</p>
 <details id="installer"><summary>Installer (Beta) για Suspect και Vodka Continued</summary>
 <p>Το AutoSetup περιέχει ολόκληρη τη μετάφραση για Windows 10/11 x64 με .NET Framework 4.8. Είναι δοκιμαστικό, χωρίς ψηφιακή υπογραφή, και δεν έχει δοκιμαστεί σε πραγματικό περιβάλλον Windows. Αν τα Windows αποκλείσουν αρχείο, σταμάτησε την εγκατάσταση και άφησέ το σε καραντίνα.</p>
 <p>Κάνε εξαγωγή και άνοιξε το <code>GTA6-Greek-AutoSetup-0.8.2.exe</code>. Έλεγξε τον φάκελο και τον renderer που βρήκε. Κλείσε το παιχνίδι και τον launcher και πάτησε το κουμπί εγκατάστασης.</p>
@@ -95,6 +96,9 @@ Vice City<span></span>
 <div class="guide"><nav class="choices" aria-label="Επιλογή έκδοσης">
 <a href="#native"><svg><use href="#layers"/></svg><span>Native<small>Suspect · Tequila · Vodka Continued</small></span></a>
 <a href="#legacy"><svg><use href="#cube"/></svg><span>Vodka Legacy<small>Continued 1.1.5 · DLL</small></span></a>
+<a href="#coroq"><svg><use href="#chip"/></svg><span>Coroq<small>Windows · VISE-Kelvaroq 1.3.0</small></span></a>
+<a href="#linux-native"><svg><use href="#cube"/></svg><span>Linux Native<small>PengVIn · Πειραματικό</small></span></a>
+<a href="#linux-proton"><svg><use href="#layers"/></svg><span>Linux Proton / Wine<small>PengVIn · Windows runner</small></span></a>
 </nav>
 <div class="instructions"><section class="panel" id="native">
 <div class="tag" id="suspect">NATIVE · VISE + VFS</div><h3>Suspect, Tequila και Vodka Continued</h3>
@@ -133,15 +137,87 @@ greek_text.bin
 greek_font.bin</pre></li>
 <li>Άνοιξε τον launcher και ενεργοποίησε το <code>gta6_greek_mod.dll</code> στο Mods.</li></ol>
 </section>
+<section class="panel" id="coroq">
+<div class="tag">COROQ · WINDOWS</div><h3>Coroq με VISE-Kelvaroq</h3>
+<p class="compat-status tested">Beta · Δοκιμάστηκε επιτυχώς από τον δημιουργό</p>
+<p>Η πλήρης μετάφραση με ειδικό loader ελληνικής γραμματοσειράς. Δεν αλλάζει τα αρχικά RPF ούτε χρειάζεται overlay.</p>
+<a class="vise-download package-download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-Coroq-0.8.2-Beta.zip" download="GTA6-Greek-Coroq-0.8.2-Beta.zip"><svg aria-hidden="true" width="20" height="20"><use href="#down"/></svg>Λήψη ZIP Coroq · 15,6 MB</a>
+<h4>1. Κατέβασε το VISE-Kelvaroq</h4>
+<p>Στη σελίδα του VISE διάλεξε το <code>VISE-Kelvaroq-1.3.0-windows-x64.zip</code> από τα Assets. Κάνε εξαγωγή σε ξεχωριστό φάκελο. Αν το έχεις ήδη, χρησιμοποίησε τον υπάρχοντα.</p>
+<a class="vise-download" href="https://github.com/letilav0/VISE/releases/tag/v1.3.0" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="20" height="20"><use href="#down"/></svg>Κατέβασε το VISE-Kelvaroq 1.3.0<svg aria-hidden="true" width="16" height="16"><use href="#ext"/></svg></a>
+<h4>2. Αντέγραψε τη μετάφραση</h4>
+<ol><li>Κλείσε το παιχνίδι και το Coroq. Άνοιξε τον φάκελο του VISE όπου υπάρχει το <code>vise_kelvaroq_hook.dll</code>.</li>
+<li>Κάνε εξαγωγή του ελληνικού ZIP. Αντέγραψε τα τέσσερα αρχεία από το <code>INSTALL/plugins</code> μέσα στο <code>plugins</code> του VISE. Κράτησε πρώτα αντίγραφα. Μετακίνησε εκτός VISE μόνο την προηγούμενη ελληνική γραμματοσειρά, αν είχες ήδη δοκιμάσει άλλη έκδοση. Μην αλλάξεις τα RPF.</li>
+<li>Στο <code>vise.ini</code> έλεγξε ότι <code>enable_plugin_watch = false</code>. Μην χρησιμοποιήσεις το Legacy DLL ή άλλη μετάφραση μαζί.</li></ol>
+<details><summary>Πώς πρέπει να φαίνονται οι φάκελοι;</summary><pre>VISE-Kelvaroq/
+  vise_kelvaroq_hook.dll
+  vise.ini
+  plugins/
+    greek_font.asi
+    greek_text.asi
+    greekVI.ini
+    gr.bin</pre></details>
+<h4>3. Ενεργοποίησε το VISE</h4>
+<ol><li>Άνοιξε το Coroq → <b>Mods → Add a script hook</b> και επίλεξε το <code>vise_kelvaroq_hook.dll</code> από τον φάκελο του VISE. Αν είναι ήδη καταχωρισμένο, μη δημιουργήσεις δεύτερη καταχώριση.</li>
+<li>Μπες στο Story Mode με English και ενεργούς υπότιτλους.</li></ol>
+<p>Αν βλέπεις κουτάκια, έλεγξε το <code>vise.log</code> για <code>GreekVI Font: all 15/15 distinct font chunks served</code>. Αν τα Windows αποκλείσουν κάποιο αρχείο, σταμάτησε.</p>
+<p><a href="https://github.com/itskudasai/GTA6-Greek/blob/main/INSTRUCTIONS.md#coroq">Πλήρης οδηγός Coroq και αντιμετώπιση προβλημάτων</a></p>
+</section>
+<section class="panel" id="linux-native">
+<div class="tag">LINUX · NATIVE ELF</div><h3>PengVIn Native Linux</h3>
+<p class="compat-status experimental">Πειραματικό · Εκκρεμεί δοκιμή στο παιχνίδι</p>
+<p>Για Linux x86-64 με το native PengVIn (ABI 1.6 ή νεότερο), όχι Proton/Wine. Περιλαμβάνει όλη τη μετάφραση και τη γραμματοσειρά. Η θέση του VFS και η εμφάνιση της γραμματοσειράς χρειάζονται επιβεβαίωση.</p>
+<a class="vise-download package-download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-PengVIn-Native-Linux-0.8.2-Full.zip" download="GTA6-Greek-PengVIn-Native-Linux-0.8.2-Full.zip"><svg aria-hidden="true" width="20" height="20"><use href="#down"/></svg>Λήψη ZIP Linux Native · 15,6 MB</a>
+<h4>1. Ενεργοποίησε το VISE για PengVIn</h4>
+<p>Στο PengVIn → <b>Mods → Browse → pengvin-community-mods</b> εγκατέστησε ή ενεργοποίησε το συμβατό VISE/VFS. Κλείσε το παιχνίδι και κράτησε αντίγραφα.</p>
+<h4>2. Εγκατάστησε τα κείμενα</h4>
+<p>Κάνε εξαγωγή του ZIP. Αντέγραψε ολόκληρο τον φάκελο <code>greek-language</code> στον ενεργό φάκελο mods του PengVIn. Ενδεικτική διαδρομή:</p>
+<pre>~/.local/share/PengVIn/mods/greek-language/
+  mod.toml
+  libgreek.so
+  gr.bin
+  settings.txt
+  credits/</pre>
+<h4>3. Εγκατάστησε τη γραμματοσειρά</h4>
+<p>Από το <code>font-install/mods/stream/GreekFont</code> του ZIP, αντέγραψε τον φάκελο GreekFont στον <code>mods/stream</code> του <b>ενεργού VISE VFS</b>. Έλεγξε τη ρίζα VFS στο log ή στις ρυθμίσεις. Αν δεν τη βρίσκεις, ζήτησε βοήθεια — μην πειράξεις τα RPF.</p>
+<h4>4. Δοκίμασε το παιχνίδι</h4>
+<p>Ενεργοποίησε Greek Language και VISE στα Mods. Το <code>settings.txt</code> έχει ήδη <code>mode=full</code>. Εκκίνησε με English και υπότιτλους. Αν κάτι δεν λειτουργεί, στείλε στο Discord το log <code>.pengvin/logs/greek-language.log</code> και το VFS log.</p>
+<p><a href="https://github.com/itskudasai/GTA6-Greek/blob/main/INSTRUCTIONS.md#linux-native">Πλήρης οδηγός Native Linux</a></p>
+</section>
+<section class="panel" id="linux-proton">
+<div class="tag">LINUX · PROTON / WINE</div><h3>PengVIn μέσω Proton ή Wine</h3>
+<p class="compat-status experimental">Πειραματικό · Εκκρεμεί δοκιμή στο παιχνίδι</p>
+<p>Διάλεξε αυτό το πακέτο μόνο εάν τρέχεις Windows runner (<code>.exe</code>) μέσω Proton/Wine. Αν τρέχεις απευθείας Linux ELF, χρησιμοποίησε το πακέτο Native Linux.</p>
+<a class="vise-download package-download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-PengVIn-Proton-0.8.2.zip" download="GTA6-Greek-PengVIn-Proton-0.8.2.zip"><svg aria-hidden="true" width="20" height="20"><use href="#down"/></svg>Λήψη ZIP Proton / Wine · 16,5 MB</a>
+<h4>1. Εγκατάστησε VISE και VFS</h4>
+<p>Στον φάκελο του ενεργού <code>.exe</code> χρειάζεσαι <code>vise_core.dll</code> και <code>plugins/vise-vfs.asi</code>. Αν λείπουν, κατέβασε το Windows Runner Bundle και ακολούθησε τον <a href="https://github.com/letilav0/VISE/blob/main/docs/linux-runner-guide.md">επίσημο οδηγό VISE για Proton/Wine (Option A)</a>.</p>
+<a class="vise-download" href="https://github.com/letilav0/VISE/releases/latest" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="20" height="20"><use href="#down"/></svg>Κατέβασε το VISE<svg aria-hidden="true" width="16" height="16"><use href="#ext"/></svg></a>
+<h4>2. Εγκατάστησε τη μετάφραση</h4>
+<p>Κλείσε το παιχνίδι. Κάνε εξαγωγή του ZIP και αντέγραψε τους δύο φακέλους <code>plugins</code> και <code>mods</code> από το <code>INSTALL</code> δίπλα στο ενεργό <code>.exe</code>. Κράτησε αντίγραφα των παλιών αρχείων και συγχώνευσε τους φακέλους.</p>
+<p>Προαιρετικά με Python 3.8+: άνοιξε τερματικό στον αποσυμπιεσμένο φάκελο, εκτέλεσε <code>bash Install.sh</code> και επίλεξε τον σωστό προορισμό. Δεν χρειάζεται sudo.</p>
+<details><summary>Πού πρέπει να βρίσκονται τα αρχεία;</summary><pre>plugins/greek_text.asi
+plugins/greekVI.ini
+plugins/gr.bin
+mods/stream/GreekFont/gfxfontlib_efigs.gfx</pre></details>
+<h4>3. Δοκίμασε το παιχνίδι</h4>
+<p>Άνοιξε τον ίδιο runner με ενεργό VISE, English και υπότιτλους. Αν βλέπεις κουτάκια, έλεγξε το VFS και τον φάκελο GreekFont. Για βοήθεια στείλε το πρόσφατο <code>vise.log</code>.</p>
+<p><a href="https://github.com/itskudasai/GTA6-Greek/blob/main/INSTRUCTIONS.md#linux-proton">Πλήρης οδηγός Linux Proton / Wine</a></p>
+</section>
 <p class="note"><b>Δοκιμή</b> · Άνοιξε το Story Mode με γλώσσα English και ενεργούς υπότιτλους. Έλεγξε το μενού «ΜΕΓΕΘΟΣ ΚΕΙΜΕΝΟΥ ΜΕΝΟΥ» και έναν διάλογο.</p></div></div>
 </section>
 <section id="verify"><div>
 <div class="meta">ΕΚΔΟΣΗ 0.8.2</div><h2>Έλεγξε το ZIP σου</h2>
-<p>Επίλεξε το ZIP της μετάφρασης ή του installer για να το συγκρίνεις με το αντίστοιχο αρχείο του GitHub. Ο έλεγχος γίνεται στη συσκευή σου, χωρίς μεταφόρτωση. Η ταύτιση δεν αποτελεί έλεγχο για κακόβουλο λογισμικό.</p>
+<p>Επίλεξε οποιοδήποτε από τα ZIP της 0.8.2 για να το συγκρίνεις με το αντίστοιχο αρχείο του GitHub. Ο έλεγχος γίνεται στη συσκευή σου, χωρίς μεταφόρτωση. Η ταύτιση δεν αποτελεί έλεγχο για κακόβουλο λογισμικό.</p>
 </div><div class="verify"><b>GTA6_Greek_All_Launchers_0.8.2.zip</b><small>47.187.011 bytes · SHA-256</small>
 <div class="path"><code id="sum">fd769abe2c4d307bb427a06cc60fbe26bf462b121346a8b131605e8b52d1eb6b</code><button hidden type="button">Αντιγραφή</button></div>
 <b>GTA6-Greek-AutoSetup-0.8.2.zip</b><small>47.507.220 bytes · SHA-256</small>
 <div class="path"><code id="setup-sum">6e5df3ef07f90d8fa3c6be79636b00deec7e5b596845204db0e21e5c1a3ea387</code><button hidden type="button">Αντιγραφή</button></div>
+<b>GTA6-Greek-Coroq-0.8.2-Beta.zip</b><small>15.551.002 bytes · SHA-256</small>
+<div class="path"><code id="coroq-sum">85d55f7e01813d3e9e3329797777233d0e185421cc64143cdcf7444836627a84</code><button hidden type="button">Αντιγραφή</button></div>
+<b>GTA6-Greek-PengVIn-Native-Linux-0.8.2-Full.zip</b><small>15.553.701 bytes · SHA-256</small>
+<div class="path"><code id="linux-native-sum">380f3a95373b16b73517bb0ef27fe07e87ca2a1373cb849379e50ee0772ca37b</code><button hidden type="button">Αντιγραφή</button></div>
+<b>GTA6-Greek-PengVIn-Proton-0.8.2.zip</b><small>16.519.491 bytes · SHA-256</small>
+<div class="path"><code id="linux-proton-sum">8821a43c8fa2ffb456f667041c59ac49addaef06d2bef8ccd0fd10f93fc42831</code><button hidden type="button">Αντιγραφή</button></div>
 <label hidden class="button" id="select">Επιλογή ZIP<input type="file" accept=".zip" id="file"></label>
 <output id="result" aria-live="polite"></output>
 <p class="small"><a class="download" href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6_Greek_All_Launchers_0.8.2.zip" download="GTA6_Greek_All_Launchers_0.8.2.zip">ZIP μετάφρασης</a> · <a href="https://github.com/itskudasai/GTA6-Greek/releases/download/v0.8.2/GTA6-Greek-AutoSetup-0.8.2.zip">Installer (Beta)</a> · <a href="https://github.com/itskudasai/GTA6-Greek/releases/tag/v0.8.2">Σελίδα έκδοσης στο GitHub</a></p></div>
@@ -149,17 +225,17 @@ greek_font.bin</pre></li>
 <section id="faq"><div><div class="meta">ΒΟΗΘΕΙΑ</div><h2>Συχνές ερωτήσεις</h2>
 <p>Κόλλησες στην εγκατάσταση ή βρήκες λάθος στη μετάφραση; Γράψε μας στο Kudasai Subs.</p>
 <a class="discord-link" href="https://discord.gg/dMYDppXhms" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#discord"/></svg>Μπες στο Discord<svg aria-hidden="true"><use href="#ext"/></svg></a></div><div>
-<details id="refresh"><summary>Έχω ήδη τη μετάφραση. Πώς την ενημερώνω;</summary><p>Αν έχεις ήδη περάσει την ενημέρωση κειμένων της 0.8.1 με τις 4.344 διορθώσεις, έχεις τα ίδια κείμενα και δεν χρειάζεται να κάνεις κάτι άλλο.</p><p>Αν έχεις την 0.8.1 και λειτουργεί κανονικά, κλείσε το παιχνίδι και τον launcher. Κράτησε αντίγραφο του παλιού αρχείου εκτός παιχνιδιού. Από το INSTALL του launcher σου αντικατάστησε μόνο το ομώνυμο αρχείο κειμένου. Στο Native είναι το <b>plugins/gr.bin</b> και στο Legacy το <b>mods/greek_text.bin</b>.</p><p><b>Αν τα ονόματα διαφέρουν ή λείπουν αρχεία</b>, κάνε πλήρη εγκατάσταση. Απενεργοποίησε το παλιό πρόσθετο και κλείσε παιχνίδι και launcher. Με οδηγό το προηγούμενο ZIP, μετακίνησε μόνο τα αρχεία της παλιάς μετάφρασης σε ασφαλές σημείο εκτός παιχνιδιού. Εγκατάστησε και τα τέσσερα αρχεία από το INSTALL του launcher σου. Κράτησε ενεργή μόνο μία μετάφραση.</p></details>
+<details id="refresh"><summary>Έχω ήδη τη μετάφραση. Πώς την ενημερώνω;</summary><p>Για νέα εγκατάσταση σε Coroq ή Linux, διάλεξε τον αντίστοιχο οδηγό πιο πάνω. Αν έχεις ήδη περάσει την ενημέρωση κειμένων της 0.8.1 με τις 4.344 διορθώσεις, έχεις τα ίδια κείμενα και δεν χρειάζεται να κάνεις κάτι άλλο.</p><p>Αν έχεις την 0.8.1 και λειτουργεί κανονικά, κλείσε το παιχνίδι και τον launcher. Κράτησε αντίγραφο του παλιού αρχείου εκτός παιχνιδιού. Από το INSTALL του launcher σου αντικατάστησε μόνο το ομώνυμο αρχείο κειμένου. Στο Native είναι το <b>plugins/gr.bin</b> και στο Legacy το <b>mods/greek_text.bin</b>.</p><p><b>Αν τα ονόματα διαφέρουν ή λείπουν αρχεία</b>, κάνε πλήρη εγκατάσταση. Απενεργοποίησε το παλιό πρόσθετο και κλείσε παιχνίδι και launcher. Με οδηγό το προηγούμενο ZIP, μετακίνησε μόνο τα αρχεία της παλιάς μετάφρασης σε ασφαλές σημείο εκτός παιχνιδιού. Εγκατάστησε και τα τέσσερα αρχεία από το INSTALL του launcher σου. Κράτησε ενεργή μόνο μία μετάφραση.</p></details>
 <details><summary>Γιατί το παιχνίδι εμφανίζεται στα αγγλικά;</summary><p>Στο Vodka έλεγξε πρώτα τον renderer. Το DLL προορίζεται για Legacy. Στο Native αναζήτησε <code>GreekVI</code> και <code>562989 strings loaded</code> στο πιο πρόσφατο <code>vise.log</code>. Για Legacy έλεγξε το ενεργό προφίλ, τα τέσσερα αρχεία και το System → Logs.</p></details>
-<details><summary>Βλέπω κουτάκια ή ξένους χαρακτήρες. Τι ελέγχω;</summary><p>Αυτό συνήθως σημαίνει ότι φορτώθηκαν τα ελληνικά κείμενα αλλά όχι η γραμματοσειρά.</p><p><b>Native:</b> Έλεγξε ότι το <code>plugins/vise-vfs.asi</code> υπάρχει και είναι ενεργό, και ότι υπάρχει το <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code> στον ενεργό φάκελο του VISE. Αν λείπει το VFS, εγκατέστησε το <a href="https://github.com/letilav0/VISE/releases/latest">VISE for Windows</a>. Το <code>vise-vfs.ini</code> είναι προαιρετικό.</p><p><b>Legacy:</b> Έλεγξε το <code>greek_font.bin</code> δίπλα στο DLL. Χρησιμοποίησε γραμματοσειρά και κείμενα της ίδιας έκδοσης.</p><p><a href="https://github.com/itskudasai/GTA6-Greek/blob/main/INSTRUCTIONS.md#squares">Αναλυτική λύση για τα κουτάκια</a></p></details>
+<details><summary>Βλέπω κουτάκια ή ξένους χαρακτήρες. Τι ελέγχω;</summary><p>Αυτό συνήθως σημαίνει ότι φορτώθηκαν τα ελληνικά κείμενα αλλά όχι η γραμματοσειρά.</p><p><b>Coroq:</b> Έλεγξε το <code>greek_font.asi</code> και το μήνυμα 15/15 στο log. <a href="#coroq">Οδηγίες Coroq.</a></p><p><b>Linux:</b> Δες τη γραμματοσειρά στον <a href="#linux-native">οδηγό Native</a> ή <a href="#linux-proton">Proton/Wine</a>.</p><p><b>Native Windows:</b> Έλεγξε ότι το <code>plugins/vise-vfs.asi</code> υπάρχει και είναι ενεργό, και ότι υπάρχει το <code>mods/stream/GreekFont/gfxfontlib_efigs.gfx</code> στον ενεργό φάκελο του VISE. Αν λείπει το VFS, εγκατέστησε το <a href="https://github.com/letilav0/VISE/releases/latest">VISE for Windows</a>. Το <code>vise-vfs.ini</code> είναι προαιρετικό.</p><p><b>Legacy:</b> Έλεγξε το <code>greek_font.bin</code> δίπλα στο DLL. Χρησιμοποίησε γραμματοσειρά και κείμενα της ίδιας έκδοσης.</p><p><a href="https://github.com/itskudasai/GTA6-Greek/blob/main/INSTRUCTIONS.md#squares">Αναλυτική λύση για τα κουτάκια</a></p></details>
 <details><summary>Τι κάνω αν τα Windows μπλοκάρουν αρχείο;</summary><p>Σταμάτησε την εγκατάσταση. Άφησε την προστασία ενεργή και το αρχείο σε καραντίνα. Το VISE και το VFS δεν περιλαμβάνονται στο ελληνικό ZIP. Αν το VFS δεν είναι διαθέσιμο, το Vodka Legacy λειτουργεί χωρίς αυτό.</p></details>
 <details><summary>Πώς αφαιρώ τη μετάφραση;</summary><p>Κλείσε το παιχνίδι και τον launcher. Σύγκρινε τον φάκελο INSTALL της επιλογής σου με την εγκατάστασή σου, αφαίρεσε μόνο τα αρχεία του mod που πρόσθεσες και επανάφερε τα αντίγραφά σου. Διατήρησε τους υπόλοιπους φακέλους mods και plugins.</p></details>
 <details><summary>Πώς αναφέρω λάθος μετάφραση;</summary><p>Σημείωσε το κείμενο όπως εμφανίζεται, το σημείο του παιχνιδιού, τον launcher και τον renderer. Πρόσθεσε την προτεινόμενη διόρθωση και, αν μπορείς, μια εικόνα χωρίς προσωπικά στοιχεία. Στείλε τη διόρθωση <a href="https://discord.gg/dMYDppXhms" target="_blank" rel="noopener noreferrer">στο Discord</a> ή <a href="https://github.com/itskudasai/GTA6-Greek/issues">στο GitHub</a>.</p></details>
 </div></section>
 <section id="release"><div class="meta">ΙΣΤΟΡΙΚΟ</div><h2>Τι άλλαξε στην 0.8.2</h2>
-<p>Η 0.8.2 περιλαμβάνει 4.344 διορθώσεις σε μενού, διαλόγους και μηνύματα. Οι διορθώσεις περιλαμβάνονται στο ενιαίο ZIP και για τους τρεις φακέλους.</p>
+<p>Η 0.8.2 περιλαμβάνει 4.344 διορθώσεις σε μενού, διαλόγους και μηνύματα. Οι διορθώσεις περιλαμβάνονται σε όλα τα πακέτα. Προστέθηκαν ξεχωριστά ZIP για Coroq και Linux (Native / Proton / Wine).</p>
 <p>Στην <a href="https://github.com/itskudasai/GTA6-Greek/releases/tag/v0.8.1">0.8.1</a> ενοποιήσαμε το όνομα «Τζέισον Ντουβάλ» σε 220 σημεία, σε 218 εγγραφές. Διατηρήσαμε τις προηγούμενες διορθώσεις ονομάτων, τους τόνους στα πεζά και το τελικό Σ στα κεφαλαία.</p>
-<p class="small">Παιχνίδι 1.0.2.1 · Windows x64 · Story Mode · Εκκρεμεί δοκιμή του πακέτου μέσα στο παιχνίδι.</p></section>
+<p class="small">Παιχνίδι 1.0.2.1 · Windows x64 / Linux x86-64 · Story Mode. Coroq: επιβεβαιωμένο από τον δημιουργό. Linux: πειραματικό.</p></section>
 </div></main>
 <footer><div class="wrap"><a href="#top">Επιστροφή στην αρχή ↑</a> · <a href="https://github.com/itskudasai/GTA6-Greek">GitHub</a> · <a href="https://discord.gg/dMYDppXhms" target="_blank" rel="noopener noreferrer">Discord</a><p>Ελληνική μετάφραση από <strong>Kudasai</strong></p><p>Το έργο είναι ανεξάρτητο από τη Rockstar Games και την Take-Two Interactive.</p>
 <p>Εργαλεία και γραμματοσειρές · <a href="https://github.com/letilav0/VISE">VISE</a> · <a href="https://github.com/Elinchi/GTA6-Ukrainizer-VISE">Elinchi</a> · <a href="https://github.com/Tetn5/GTA6-Arabic">Tetn_5</a> · Noto Sans · <a href="inter-license.txt">Inter</a></p></div></footer>
